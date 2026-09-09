@@ -1,0 +1,43 @@
+{
+  "name": "travelov-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TRAVELOV - Plan • Book • Explore • Together. Enterprise-grade, Full-Stack Travel Planning and Management Platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "backend"
+  ],
+  "scripts": {
+    "loc": "node --no-warnings --loader ts-node/esm scripts/count-loc.ts || npx ts-node scripts/count-loc.ts || node scripts/count-loc.js",
+    "git-metrics": "node --no-warnings --loader ts-node/esm scripts/git-metrics.ts || npx ts-node scripts/git-metrics.ts || node scripts/git-metrics.js",
+    "build": "turbo run build || npm run build --workspaces --if-present",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:web\"",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:admin": "npm run dev --workspace=apps/admin",
+    "dev:partner": "npm run dev --workspace=apps/partner",
+    "test": "node scripts/run-all-tests.js",
+    "test:unit": "jest --testPathPattern=tests/unit",
+    "test:integration": "jest --testPathPattern=tests/integration",
+    "test:e2e": "jest --testPathPattern=tests/e2e",
+    "seed": "node scripts/seed/seed-database.js",
+    "lint": "eslint . --ext .ts,.tsx,.js",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "travel-planning",
+    "itinerary-optimizer",
+    "internal-maps",
+    "route-optimization",
+    "budget-management",
+    "offline-first",
+    "full-stack-monorepo"
+  ],
+  "author": "Travelov Engineering Team (Lasya, Nikhitha, Lakshmi Kala, Mounika, Kalyani)",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}
