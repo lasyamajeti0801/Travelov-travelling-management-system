@@ -1,0 +1,43 @@
+{
+  "viewBox": "0 0 1000 1200",
+  "bounds": {
+    "minLat": 8,
+    "maxLat": 37,
+    "minLng": 68,
+    "maxLng": 97
+  },
+  "mountainRanges": [
+    {
+      "name": "Himalayas",
+      "elevationRangeMeters": "3000-8848",
+      "svgPath": "M 250 80 Q 450 150 750 250"
+    },
+    {
+      "name": "Western Ghats",
+      "elevationRangeMeters": "900-2695",
+      "svgPath": "M 230 450 Q 220 700 290 1050"
+    },
+    {
+      "name": "Eastern Ghats",
+      "elevationRangeMeters": "600-1600",
+      "svgPath": "M 550 550 Q 480 800 420 980"
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Ganga",
+      "lengthKm": 2525,
+      "svgPath": "M 350 220 Q 550 320 780 420"
+    },
+    {
+      "name": "Yamuna",
+      "lengthKm": 1376,
+      "svgPath": "M 340 210 Q 450 300 580 340"
+    },
+    {
+      "name": "Godavari",
+      "lengthKm": 1465,
+      "svgPath": "M 300 520 Q 520 600 680 650"
+    }
+  ]
+}
