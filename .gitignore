@@ -13,12 +13,10 @@ coverage/
 .nyc_output/
 *.lcov
 
-# Environment and secrets
-.env
-.env.local
-.env.production
-.env.staging
-!.env.example
+# Environment and secrets - strictly exclude all .env files
+.env*
+*.env
+!example.env
 
 # OS and IDE files
 .DS_Store
