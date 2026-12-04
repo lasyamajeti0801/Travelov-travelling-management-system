@@ -1,0 +1,856 @@
+{
+  "circuit": "Kerala Backwaters & Hills Circuit",
+  "totalItems": 50,
+  "inventory": [
+    {
+      "id": "kerala-item-1",
+      "name": "Munnar Ayurvedic Retreat & Stays 1",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 3500,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 9.9,
+        "lng": 76.3
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-2",
+      "name": "Alleppey Ayurvedic Retreat & Stays 2",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 5000,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 9.950000000000001,
+        "lng": 76.35
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-3",
+      "name": "Kochi Ayurvedic Retreat & Stays 3",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 6500,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 10,
+        "lng": 76.39999999999999
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-4",
+      "name": "Wayanad Ayurvedic Retreat & Stays 4",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 8000,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 10.05,
+        "lng": 76.45
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-5",
+      "name": "Munnar Ayurvedic Retreat & Stays 5",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 9500,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 10.1,
+        "lng": 76.5
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-6",
+      "name": "Alleppey Ayurvedic Retreat & Stays 6",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 11000,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 10.15,
+        "lng": 76.55
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-7",
+      "name": "Kochi Ayurvedic Retreat & Stays 7",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 3500,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 10.200000000000001,
+        "lng": 76.6
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-8",
+      "name": "Wayanad Ayurvedic Retreat & Stays 8",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 5000,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 10.25,
+        "lng": 76.64999999999999
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-9",
+      "name": "Munnar Ayurvedic Retreat & Stays 9",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 6500,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 10.3,
+        "lng": 76.7
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-10",
+      "name": "Alleppey Ayurvedic Retreat & Stays 10",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 8000,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 10.35,
+        "lng": 76.75
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-11",
+      "name": "Kochi Ayurvedic Retreat & Stays 11",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 9500,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 9.9,
+        "lng": 76.3
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-12",
+      "name": "Wayanad Ayurvedic Retreat & Stays 12",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 11000,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 9.950000000000001,
+        "lng": 76.35
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-13",
+      "name": "Munnar Ayurvedic Retreat & Stays 13",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 3500,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 10,
+        "lng": 76.39999999999999
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-14",
+      "name": "Alleppey Ayurvedic Retreat & Stays 14",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 5000,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 10.05,
+        "lng": 76.45
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-15",
+      "name": "Kochi Ayurvedic Retreat & Stays 15",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 6500,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 10.1,
+        "lng": 76.5
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-16",
+      "name": "Wayanad Ayurvedic Retreat & Stays 16",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 8000,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 10.15,
+        "lng": 76.55
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-17",
+      "name": "Munnar Ayurvedic Retreat & Stays 17",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 9500,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 10.200000000000001,
+        "lng": 76.6
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-18",
+      "name": "Alleppey Ayurvedic Retreat & Stays 18",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 11000,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 10.25,
+        "lng": 76.64999999999999
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-19",
+      "name": "Kochi Ayurvedic Retreat & Stays 19",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 3500,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 10.3,
+        "lng": 76.7
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-20",
+      "name": "Wayanad Ayurvedic Retreat & Stays 20",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 5000,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 10.35,
+        "lng": 76.75
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-21",
+      "name": "Munnar Ayurvedic Retreat & Stays 21",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 6500,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 9.9,
+        "lng": 76.3
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-22",
+      "name": "Alleppey Ayurvedic Retreat & Stays 22",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 8000,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 9.950000000000001,
+        "lng": 76.35
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-23",
+      "name": "Kochi Ayurvedic Retreat & Stays 23",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 9500,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 10,
+        "lng": 76.39999999999999
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-24",
+      "name": "Wayanad Ayurvedic Retreat & Stays 24",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 11000,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 10.05,
+        "lng": 76.45
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-25",
+      "name": "Munnar Ayurvedic Retreat & Stays 25",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 3500,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 10.1,
+        "lng": 76.5
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-26",
+      "name": "Alleppey Ayurvedic Retreat & Stays 26",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 5000,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 10.15,
+        "lng": 76.55
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-27",
+      "name": "Kochi Ayurvedic Retreat & Stays 27",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 6500,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 10.200000000000001,
+        "lng": 76.6
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-28",
+      "name": "Wayanad Ayurvedic Retreat & Stays 28",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 8000,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 10.25,
+        "lng": 76.64999999999999
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-29",
+      "name": "Munnar Ayurvedic Retreat & Stays 29",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 9500,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 10.3,
+        "lng": 76.7
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-30",
+      "name": "Alleppey Ayurvedic Retreat & Stays 30",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 11000,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 10.35,
+        "lng": 76.75
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-31",
+      "name": "Kochi Ayurvedic Retreat & Stays 31",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 3500,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 9.9,
+        "lng": 76.3
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-32",
+      "name": "Wayanad Ayurvedic Retreat & Stays 32",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 5000,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 9.950000000000001,
+        "lng": 76.35
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-33",
+      "name": "Munnar Ayurvedic Retreat & Stays 33",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 6500,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 10,
+        "lng": 76.39999999999999
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-34",
+      "name": "Alleppey Ayurvedic Retreat & Stays 34",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 8000,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 10.05,
+        "lng": 76.45
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-35",
+      "name": "Kochi Ayurvedic Retreat & Stays 35",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 9500,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 10.1,
+        "lng": 76.5
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-36",
+      "name": "Wayanad Ayurvedic Retreat & Stays 36",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 11000,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 10.15,
+        "lng": 76.55
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-37",
+      "name": "Munnar Ayurvedic Retreat & Stays 37",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 3500,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 10.200000000000001,
+        "lng": 76.6
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-38",
+      "name": "Alleppey Ayurvedic Retreat & Stays 38",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 5000,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 10.25,
+        "lng": 76.64999999999999
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-39",
+      "name": "Kochi Ayurvedic Retreat & Stays 39",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 6500,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 10.3,
+        "lng": 76.7
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-40",
+      "name": "Wayanad Ayurvedic Retreat & Stays 40",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 8000,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 10.35,
+        "lng": 76.75
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-41",
+      "name": "Munnar Ayurvedic Retreat & Stays 41",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 9500,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 9.9,
+        "lng": 76.3
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-42",
+      "name": "Alleppey Ayurvedic Retreat & Stays 42",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 11000,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 9.950000000000001,
+        "lng": 76.35
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-43",
+      "name": "Kochi Ayurvedic Retreat & Stays 43",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 3500,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 10,
+        "lng": 76.39999999999999
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-44",
+      "name": "Wayanad Ayurvedic Retreat & Stays 44",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 5000,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 10.05,
+        "lng": 76.45
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-45",
+      "name": "Munnar Ayurvedic Retreat & Stays 45",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 6500,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 10.1,
+        "lng": 76.5
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-46",
+      "name": "Alleppey Ayurvedic Retreat & Stays 46",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 8000,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 10.15,
+        "lng": 76.55
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-47",
+      "name": "Kochi Ayurvedic Retreat & Stays 47",
+      "destination": "Kochi",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 9500,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 10.200000000000001,
+        "lng": 76.6
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-48",
+      "name": "Wayanad Ayurvedic Retreat & Stays 48",
+      "destination": "Wayanad",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 11000,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 10.25,
+        "lng": 76.64999999999999
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-49",
+      "name": "Munnar Ayurvedic Retreat & Stays 49",
+      "destination": "Munnar",
+      "type": "TEA_ESTATE_RESORT",
+      "priceInr": 3500,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 10.3,
+        "lng": 76.7
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    },
+    {
+      "id": "kerala-item-50",
+      "name": "Alleppey Ayurvedic Retreat & Stays 50",
+      "destination": "Alleppey",
+      "type": "HOUSEBOAT",
+      "priceInr": 5000,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 10.35,
+        "lng": 76.75
+      },
+      "specialties": [
+        "Ayurvedic Panchakarma Massage",
+        "Sunset Backwater Cruise",
+        "Organic Spice Walk"
+      ]
+    }
+  ]
+}
