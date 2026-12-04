@@ -9,10 +9,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@travelov/algorithms": "workspace:*",
-    "@travelov/types": "workspace:*",
-    "@travelov/ui": "workspace:*",
-    "@travelov/utilities": "workspace:*",
+    "@travelov/algorithms": "*",
+    "@travelov/types": "*",
+    "@travelov/ui": "*",
+    "@travelov/utilities": "*",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
