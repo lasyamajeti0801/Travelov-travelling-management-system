@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-andaman",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-andaman-stop-1",
+      "name": "Andaman & Nicobar Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6034,
+        "lng": 92.7065
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-andaman-stop-2",
+      "name": "Andaman & Nicobar Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6084,
+        "lng": 92.7115
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-andaman-stop-3",
+      "name": "Andaman & Nicobar Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6134,
+        "lng": 92.7165
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-andaman-stop-4",
+      "name": "Andaman & Nicobar Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6184,
+        "lng": 92.7215
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-andaman-stop-5",
+      "name": "Andaman & Nicobar Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6234,
+        "lng": 92.7265
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-andaman-stop-6",
+      "name": "Andaman & Nicobar Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6284,
+        "lng": 92.7315
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-andaman-stop-7",
+      "name": "Andaman & Nicobar Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6334,
+        "lng": 92.7365
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-andaman-stop-8",
+      "name": "Andaman & Nicobar Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6384,
+        "lng": 92.7415
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-andaman-stop-9",
+      "name": "Andaman & Nicobar Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6034,
+        "lng": 92.7065
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-andaman-stop-10",
+      "name": "Andaman & Nicobar Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6084,
+        "lng": 92.7115
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-andaman-stop-11",
+      "name": "Andaman & Nicobar Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6134,
+        "lng": 92.7165
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-andaman-stop-12",
+      "name": "Andaman & Nicobar Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6184,
+        "lng": 92.7215
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-andaman-stop-13",
+      "name": "Andaman & Nicobar Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6234,
+        "lng": 92.7265
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-andaman-stop-14",
+      "name": "Andaman & Nicobar Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6284,
+        "lng": 92.7315
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-andaman-stop-15",
+      "name": "Andaman & Nicobar Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6334,
+        "lng": 92.7365
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-andaman-stop-16",
+      "name": "Andaman & Nicobar Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6384,
+        "lng": 92.7415
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-andaman-stop-17",
+      "name": "Andaman & Nicobar Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6034,
+        "lng": 92.7065
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-andaman-stop-18",
+      "name": "Andaman & Nicobar Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6084,
+        "lng": 92.7115
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-andaman-stop-19",
+      "name": "Andaman & Nicobar Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6134,
+        "lng": 92.7165
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-andaman-stop-20",
+      "name": "Andaman & Nicobar Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6184,
+        "lng": 92.7215
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-andaman-stop-21",
+      "name": "Andaman & Nicobar Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6234,
+        "lng": 92.7265
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-andaman-stop-22",
+      "name": "Andaman & Nicobar Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6284,
+        "lng": 92.7315
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-andaman-stop-23",
+      "name": "Andaman & Nicobar Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6334,
+        "lng": 92.7365
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-andaman-stop-24",
+      "name": "Andaman & Nicobar Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6384,
+        "lng": 92.7415
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-andaman-stop-25",
+      "name": "Andaman & Nicobar Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6034,
+        "lng": 92.7065
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-andaman-stop-26",
+      "name": "Andaman & Nicobar Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6084,
+        "lng": 92.7115
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-andaman-stop-27",
+      "name": "Andaman & Nicobar Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6134,
+        "lng": 92.7165
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-andaman-stop-28",
+      "name": "Andaman & Nicobar Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6184,
+        "lng": 92.7215
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-andaman-stop-29",
+      "name": "Andaman & Nicobar Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6234,
+        "lng": 92.7265
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-andaman-stop-30",
+      "name": "Andaman & Nicobar Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-andaman",
+      "coordinates": {
+        "lat": 11.6284,
+        "lng": 92.7315
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
