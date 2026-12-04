@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-hampi",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-hampi-stop-1",
+      "name": "Hampi Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.315,
+        "lng": 76.44
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-hampi-stop-2",
+      "name": "Hampi Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.32,
+        "lng": 76.445
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-hampi-stop-3",
+      "name": "Hampi Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.325,
+        "lng": 76.45
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-hampi-stop-4",
+      "name": "Hampi Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.33,
+        "lng": 76.455
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-hampi-stop-5",
+      "name": "Hampi Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.335,
+        "lng": 76.46
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-hampi-stop-6",
+      "name": "Hampi Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.34,
+        "lng": 76.465
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-hampi-stop-7",
+      "name": "Hampi Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.345,
+        "lng": 76.47
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-hampi-stop-8",
+      "name": "Hampi Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.35,
+        "lng": 76.475
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-hampi-stop-9",
+      "name": "Hampi Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.315,
+        "lng": 76.44
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-hampi-stop-10",
+      "name": "Hampi Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.32,
+        "lng": 76.445
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-hampi-stop-11",
+      "name": "Hampi Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.325,
+        "lng": 76.45
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-hampi-stop-12",
+      "name": "Hampi Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.33,
+        "lng": 76.455
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-hampi-stop-13",
+      "name": "Hampi Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.335,
+        "lng": 76.46
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-hampi-stop-14",
+      "name": "Hampi Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.34,
+        "lng": 76.465
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-hampi-stop-15",
+      "name": "Hampi Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.345,
+        "lng": 76.47
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-hampi-stop-16",
+      "name": "Hampi Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.35,
+        "lng": 76.475
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-hampi-stop-17",
+      "name": "Hampi Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.315,
+        "lng": 76.44
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-hampi-stop-18",
+      "name": "Hampi Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.32,
+        "lng": 76.445
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-hampi-stop-19",
+      "name": "Hampi Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.325,
+        "lng": 76.45
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-hampi-stop-20",
+      "name": "Hampi Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.33,
+        "lng": 76.455
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-hampi-stop-21",
+      "name": "Hampi Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.335,
+        "lng": 76.46
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-hampi-stop-22",
+      "name": "Hampi Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.34,
+        "lng": 76.465
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-hampi-stop-23",
+      "name": "Hampi Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.345,
+        "lng": 76.47
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-hampi-stop-24",
+      "name": "Hampi Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.35,
+        "lng": 76.475
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-hampi-stop-25",
+      "name": "Hampi Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.315,
+        "lng": 76.44
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-hampi-stop-26",
+      "name": "Hampi Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.32,
+        "lng": 76.445
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-hampi-stop-27",
+      "name": "Hampi Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.325,
+        "lng": 76.45
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-hampi-stop-28",
+      "name": "Hampi Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.33,
+        "lng": 76.455
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-hampi-stop-29",
+      "name": "Hampi Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.335,
+        "lng": 76.46
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-hampi-stop-30",
+      "name": "Hampi Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-hampi",
+      "coordinates": {
+        "lat": 15.34,
+        "lng": 76.465
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
