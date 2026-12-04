@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-pondicherry",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-pondicherry-stop-1",
+      "name": "Pondicherry Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9216,
+        "lng": 79.7883
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-pondicherry-stop-2",
+      "name": "Pondicherry Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9266,
+        "lng": 79.7933
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-pondicherry-stop-3",
+      "name": "Pondicherry Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9316,
+        "lng": 79.7983
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-pondicherry-stop-4",
+      "name": "Pondicherry Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9366,
+        "lng": 79.8033
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-pondicherry-stop-5",
+      "name": "Pondicherry Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9416,
+        "lng": 79.8083
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-pondicherry-stop-6",
+      "name": "Pondicherry Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9466,
+        "lng": 79.8133
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-pondicherry-stop-7",
+      "name": "Pondicherry Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9516,
+        "lng": 79.8183
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-pondicherry-stop-8",
+      "name": "Pondicherry Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9566,
+        "lng": 79.8233
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-pondicherry-stop-9",
+      "name": "Pondicherry Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9216,
+        "lng": 79.7883
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-pondicherry-stop-10",
+      "name": "Pondicherry Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9266,
+        "lng": 79.7933
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-pondicherry-stop-11",
+      "name": "Pondicherry Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9316,
+        "lng": 79.7983
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-pondicherry-stop-12",
+      "name": "Pondicherry Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9366,
+        "lng": 79.8033
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-pondicherry-stop-13",
+      "name": "Pondicherry Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9416,
+        "lng": 79.8083
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-pondicherry-stop-14",
+      "name": "Pondicherry Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9466,
+        "lng": 79.8133
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-pondicherry-stop-15",
+      "name": "Pondicherry Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9516,
+        "lng": 79.8183
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-pondicherry-stop-16",
+      "name": "Pondicherry Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9566,
+        "lng": 79.8233
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-pondicherry-stop-17",
+      "name": "Pondicherry Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9216,
+        "lng": 79.7883
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-pondicherry-stop-18",
+      "name": "Pondicherry Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9266,
+        "lng": 79.7933
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-pondicherry-stop-19",
+      "name": "Pondicherry Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9316,
+        "lng": 79.7983
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-pondicherry-stop-20",
+      "name": "Pondicherry Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9366,
+        "lng": 79.8033
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-pondicherry-stop-21",
+      "name": "Pondicherry Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9416,
+        "lng": 79.8083
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-pondicherry-stop-22",
+      "name": "Pondicherry Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9466,
+        "lng": 79.8133
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-pondicherry-stop-23",
+      "name": "Pondicherry Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9516,
+        "lng": 79.8183
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-pondicherry-stop-24",
+      "name": "Pondicherry Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9566,
+        "lng": 79.8233
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-pondicherry-stop-25",
+      "name": "Pondicherry Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9216,
+        "lng": 79.7883
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-pondicherry-stop-26",
+      "name": "Pondicherry Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9266,
+        "lng": 79.7933
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-pondicherry-stop-27",
+      "name": "Pondicherry Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9316,
+        "lng": 79.7983
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-pondicherry-stop-28",
+      "name": "Pondicherry Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9366,
+        "lng": 79.8033
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-pondicherry-stop-29",
+      "name": "Pondicherry Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9416,
+        "lng": 79.8083
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-pondicherry-stop-30",
+      "name": "Pondicherry Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-pondicherry",
+      "coordinates": {
+        "lat": 11.9466,
+        "lng": 79.8133
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
