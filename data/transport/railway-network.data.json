@@ -1,0 +1,5732 @@
+{
+  "stations": [
+    {
+      "code": "NDLS",
+      "name": "New Delhi Railway Station",
+      "city": "Delhi",
+      "zone": "NR",
+      "lat": 28.6431,
+      "lng": 77.2197,
+      "platforms": 16
+    },
+    {
+      "code": "CSMT",
+      "name": "Chhatrapati Shivaji Maharaj Terminus",
+      "city": "Mumbai",
+      "zone": "CR",
+      "lat": 18.9401,
+      "lng": 72.8354,
+      "platforms": 18
+    },
+    {
+      "code": "HWH",
+      "name": "Howrah Junction",
+      "city": "Kolkata",
+      "zone": "ER",
+      "lat": 22.5839,
+      "lng": 88.3426,
+      "platforms": 23
+    },
+    {
+      "code": "MAS",
+      "name": "Puratchi Thalaivar Dr. M.G.R. Central (Chennai)",
+      "city": "Chennai",
+      "zone": "SR",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "platforms": 12
+    },
+    {
+      "code": "SBC",
+      "name": "KSR Bengaluru City Junction",
+      "city": "Bangalore",
+      "zone": "SWR",
+      "lat": 12.9781,
+      "lng": 77.5694,
+      "platforms": 10
+    },
+    {
+      "code": "SC",
+      "name": "Secunderabad Junction",
+      "city": "Hyderabad",
+      "zone": "SCR",
+      "lat": 17.4339,
+      "lng": 78.5042,
+      "platforms": 10
+    },
+    {
+      "code": "MAO",
+      "name": "Madgaon Junction",
+      "city": "Goa",
+      "zone": "KR",
+      "lat": 15.2742,
+      "lng": 73.9783,
+      "platforms": 4
+    },
+    {
+      "code": "JP",
+      "name": "Jaipur Junction",
+      "city": "Jaipur",
+      "zone": "NWR",
+      "lat": 26.9196,
+      "lng": 75.7878,
+      "platforms": 8
+    },
+    {
+      "code": "ERS",
+      "name": "Ernakulam Junction (South)",
+      "city": "Kochi",
+      "zone": "SR",
+      "lat": 9.9678,
+      "lng": 76.2894,
+      "platforms": 6
+    },
+    {
+      "code": "BSB",
+      "name": "Varanasi Junction",
+      "city": "Varanasi",
+      "zone": "NR",
+      "lat": 25.3283,
+      "lng": 82.9863,
+      "platforms": 9
+    },
+    {
+      "code": "AGC",
+      "name": "Agra Cantt",
+      "city": "Agra",
+      "zone": "NCR",
+      "lat": 27.1583,
+      "lng": 78.0089,
+      "platforms": 6
+    },
+    {
+      "code": "ASR",
+      "name": "Amritsar Junction",
+      "city": "Amritsar",
+      "zone": "NR",
+      "lat": 31.634,
+      "lng": 74.8723,
+      "platforms": 6
+    },
+    {
+      "code": "HW",
+      "name": "Haridwar Junction / Rishikesh Gateway",
+      "city": "Haridwar",
+      "zone": "NR",
+      "lat": 29.9457,
+      "lng": 78.1504,
+      "platforms": 9
+    },
+    {
+      "code": "KLK",
+      "name": "Kalka (Shimla Toy Train Gateway)",
+      "city": "Kalka",
+      "zone": "NR",
+      "lat": 30.8336,
+      "lng": 76.9358,
+      "platforms": 4
+    },
+    {
+      "code": "NJP",
+      "name": "New Jalpaiguri (Darjeeling Toy Train Gateway)",
+      "city": "Siliguri",
+      "zone": "NFR",
+      "lat": 26.6853,
+      "lng": 88.4428,
+      "platforms": 8
+    },
+    {
+      "code": "UAM",
+      "name": "Udhagamandalam (Ooty Toy Train)",
+      "city": "Ooty",
+      "zone": "SR",
+      "lat": 11.4064,
+      "lng": 76.6932,
+      "platforms": 2
+    },
+    {
+      "code": "HPT",
+      "name": "Hosapete Junction (Hampi Gateway)",
+      "city": "Hosapete",
+      "zone": "SWR",
+      "lat": 15.2755,
+      "lng": 76.3892,
+      "platforms": 4
+    },
+    {
+      "code": "MYS",
+      "name": "Mysuru Junction",
+      "city": "Mysore",
+      "zone": "SWR",
+      "lat": 12.316,
+      "lng": 76.6433,
+      "platforms": 6
+    },
+    {
+      "code": "PDY",
+      "name": "Puducherry Railway Station",
+      "city": "Pondicherry",
+      "zone": "SR",
+      "lat": 11.9262,
+      "lng": 79.8272,
+      "platforms": 3
+    },
+    {
+      "code": "JSM",
+      "name": "Jaisalmer Railway Station",
+      "city": "Jaisalmer",
+      "zone": "NWR",
+      "lat": 26.9067,
+      "lng": 70.9234,
+      "platforms": 3
+    }
+  ],
+  "totalStations": 20,
+  "totalTrains": 198,
+  "trains": [
+    {
+      "trainNumber": "12001",
+      "trainName": "Delhi - Mumbai Rajdhani Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 1224,
+      "durationHours": 14.4,
+      "trainType": "Rajdhani Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 731,
+        "threeAC": 1858,
+        "twoAC": 2892,
+        "firstAC": 4688
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12002",
+      "trainName": "Delhi - Kolkata Shatabdi Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "HWH",
+      "destinationCity": "Kolkata",
+      "distanceKm": 1457,
+      "durationHours": 22.4,
+      "trainType": "Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 836,
+        "threeAC": 2126,
+        "twoAC": 3300,
+        "firstAC": 5352
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12003",
+      "trainName": "Delhi - Chennai Superfast Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "MAS",
+      "destinationCity": "Chennai",
+      "distanceKm": 1824,
+      "durationHours": 28.1,
+      "trainType": "Superfast Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1001,
+        "threeAC": 2548,
+        "twoAC": 3942,
+        "firstAC": 6398
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12004",
+      "trainName": "Delhi - Bangalore Garib Rath Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "SBC",
+      "destinationCity": "Bangalore",
+      "distanceKm": 1802,
+      "durationHours": 27.7,
+      "trainType": "Garib Rath Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 991,
+        "threeAC": 2522,
+        "twoAC": 3904,
+        "firstAC": 6336
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12005",
+      "trainName": "Delhi - Hyderabad Jan Shatabdi Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "SC",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 1297,
+      "durationHours": 20,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 764,
+        "threeAC": 1942,
+        "twoAC": 3020,
+        "firstAC": 4896
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12006",
+      "trainName": "Delhi - Goa Vande Bharat Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "MAO",
+      "destinationCity": "Goa",
+      "distanceKm": 1582,
+      "durationHours": 16.7,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 892,
+        "threeAC": 2269,
+        "twoAC": 3519,
+        "firstAC": 5709
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12007",
+      "trainName": "Delhi - Jaipur Rajdhani Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "JP",
+      "destinationCity": "Jaipur",
+      "distanceKm": 258,
+      "durationHours": 3,
+      "trainType": "Rajdhani Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 296,
+        "threeAC": 747,
+        "twoAC": 1202,
+        "firstAC": 1935
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12008",
+      "trainName": "Delhi - Kochi Shatabdi Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "ERS",
+      "destinationCity": "Kochi",
+      "distanceKm": 2150,
+      "durationHours": 33.1,
+      "trainType": "Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1148,
+        "threeAC": 2923,
+        "twoAC": 4513,
+        "firstAC": 7328
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12009",
+      "trainName": "Delhi - Varanasi Superfast Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "BSB",
+      "destinationCity": "Varanasi",
+      "distanceKm": 765,
+      "durationHours": 11.8,
+      "trainType": "Superfast Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 524,
+        "threeAC": 1330,
+        "twoAC": 2089,
+        "firstAC": 3380
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12010",
+      "trainName": "Delhi - Agra Garib Rath Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "AGC",
+      "destinationCity": "Agra",
+      "distanceKm": 193,
+      "durationHours": 3,
+      "trainType": "Garib Rath Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 267,
+        "threeAC": 672,
+        "twoAC": 1088,
+        "firstAC": 1750
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12011",
+      "trainName": "Delhi - Amritsar Jan Shatabdi Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "ASR",
+      "destinationCity": "Amritsar",
+      "distanceKm": 437,
+      "durationHours": 6.7,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 377,
+        "threeAC": 953,
+        "twoAC": 1515,
+        "firstAC": 2445
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12012",
+      "trainName": "Delhi - Haridwar Vande Bharat Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "HW",
+      "destinationCity": "Haridwar",
+      "distanceKm": 184,
+      "durationHours": 1.9,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 263,
+        "threeAC": 662,
+        "twoAC": 1072,
+        "firstAC": 1724
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12013",
+      "trainName": "Delhi - Kalka Rajdhani Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "KLK",
+      "destinationCity": "Kalka",
+      "distanceKm": 254,
+      "durationHours": 3,
+      "trainType": "Rajdhani Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 294,
+        "threeAC": 742,
+        "twoAC": 1195,
+        "firstAC": 1924
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12014",
+      "trainName": "Delhi - Siliguri Shatabdi Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "NJP",
+      "destinationCity": "Siliguri",
+      "distanceKm": 1310,
+      "durationHours": 20.2,
+      "trainType": "Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 770,
+        "threeAC": 1956,
+        "twoAC": 3043,
+        "firstAC": 4934
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12015",
+      "trainName": "Delhi - Ooty Superfast Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "UAM",
+      "destinationCity": "Ooty",
+      "distanceKm": 1983,
+      "durationHours": 30.5,
+      "trainType": "Superfast Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1072,
+        "threeAC": 2730,
+        "twoAC": 4220,
+        "firstAC": 6852
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12016",
+      "trainName": "Delhi - Hosapete Garib Rath Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "HPT",
+      "destinationCity": "Hosapete",
+      "distanceKm": 1540,
+      "durationHours": 23.7,
+      "trainType": "Garib Rath Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 873,
+        "threeAC": 2221,
+        "twoAC": 3445,
+        "firstAC": 5589
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12017",
+      "trainName": "Delhi - Mysore Jan Shatabdi Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "MYS",
+      "destinationCity": "Mysore",
+      "distanceKm": 1879,
+      "durationHours": 28.9,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1026,
+        "threeAC": 2611,
+        "twoAC": 4038,
+        "firstAC": 6555
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12018",
+      "trainName": "Delhi - Pondicherry Vande Bharat Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "PDY",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 1946,
+      "durationHours": 20.5,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1056,
+        "threeAC": 2688,
+        "twoAC": 4156,
+        "firstAC": 6746
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12019",
+      "trainName": "Delhi - Jaisalmer Rajdhani Express",
+      "sourceStationCode": "NDLS",
+      "sourceCity": "Delhi",
+      "destinationStationCode": "JSM",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 751,
+      "durationHours": 8.8,
+      "trainType": "Rajdhani Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 518,
+        "threeAC": 1314,
+        "twoAC": 2064,
+        "firstAC": 3340
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12020",
+      "trainName": "Mumbai - Delhi Superfast Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1224,
+      "durationHours": 18.8,
+      "trainType": "Superfast Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 731,
+        "threeAC": 1858,
+        "twoAC": 2892,
+        "firstAC": 4688
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12021",
+      "trainName": "Mumbai - Kolkata Jan Shatabdi Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "HWH",
+      "destinationCity": "Kolkata",
+      "distanceKm": 1832,
+      "durationHours": 28.2,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1004,
+        "threeAC": 2557,
+        "twoAC": 3956,
+        "firstAC": 6421
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12022",
+      "trainName": "Mumbai - Chennai Vande Bharat Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "MAS",
+      "destinationCity": "Chennai",
+      "distanceKm": 1089,
+      "durationHours": 11.5,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 670,
+        "threeAC": 1702,
+        "twoAC": 2656,
+        "firstAC": 4304
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12023",
+      "trainName": "Mumbai - Bangalore Rajdhani Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "SBC",
+      "destinationCity": "Bangalore",
+      "distanceKm": 875,
+      "durationHours": 10.3,
+      "trainType": "Rajdhani Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 574,
+        "threeAC": 1456,
+        "twoAC": 2281,
+        "firstAC": 3694
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12024",
+      "trainName": "Mumbai - Hyderabad Shatabdi Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "SC",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 675,
+      "durationHours": 10.4,
+      "trainType": "Shatabdi Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 484,
+        "threeAC": 1226,
+        "twoAC": 1931,
+        "firstAC": 3124
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12025",
+      "trainName": "Mumbai - Goa Superfast Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "MAO",
+      "destinationCity": "Goa",
+      "distanceKm": 442,
+      "durationHours": 6.8,
+      "trainType": "Superfast Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 379,
+        "threeAC": 958,
+        "twoAC": 1524,
+        "firstAC": 2460
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12026",
+      "trainName": "Mumbai - Jaipur Garib Rath Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "JP",
+      "destinationCity": "Jaipur",
+      "distanceKm": 978,
+      "durationHours": 15,
+      "trainType": "Garib Rath Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 620,
+        "threeAC": 1575,
+        "twoAC": 2462,
+        "firstAC": 3987
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12027",
+      "trainName": "Mumbai - Kochi Jan Shatabdi Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "ERS",
+      "destinationCity": "Kochi",
+      "distanceKm": 1106,
+      "durationHours": 17,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 678,
+        "threeAC": 1722,
+        "twoAC": 2686,
+        "firstAC": 4352
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12028",
+      "trainName": "Mumbai - Varanasi Vande Bharat Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "BSB",
+      "destinationCity": "Varanasi",
+      "distanceKm": 1379,
+      "durationHours": 14.5,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 801,
+        "threeAC": 2036,
+        "twoAC": 3163,
+        "firstAC": 5130
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12029",
+      "trainName": "Mumbai - Agra Rajdhani Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "AGC",
+      "destinationCity": "Agra",
+      "distanceKm": 1117,
+      "durationHours": 13.1,
+      "trainType": "Rajdhani Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 683,
+        "threeAC": 1735,
+        "twoAC": 2705,
+        "firstAC": 4383
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12030",
+      "trainName": "Mumbai - Amritsar Shatabdi Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "ASR",
+      "destinationCity": "Amritsar",
+      "distanceKm": 1478,
+      "durationHours": 22.7,
+      "trainType": "Shatabdi Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 845,
+        "threeAC": 2150,
+        "twoAC": 3337,
+        "firstAC": 5412
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12031",
+      "trainName": "Mumbai - Haridwar Superfast Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "HW",
+      "destinationCity": "Haridwar",
+      "distanceKm": 1406,
+      "durationHours": 21.6,
+      "trainType": "Superfast Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 813,
+        "threeAC": 2067,
+        "twoAC": 3211,
+        "firstAC": 5207
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12032",
+      "trainName": "Mumbai - Kalka Garib Rath Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "KLK",
+      "destinationCity": "Kalka",
+      "distanceKm": 1447,
+      "durationHours": 22.3,
+      "trainType": "Garib Rath Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 831,
+        "threeAC": 2114,
+        "twoAC": 3282,
+        "firstAC": 5324
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12033",
+      "trainName": "Mumbai - Siliguri Jan Shatabdi Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "NJP",
+      "destinationCity": "Siliguri",
+      "distanceKm": 2004,
+      "durationHours": 30.8,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1082,
+        "threeAC": 2755,
+        "twoAC": 4257,
+        "firstAC": 6911
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12034",
+      "trainName": "Mumbai - Ooty Vande Bharat Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "UAM",
+      "destinationCity": "Ooty",
+      "distanceKm": 973,
+      "durationHours": 10.2,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 618,
+        "threeAC": 1569,
+        "twoAC": 2453,
+        "firstAC": 3973
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12035",
+      "trainName": "Mumbai - Hosapete Rajdhani Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "HPT",
+      "destinationCity": "Hosapete",
+      "distanceKm": 587,
+      "durationHours": 6.9,
+      "trainType": "Rajdhani Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 444,
+        "threeAC": 1125,
+        "twoAC": 1777,
+        "firstAC": 2873
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12036",
+      "trainName": "Mumbai - Mysore Shatabdi Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "MYS",
+      "destinationCity": "Mysore",
+      "distanceKm": 879,
+      "durationHours": 13.5,
+      "trainType": "Shatabdi Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 576,
+        "threeAC": 1461,
+        "twoAC": 2288,
+        "firstAC": 3705
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12037",
+      "trainName": "Mumbai - Pondicherry Superfast Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "PDY",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 1139,
+      "durationHours": 17.5,
+      "trainType": "Superfast Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 693,
+        "threeAC": 1760,
+        "twoAC": 2743,
+        "firstAC": 4446
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12038",
+      "trainName": "Mumbai - Jaisalmer Garib Rath Express",
+      "sourceStationCode": "CSMT",
+      "sourceCity": "Mumbai",
+      "destinationStationCode": "JSM",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 942,
+      "durationHours": 14.5,
+      "trainType": "Garib Rath Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 604,
+        "threeAC": 1533,
+        "twoAC": 2399,
+        "firstAC": 3885
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12039",
+      "trainName": "Kolkata - Delhi Vande Bharat Express",
+      "sourceStationCode": "HWH",
+      "sourceCity": "Kolkata",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1457,
+      "durationHours": 15.3,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 836,
+        "threeAC": 2126,
+        "twoAC": 3300,
+        "firstAC": 5352
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12040",
+      "trainName": "Kolkata - Mumbai Rajdhani Express",
+      "sourceStationCode": "HWH",
+      "sourceCity": "Kolkata",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 1832,
+      "durationHours": 21.6,
+      "trainType": "Rajdhani Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1004,
+        "threeAC": 2557,
+        "twoAC": 3956,
+        "firstAC": 6421
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12041",
+      "trainName": "Kolkata - Chennai Superfast Express",
+      "sourceStationCode": "HWH",
+      "sourceCity": "Kolkata",
+      "destinationStationCode": "MAS",
+      "destinationCity": "Chennai",
+      "distanceKm": 1434,
+      "durationHours": 22.1,
+      "trainType": "Superfast Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 825,
+        "threeAC": 2099,
+        "twoAC": 3260,
+        "firstAC": 5287
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12042",
+      "trainName": "Kolkata - Bangalore Garib Rath Express",
+      "sourceStationCode": "HWH",
+      "sourceCity": "Kolkata",
+      "destinationStationCode": "SBC",
+      "destinationCity": "Bangalore",
+      "distanceKm": 1660,
+      "durationHours": 25.5,
+      "trainType": "Garib Rath Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 927,
+        "threeAC": 2359,
+        "twoAC": 3655,
+        "firstAC": 5931
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12043",
+      "trainName": "Kolkata - Hyderabad Jan Shatabdi Express",
+      "sourceStationCode": "HWH",
+      "sourceCity": "Kolkata",
+      "destinationStationCode": "SC",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 1277,
+      "durationHours": 19.6,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 755,
+        "threeAC": 1919,
+        "twoAC": 2985,
+        "firstAC": 4839
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12044",
+      "trainName": "Kolkata - Goa Vande Bharat Express",
+      "sourceStationCode": "HWH",
+      "sourceCity": "Kolkata",
+      "destinationStationCode": "MAO",
+      "destinationCity": "Goa",
+      "distanceKm": 1853,
+      "durationHours": 19.5,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1014,
+        "threeAC": 2581,
+        "twoAC": 3993,
+        "firstAC": 6481
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12045",
+      "trainName": "Chennai - Delhi Superfast Express",
+      "sourceStationCode": "MAS",
+      "sourceCity": "Chennai",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1824,
+      "durationHours": 28.1,
+      "trainType": "Superfast Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1001,
+        "threeAC": 2548,
+        "twoAC": 3942,
+        "firstAC": 6398
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12046",
+      "trainName": "Chennai - Mumbai Garib Rath Express",
+      "sourceStationCode": "MAS",
+      "sourceCity": "Chennai",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 1089,
+      "durationHours": 16.8,
+      "trainType": "Garib Rath Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 670,
+        "threeAC": 1702,
+        "twoAC": 2656,
+        "firstAC": 4304
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12047",
+      "trainName": "Chennai - Kolkata Jan Shatabdi Express",
+      "sourceStationCode": "MAS",
+      "sourceCity": "Chennai",
+      "destinationStationCode": "HWH",
+      "destinationCity": "Kolkata",
+      "distanceKm": 1434,
+      "durationHours": 22.1,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 825,
+        "threeAC": 2099,
+        "twoAC": 3260,
+        "firstAC": 5287
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12048",
+      "trainName": "Chennai - Bangalore Rajdhani Express",
+      "sourceStationCode": "MAS",
+      "sourceCity": "Chennai",
+      "destinationStationCode": "SBC",
+      "destinationCity": "Bangalore",
+      "distanceKm": 311,
+      "durationHours": 3.7,
+      "trainType": "Rajdhani Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 320,
+        "threeAC": 808,
+        "twoAC": 1294,
+        "firstAC": 2086
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12049",
+      "trainName": "Chennai - Hyderabad Shatabdi Express",
+      "sourceStationCode": "MAS",
+      "sourceCity": "Chennai",
+      "destinationStationCode": "SC",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 540,
+      "durationHours": 8.3,
+      "trainType": "Shatabdi Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 423,
+        "threeAC": 1071,
+        "twoAC": 1695,
+        "firstAC": 2739
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12050",
+      "trainName": "Chennai - Goa Superfast Express",
+      "sourceStationCode": "MAS",
+      "sourceCity": "Chennai",
+      "destinationStationCode": "MAO",
+      "destinationCity": "Goa",
+      "distanceKm": 766,
+      "durationHours": 11.8,
+      "trainType": "Superfast Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 525,
+        "threeAC": 1331,
+        "twoAC": 2091,
+        "firstAC": 3383
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12051",
+      "trainName": "Chennai - Jaipur Garib Rath Express",
+      "sourceStationCode": "MAS",
+      "sourceCity": "Chennai",
+      "destinationStationCode": "JP",
+      "destinationCity": "Jaipur",
+      "distanceKm": 1673,
+      "durationHours": 25.7,
+      "trainType": "Garib Rath Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 933,
+        "threeAC": 2374,
+        "twoAC": 3678,
+        "firstAC": 5968
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12052",
+      "trainName": "Bangalore - Delhi Vande Bharat Express",
+      "sourceStationCode": "SBC",
+      "sourceCity": "Bangalore",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1802,
+      "durationHours": 19,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 991,
+        "threeAC": 2522,
+        "twoAC": 3904,
+        "firstAC": 6336
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12053",
+      "trainName": "Bangalore - Mumbai Rajdhani Express",
+      "sourceStationCode": "SBC",
+      "sourceCity": "Bangalore",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 875,
+      "durationHours": 10.3,
+      "trainType": "Rajdhani Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 574,
+        "threeAC": 1456,
+        "twoAC": 2281,
+        "firstAC": 3694
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12054",
+      "trainName": "Bangalore - Kolkata Shatabdi Express",
+      "sourceStationCode": "SBC",
+      "sourceCity": "Bangalore",
+      "destinationStationCode": "HWH",
+      "destinationCity": "Kolkata",
+      "distanceKm": 1660,
+      "durationHours": 25.5,
+      "trainType": "Shatabdi Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 927,
+        "threeAC": 2359,
+        "twoAC": 3655,
+        "firstAC": 5931
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12055",
+      "trainName": "Bangalore - Chennai Superfast Express",
+      "sourceStationCode": "SBC",
+      "sourceCity": "Bangalore",
+      "destinationStationCode": "MAS",
+      "destinationCity": "Chennai",
+      "distanceKm": 311,
+      "durationHours": 4.8,
+      "trainType": "Superfast Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 320,
+        "threeAC": 808,
+        "twoAC": 1294,
+        "firstAC": 2086
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12056",
+      "trainName": "Bangalore - Hyderabad Jan Shatabdi Express",
+      "sourceStationCode": "SBC",
+      "sourceCity": "Bangalore",
+      "destinationStationCode": "SC",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 524,
+      "durationHours": 8.1,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 416,
+        "threeAC": 1053,
+        "twoAC": 1667,
+        "firstAC": 2693
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12057",
+      "trainName": "Bangalore - Goa Vande Bharat Express",
+      "sourceStationCode": "SBC",
+      "sourceCity": "Bangalore",
+      "destinationStationCode": "MAO",
+      "destinationCity": "Goa",
+      "distanceKm": 490,
+      "durationHours": 5.2,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 401,
+        "threeAC": 1014,
+        "twoAC": 1608,
+        "firstAC": 2597
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12058",
+      "trainName": "Bangalore - Jaipur Rajdhani Express",
+      "sourceStationCode": "SBC",
+      "sourceCity": "Bangalore",
+      "destinationStationCode": "JP",
+      "destinationCity": "Jaipur",
+      "distanceKm": 1616,
+      "durationHours": 19,
+      "trainType": "Rajdhani Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 907,
+        "threeAC": 2308,
+        "twoAC": 3578,
+        "firstAC": 5806
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12059",
+      "trainName": "Bangalore - Kochi Shatabdi Express",
+      "sourceStationCode": "SBC",
+      "sourceCity": "Bangalore",
+      "destinationStationCode": "ERS",
+      "destinationCity": "Kochi",
+      "distanceKm": 376,
+      "durationHours": 5.8,
+      "trainType": "Shatabdi Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 349,
+        "threeAC": 882,
+        "twoAC": 1408,
+        "firstAC": 2272
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12060",
+      "trainName": "Hyderabad - Delhi Superfast Express",
+      "sourceStationCode": "SC",
+      "sourceCity": "Hyderabad",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1297,
+      "durationHours": 20,
+      "trainType": "Superfast Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 764,
+        "threeAC": 1942,
+        "twoAC": 3020,
+        "firstAC": 4896
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12061",
+      "trainName": "Hyderabad - Mumbai Garib Rath Express",
+      "sourceStationCode": "SC",
+      "sourceCity": "Hyderabad",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 675,
+      "durationHours": 10.4,
+      "trainType": "Garib Rath Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 484,
+        "threeAC": 1226,
+        "twoAC": 1931,
+        "firstAC": 3124
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12062",
+      "trainName": "Hyderabad - Kolkata Jan Shatabdi Express",
+      "sourceStationCode": "SC",
+      "sourceCity": "Hyderabad",
+      "destinationStationCode": "HWH",
+      "destinationCity": "Kolkata",
+      "distanceKm": 1277,
+      "durationHours": 19.6,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 755,
+        "threeAC": 1919,
+        "twoAC": 2985,
+        "firstAC": 4839
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12063",
+      "trainName": "Hyderabad - Chennai Vande Bharat Express",
+      "sourceStationCode": "SC",
+      "sourceCity": "Hyderabad",
+      "destinationStationCode": "MAS",
+      "destinationCity": "Chennai",
+      "distanceKm": 540,
+      "durationHours": 5.7,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 423,
+        "threeAC": 1071,
+        "twoAC": 1695,
+        "firstAC": 2739
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12064",
+      "trainName": "Hyderabad - Bangalore Rajdhani Express",
+      "sourceStationCode": "SC",
+      "sourceCity": "Hyderabad",
+      "destinationStationCode": "SBC",
+      "destinationCity": "Bangalore",
+      "distanceKm": 524,
+      "durationHours": 6.2,
+      "trainType": "Rajdhani Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 416,
+        "threeAC": 1053,
+        "twoAC": 1667,
+        "firstAC": 2693
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12065",
+      "trainName": "Hyderabad - Goa Superfast Express",
+      "sourceStationCode": "SC",
+      "sourceCity": "Hyderabad",
+      "destinationStationCode": "MAO",
+      "destinationCity": "Goa",
+      "distanceKm": 577,
+      "durationHours": 8.9,
+      "trainType": "Superfast Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 440,
+        "threeAC": 1114,
+        "twoAC": 1760,
+        "firstAC": 2844
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12066",
+      "trainName": "Hyderabad - Jaipur Garib Rath Express",
+      "sourceStationCode": "SC",
+      "sourceCity": "Hyderabad",
+      "destinationStationCode": "JP",
+      "destinationCity": "Jaipur",
+      "distanceKm": 1135,
+      "durationHours": 17.5,
+      "trainType": "Garib Rath Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 691,
+        "threeAC": 1755,
+        "twoAC": 2736,
+        "firstAC": 4435
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12067",
+      "trainName": "Hyderabad - Kochi Jan Shatabdi Express",
+      "sourceStationCode": "SC",
+      "sourceCity": "Hyderabad",
+      "destinationStationCode": "ERS",
+      "destinationCity": "Kochi",
+      "distanceKm": 896,
+      "durationHours": 13.8,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 583,
+        "threeAC": 1480,
+        "twoAC": 2318,
+        "firstAC": 3754
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12068",
+      "trainName": "Hyderabad - Varanasi Vande Bharat Express",
+      "sourceStationCode": "SC",
+      "sourceCity": "Hyderabad",
+      "destinationStationCode": "BSB",
+      "destinationCity": "Varanasi",
+      "distanceKm": 1044,
+      "durationHours": 11,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 650,
+        "threeAC": 1651,
+        "twoAC": 2577,
+        "firstAC": 4175
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12069",
+      "trainName": "Goa - Delhi Vande Bharat Express",
+      "sourceStationCode": "MAO",
+      "sourceCity": "Goa",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1582,
+      "durationHours": 16.7,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 892,
+        "threeAC": 2269,
+        "twoAC": 3519,
+        "firstAC": 5709
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12070",
+      "trainName": "Goa - Mumbai Rajdhani Express",
+      "sourceStationCode": "MAO",
+      "sourceCity": "Goa",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 442,
+      "durationHours": 5.2,
+      "trainType": "Rajdhani Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 379,
+        "threeAC": 958,
+        "twoAC": 1524,
+        "firstAC": 2460
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12071",
+      "trainName": "Goa - Kolkata Shatabdi Express",
+      "sourceStationCode": "MAO",
+      "sourceCity": "Goa",
+      "destinationStationCode": "HWH",
+      "destinationCity": "Kolkata",
+      "distanceKm": 1853,
+      "durationHours": 28.5,
+      "trainType": "Shatabdi Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1014,
+        "threeAC": 2581,
+        "twoAC": 3993,
+        "firstAC": 6481
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12072",
+      "trainName": "Goa - Chennai Superfast Express",
+      "sourceStationCode": "MAO",
+      "sourceCity": "Goa",
+      "destinationStationCode": "MAS",
+      "destinationCity": "Chennai",
+      "distanceKm": 766,
+      "durationHours": 11.8,
+      "trainType": "Superfast Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 525,
+        "threeAC": 1331,
+        "twoAC": 2091,
+        "firstAC": 3383
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12073",
+      "trainName": "Goa - Bangalore Garib Rath Express",
+      "sourceStationCode": "MAO",
+      "sourceCity": "Goa",
+      "destinationStationCode": "SBC",
+      "destinationCity": "Bangalore",
+      "distanceKm": 490,
+      "durationHours": 7.5,
+      "trainType": "Garib Rath Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 401,
+        "threeAC": 1014,
+        "twoAC": 1608,
+        "firstAC": 2597
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12074",
+      "trainName": "Goa - Hyderabad Jan Shatabdi Express",
+      "sourceStationCode": "MAO",
+      "sourceCity": "Goa",
+      "destinationStationCode": "SC",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 577,
+      "durationHours": 8.9,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 440,
+        "threeAC": 1114,
+        "twoAC": 1760,
+        "firstAC": 2844
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12075",
+      "trainName": "Goa - Jaipur Rajdhani Express",
+      "sourceStationCode": "MAO",
+      "sourceCity": "Goa",
+      "destinationStationCode": "JP",
+      "destinationCity": "Jaipur",
+      "distanceKm": 1355,
+      "durationHours": 15.9,
+      "trainType": "Rajdhani Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 790,
+        "threeAC": 2008,
+        "twoAC": 3121,
+        "firstAC": 5062
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12076",
+      "trainName": "Goa - Kochi Shatabdi Express",
+      "sourceStationCode": "MAO",
+      "sourceCity": "Goa",
+      "destinationStationCode": "ERS",
+      "destinationCity": "Kochi",
+      "distanceKm": 666,
+      "durationHours": 10.2,
+      "trainType": "Shatabdi Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 480,
+        "threeAC": 1216,
+        "twoAC": 1916,
+        "firstAC": 3098
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12077",
+      "trainName": "Goa - Varanasi Superfast Express",
+      "sourceStationCode": "MAO",
+      "sourceCity": "Goa",
+      "destinationStationCode": "BSB",
+      "destinationCity": "Varanasi",
+      "distanceKm": 1552,
+      "durationHours": 23.9,
+      "trainType": "Superfast Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 878,
+        "threeAC": 2235,
+        "twoAC": 3466,
+        "firstAC": 5623
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12078",
+      "trainName": "Goa - Agra Garib Rath Express",
+      "sourceStationCode": "MAO",
+      "sourceCity": "Goa",
+      "destinationStationCode": "AGC",
+      "destinationCity": "Agra",
+      "distanceKm": 1443,
+      "durationHours": 22.2,
+      "trainType": "Garib Rath Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 829,
+        "threeAC": 2109,
+        "twoAC": 3275,
+        "firstAC": 5313
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12079",
+      "trainName": "Jaipur - Delhi Superfast Express",
+      "sourceStationCode": "JP",
+      "sourceCity": "Jaipur",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 258,
+      "durationHours": 4,
+      "trainType": "Superfast Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 296,
+        "threeAC": 747,
+        "twoAC": 1202,
+        "firstAC": 1935
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12080",
+      "trainName": "Jaipur - Mumbai Garib Rath Express",
+      "sourceStationCode": "JP",
+      "sourceCity": "Jaipur",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 978,
+      "durationHours": 15,
+      "trainType": "Garib Rath Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 620,
+        "threeAC": 1575,
+        "twoAC": 2462,
+        "firstAC": 3987
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12081",
+      "trainName": "Jaipur - Chennai Vande Bharat Express",
+      "sourceStationCode": "JP",
+      "sourceCity": "Jaipur",
+      "destinationStationCode": "MAS",
+      "destinationCity": "Chennai",
+      "distanceKm": 1673,
+      "durationHours": 17.6,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 933,
+        "threeAC": 2374,
+        "twoAC": 3678,
+        "firstAC": 5968
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12082",
+      "trainName": "Jaipur - Bangalore Rajdhani Express",
+      "sourceStationCode": "JP",
+      "sourceCity": "Jaipur",
+      "destinationStationCode": "SBC",
+      "destinationCity": "Bangalore",
+      "distanceKm": 1616,
+      "durationHours": 19,
+      "trainType": "Rajdhani Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 907,
+        "threeAC": 2308,
+        "twoAC": 3578,
+        "firstAC": 5806
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12083",
+      "trainName": "Jaipur - Hyderabad Shatabdi Express",
+      "sourceStationCode": "JP",
+      "sourceCity": "Jaipur",
+      "destinationStationCode": "SC",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 1135,
+      "durationHours": 17.5,
+      "trainType": "Shatabdi Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 691,
+        "threeAC": 1755,
+        "twoAC": 2736,
+        "firstAC": 4435
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12084",
+      "trainName": "Jaipur - Goa Superfast Express",
+      "sourceStationCode": "JP",
+      "sourceCity": "Jaipur",
+      "destinationStationCode": "MAO",
+      "destinationCity": "Goa",
+      "distanceKm": 1355,
+      "durationHours": 20.8,
+      "trainType": "Superfast Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 790,
+        "threeAC": 2008,
+        "twoAC": 3121,
+        "firstAC": 5062
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12085",
+      "trainName": "Jaipur - Kochi Jan Shatabdi Express",
+      "sourceStationCode": "JP",
+      "sourceCity": "Jaipur",
+      "destinationStationCode": "ERS",
+      "destinationCity": "Kochi",
+      "distanceKm": 1950,
+      "durationHours": 30,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1058,
+        "threeAC": 2693,
+        "twoAC": 4163,
+        "firstAC": 6758
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12086",
+      "trainName": "Jaipur - Varanasi Vande Bharat Express",
+      "sourceStationCode": "JP",
+      "sourceCity": "Jaipur",
+      "destinationStationCode": "BSB",
+      "destinationCity": "Varanasi",
+      "distanceKm": 848,
+      "durationHours": 8.9,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 562,
+        "threeAC": 1425,
+        "twoAC": 2234,
+        "firstAC": 3617
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12087",
+      "trainName": "Jaipur - Agra Rajdhani Express",
+      "sourceStationCode": "JP",
+      "sourceCity": "Jaipur",
+      "destinationStationCode": "AGC",
+      "destinationCity": "Agra",
+      "distanceKm": 257,
+      "durationHours": 3,
+      "trainType": "Rajdhani Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 296,
+        "threeAC": 746,
+        "twoAC": 1200,
+        "firstAC": 1932
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12088",
+      "trainName": "Jaipur - Amritsar Shatabdi Express",
+      "sourceStationCode": "JP",
+      "sourceCity": "Jaipur",
+      "destinationStationCode": "ASR",
+      "destinationCity": "Amritsar",
+      "distanceKm": 552,
+      "durationHours": 8.5,
+      "trainType": "Shatabdi Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 428,
+        "threeAC": 1085,
+        "twoAC": 1716,
+        "firstAC": 2773
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12089",
+      "trainName": "Kochi - Delhi Vande Bharat Express",
+      "sourceStationCode": "ERS",
+      "sourceCity": "Kochi",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 2150,
+      "durationHours": 22.6,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1148,
+        "threeAC": 2923,
+        "twoAC": 4513,
+        "firstAC": 7328
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12090",
+      "trainName": "Kochi - Mumbai Rajdhani Express",
+      "sourceStationCode": "ERS",
+      "sourceCity": "Kochi",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 1106,
+      "durationHours": 13,
+      "trainType": "Rajdhani Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 678,
+        "threeAC": 1722,
+        "twoAC": 2686,
+        "firstAC": 4352
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12091",
+      "trainName": "Kochi - Bangalore Garib Rath Express",
+      "sourceStationCode": "ERS",
+      "sourceCity": "Kochi",
+      "destinationStationCode": "SBC",
+      "destinationCity": "Bangalore",
+      "distanceKm": 376,
+      "durationHours": 5.8,
+      "trainType": "Garib Rath Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 349,
+        "threeAC": 882,
+        "twoAC": 1408,
+        "firstAC": 2272
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12092",
+      "trainName": "Kochi - Hyderabad Jan Shatabdi Express",
+      "sourceStationCode": "ERS",
+      "sourceCity": "Kochi",
+      "destinationStationCode": "SC",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 896,
+      "durationHours": 13.8,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 583,
+        "threeAC": 1480,
+        "twoAC": 2318,
+        "firstAC": 3754
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12093",
+      "trainName": "Kochi - Goa Vande Bharat Express",
+      "sourceStationCode": "ERS",
+      "sourceCity": "Kochi",
+      "destinationStationCode": "MAO",
+      "destinationCity": "Goa",
+      "distanceKm": 666,
+      "durationHours": 7,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 480,
+        "threeAC": 1216,
+        "twoAC": 1916,
+        "firstAC": 3098
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12094",
+      "trainName": "Kochi - Jaipur Rajdhani Express",
+      "sourceStationCode": "ERS",
+      "sourceCity": "Kochi",
+      "destinationStationCode": "JP",
+      "destinationCity": "Jaipur",
+      "distanceKm": 1950,
+      "durationHours": 22.9,
+      "trainType": "Rajdhani Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1058,
+        "threeAC": 2693,
+        "twoAC": 4163,
+        "firstAC": 6758
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12095",
+      "trainName": "Kochi - Varanasi Superfast Express",
+      "sourceStationCode": "ERS",
+      "sourceCity": "Kochi",
+      "destinationStationCode": "BSB",
+      "destinationCity": "Varanasi",
+      "distanceKm": 1927,
+      "durationHours": 29.6,
+      "trainType": "Superfast Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1047,
+        "threeAC": 2666,
+        "twoAC": 4122,
+        "firstAC": 6692
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12096",
+      "trainName": "Kochi - Agra Garib Rath Express",
+      "sourceStationCode": "ERS",
+      "sourceCity": "Kochi",
+      "destinationStationCode": "AGC",
+      "destinationCity": "Agra",
+      "distanceKm": 1987,
+      "durationHours": 30.6,
+      "trainType": "Garib Rath Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1074,
+        "threeAC": 2735,
+        "twoAC": 4227,
+        "firstAC": 6863
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12097",
+      "trainName": "Kochi - Amritsar Jan Shatabdi Express",
+      "sourceStationCode": "ERS",
+      "sourceCity": "Kochi",
+      "destinationStationCode": "ASR",
+      "destinationCity": "Amritsar",
+      "distanceKm": 2497,
+      "durationHours": 38.4,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1304,
+        "threeAC": 3322,
+        "twoAC": 5120,
+        "firstAC": 8316
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12098",
+      "trainName": "Kochi - Haridwar Vande Bharat Express",
+      "sourceStationCode": "ERS",
+      "sourceCity": "Kochi",
+      "destinationStationCode": "HW",
+      "destinationCity": "Haridwar",
+      "distanceKm": 2307,
+      "durationHours": 24.3,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1218,
+        "threeAC": 3103,
+        "twoAC": 4787,
+        "firstAC": 7775
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12099",
+      "trainName": "Varanasi - Delhi Superfast Express",
+      "sourceStationCode": "BSB",
+      "sourceCity": "Varanasi",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 765,
+      "durationHours": 11.8,
+      "trainType": "Superfast Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 524,
+        "threeAC": 1330,
+        "twoAC": 2089,
+        "firstAC": 3380
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12100",
+      "trainName": "Varanasi - Mumbai Garib Rath Express",
+      "sourceStationCode": "BSB",
+      "sourceCity": "Varanasi",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 1379,
+      "durationHours": 21.2,
+      "trainType": "Garib Rath Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 801,
+        "threeAC": 2036,
+        "twoAC": 3163,
+        "firstAC": 5130
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12101",
+      "trainName": "Varanasi - Hyderabad Shatabdi Express",
+      "sourceStationCode": "BSB",
+      "sourceCity": "Varanasi",
+      "destinationStationCode": "SC",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 1044,
+      "durationHours": 16.1,
+      "trainType": "Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 650,
+        "threeAC": 1651,
+        "twoAC": 2577,
+        "firstAC": 4175
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12102",
+      "trainName": "Varanasi - Goa Superfast Express",
+      "sourceStationCode": "BSB",
+      "sourceCity": "Varanasi",
+      "destinationStationCode": "MAO",
+      "destinationCity": "Goa",
+      "distanceKm": 1552,
+      "durationHours": 23.9,
+      "trainType": "Superfast Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 878,
+        "threeAC": 2235,
+        "twoAC": 3466,
+        "firstAC": 5623
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12103",
+      "trainName": "Varanasi - Jaipur Garib Rath Express",
+      "sourceStationCode": "BSB",
+      "sourceCity": "Varanasi",
+      "destinationStationCode": "JP",
+      "destinationCity": "Jaipur",
+      "distanceKm": 848,
+      "durationHours": 13,
+      "trainType": "Garib Rath Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 562,
+        "threeAC": 1425,
+        "twoAC": 2234,
+        "firstAC": 3617
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12104",
+      "trainName": "Varanasi - Kochi Jan Shatabdi Express",
+      "sourceStationCode": "BSB",
+      "sourceCity": "Varanasi",
+      "destinationStationCode": "ERS",
+      "destinationCity": "Kochi",
+      "distanceKm": 1927,
+      "durationHours": 29.6,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1047,
+        "threeAC": 2666,
+        "twoAC": 4122,
+        "firstAC": 6692
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12105",
+      "trainName": "Varanasi - Agra Rajdhani Express",
+      "sourceStationCode": "BSB",
+      "sourceCity": "Varanasi",
+      "destinationStationCode": "AGC",
+      "destinationCity": "Agra",
+      "distanceKm": 610,
+      "durationHours": 7.2,
+      "trainType": "Rajdhani Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 455,
+        "threeAC": 1152,
+        "twoAC": 1818,
+        "firstAC": 2939
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12106",
+      "trainName": "Varanasi - Amritsar Shatabdi Express",
+      "sourceStationCode": "BSB",
+      "sourceCity": "Varanasi",
+      "destinationStationCode": "ASR",
+      "destinationCity": "Amritsar",
+      "distanceKm": 1182,
+      "durationHours": 18.2,
+      "trainType": "Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 712,
+        "threeAC": 1809,
+        "twoAC": 2819,
+        "firstAC": 4569
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12107",
+      "trainName": "Varanasi - Haridwar Superfast Express",
+      "sourceStationCode": "BSB",
+      "sourceCity": "Varanasi",
+      "destinationStationCode": "HW",
+      "destinationCity": "Haridwar",
+      "distanceKm": 769,
+      "durationHours": 11.8,
+      "trainType": "Superfast Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 526,
+        "threeAC": 1334,
+        "twoAC": 2096,
+        "firstAC": 3392
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12108",
+      "trainName": "Varanasi - Kalka Garib Rath Express",
+      "sourceStationCode": "BSB",
+      "sourceCity": "Varanasi",
+      "destinationStationCode": "KLK",
+      "destinationCity": "Kalka",
+      "distanceKm": 941,
+      "durationHours": 14.5,
+      "trainType": "Garib Rath Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 603,
+        "threeAC": 1532,
+        "twoAC": 2397,
+        "firstAC": 3882
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12109",
+      "trainName": "Agra - Delhi Vande Bharat Express",
+      "sourceStationCode": "AGC",
+      "sourceCity": "Agra",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 193,
+      "durationHours": 2,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 267,
+        "threeAC": 672,
+        "twoAC": 1088,
+        "firstAC": 1750
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12110",
+      "trainName": "Agra - Mumbai Rajdhani Express",
+      "sourceStationCode": "AGC",
+      "sourceCity": "Agra",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 1117,
+      "durationHours": 13.1,
+      "trainType": "Rajdhani Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 683,
+        "threeAC": 1735,
+        "twoAC": 2705,
+        "firstAC": 4383
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12111",
+      "trainName": "Agra - Goa Vande Bharat Express",
+      "sourceStationCode": "AGC",
+      "sourceCity": "Agra",
+      "destinationStationCode": "MAO",
+      "destinationCity": "Goa",
+      "distanceKm": 1443,
+      "durationHours": 15.2,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 829,
+        "threeAC": 2109,
+        "twoAC": 3275,
+        "firstAC": 5313
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12112",
+      "trainName": "Agra - Jaipur Rajdhani Express",
+      "sourceStationCode": "AGC",
+      "sourceCity": "Agra",
+      "destinationStationCode": "JP",
+      "destinationCity": "Jaipur",
+      "distanceKm": 257,
+      "durationHours": 3,
+      "trainType": "Rajdhani Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 296,
+        "threeAC": 746,
+        "twoAC": 1200,
+        "firstAC": 1932
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12113",
+      "trainName": "Agra - Kochi Shatabdi Express",
+      "sourceStationCode": "AGC",
+      "sourceCity": "Agra",
+      "destinationStationCode": "ERS",
+      "destinationCity": "Kochi",
+      "distanceKm": 1987,
+      "durationHours": 30.6,
+      "trainType": "Shatabdi Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1074,
+        "threeAC": 2735,
+        "twoAC": 4227,
+        "firstAC": 6863
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12114",
+      "trainName": "Agra - Varanasi Superfast Express",
+      "sourceStationCode": "AGC",
+      "sourceCity": "Agra",
+      "destinationStationCode": "BSB",
+      "destinationCity": "Varanasi",
+      "distanceKm": 610,
+      "durationHours": 9.4,
+      "trainType": "Superfast Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 455,
+        "threeAC": 1152,
+        "twoAC": 1818,
+        "firstAC": 2939
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12115",
+      "trainName": "Agra - Amritsar Jan Shatabdi Express",
+      "sourceStationCode": "AGC",
+      "sourceCity": "Agra",
+      "destinationStationCode": "ASR",
+      "destinationCity": "Amritsar",
+      "distanceKm": 629,
+      "durationHours": 9.7,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 463,
+        "threeAC": 1173,
+        "twoAC": 1851,
+        "firstAC": 2993
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12116",
+      "trainName": "Agra - Haridwar Vande Bharat Express",
+      "sourceStationCode": "AGC",
+      "sourceCity": "Agra",
+      "destinationStationCode": "HW",
+      "destinationCity": "Haridwar",
+      "distanceKm": 321,
+      "durationHours": 3.4,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 324,
+        "threeAC": 819,
+        "twoAC": 1312,
+        "firstAC": 2115
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12117",
+      "trainName": "Agra - Kalka Rajdhani Express",
+      "sourceStationCode": "AGC",
+      "sourceCity": "Agra",
+      "destinationStationCode": "KLK",
+      "destinationCity": "Kalka",
+      "distanceKm": 440,
+      "durationHours": 5.2,
+      "trainType": "Rajdhani Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 378,
+        "threeAC": 956,
+        "twoAC": 1520,
+        "firstAC": 2454
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12118",
+      "trainName": "Agra - Siliguri Shatabdi Express",
+      "sourceStationCode": "AGC",
+      "sourceCity": "Agra",
+      "destinationStationCode": "NJP",
+      "destinationCity": "Siliguri",
+      "distanceKm": 1201,
+      "durationHours": 18.5,
+      "trainType": "Shatabdi Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 720,
+        "threeAC": 1831,
+        "twoAC": 2852,
+        "firstAC": 4623
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12119",
+      "trainName": "Amritsar - Delhi Superfast Express",
+      "sourceStationCode": "ASR",
+      "sourceCity": "Amritsar",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 437,
+      "durationHours": 6.7,
+      "trainType": "Superfast Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 377,
+        "threeAC": 953,
+        "twoAC": 1515,
+        "firstAC": 2445
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12120",
+      "trainName": "Amritsar - Mumbai Garib Rath Express",
+      "sourceStationCode": "ASR",
+      "sourceCity": "Amritsar",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 1478,
+      "durationHours": 22.7,
+      "trainType": "Garib Rath Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 845,
+        "threeAC": 2150,
+        "twoAC": 3337,
+        "firstAC": 5412
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12121",
+      "trainName": "Amritsar - Jaipur Garib Rath Express",
+      "sourceStationCode": "ASR",
+      "sourceCity": "Amritsar",
+      "destinationStationCode": "JP",
+      "destinationCity": "Jaipur",
+      "distanceKm": 552,
+      "durationHours": 8.5,
+      "trainType": "Garib Rath Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 428,
+        "threeAC": 1085,
+        "twoAC": 1716,
+        "firstAC": 2773
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12122",
+      "trainName": "Amritsar - Kochi Jan Shatabdi Express",
+      "sourceStationCode": "ASR",
+      "sourceCity": "Amritsar",
+      "destinationStationCode": "ERS",
+      "destinationCity": "Kochi",
+      "distanceKm": 2497,
+      "durationHours": 38.4,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1304,
+        "threeAC": 3322,
+        "twoAC": 5120,
+        "firstAC": 8316
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12123",
+      "trainName": "Amritsar - Varanasi Vande Bharat Express",
+      "sourceStationCode": "ASR",
+      "sourceCity": "Amritsar",
+      "destinationStationCode": "BSB",
+      "destinationCity": "Varanasi",
+      "distanceKm": 1182,
+      "durationHours": 12.4,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 712,
+        "threeAC": 1809,
+        "twoAC": 2819,
+        "firstAC": 4569
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12124",
+      "trainName": "Amritsar - Agra Rajdhani Express",
+      "sourceStationCode": "ASR",
+      "sourceCity": "Amritsar",
+      "destinationStationCode": "AGC",
+      "destinationCity": "Agra",
+      "distanceKm": 629,
+      "durationHours": 7.4,
+      "trainType": "Rajdhani Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 463,
+        "threeAC": 1173,
+        "twoAC": 1851,
+        "firstAC": 2993
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12125",
+      "trainName": "Amritsar - Haridwar Superfast Express",
+      "sourceStationCode": "ASR",
+      "sourceCity": "Amritsar",
+      "destinationStationCode": "HW",
+      "destinationCity": "Haridwar",
+      "distanceKm": 424,
+      "durationHours": 6.5,
+      "trainType": "Superfast Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 371,
+        "threeAC": 938,
+        "twoAC": 1492,
+        "firstAC": 2408
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12126",
+      "trainName": "Amritsar - Kalka Garib Rath Express",
+      "sourceStationCode": "ASR",
+      "sourceCity": "Amritsar",
+      "destinationStationCode": "KLK",
+      "destinationCity": "Kalka",
+      "distanceKm": 255,
+      "durationHours": 3.9,
+      "trainType": "Garib Rath Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 295,
+        "threeAC": 743,
+        "twoAC": 1196,
+        "firstAC": 1927
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12127",
+      "trainName": "Amritsar - Siliguri Jan Shatabdi Express",
+      "sourceStationCode": "ASR",
+      "sourceCity": "Amritsar",
+      "destinationStationCode": "NJP",
+      "destinationCity": "Siliguri",
+      "distanceKm": 1661,
+      "durationHours": 25.6,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 927,
+        "threeAC": 2360,
+        "twoAC": 3657,
+        "firstAC": 5934
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12128",
+      "trainName": "Amritsar - Ooty Vande Bharat Express",
+      "sourceStationCode": "ASR",
+      "sourceCity": "Amritsar",
+      "destinationStationCode": "UAM",
+      "destinationCity": "Ooty",
+      "distanceKm": 2336,
+      "durationHours": 24.6,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "09:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1231,
+        "threeAC": 3136,
+        "twoAC": 4838,
+        "firstAC": 7858
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12129",
+      "trainName": "Haridwar - Delhi Vande Bharat Express",
+      "sourceStationCode": "HW",
+      "sourceCity": "Haridwar",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 184,
+      "durationHours": 1.9,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 263,
+        "threeAC": 662,
+        "twoAC": 1072,
+        "firstAC": 1724
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12130",
+      "trainName": "Haridwar - Mumbai Rajdhani Express",
+      "sourceStationCode": "HW",
+      "sourceCity": "Haridwar",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 1406,
+      "durationHours": 16.5,
+      "trainType": "Rajdhani Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 813,
+        "threeAC": 2067,
+        "twoAC": 3211,
+        "firstAC": 5207
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12131",
+      "trainName": "Haridwar - Kochi Shatabdi Express",
+      "sourceStationCode": "HW",
+      "sourceCity": "Haridwar",
+      "destinationStationCode": "ERS",
+      "destinationCity": "Kochi",
+      "distanceKm": 2307,
+      "durationHours": 35.5,
+      "trainType": "Shatabdi Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1218,
+        "threeAC": 3103,
+        "twoAC": 4787,
+        "firstAC": 7775
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12132",
+      "trainName": "Haridwar - Varanasi Superfast Express",
+      "sourceStationCode": "HW",
+      "sourceCity": "Haridwar",
+      "destinationStationCode": "BSB",
+      "destinationCity": "Varanasi",
+      "distanceKm": 769,
+      "durationHours": 11.8,
+      "trainType": "Superfast Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 526,
+        "threeAC": 1334,
+        "twoAC": 2096,
+        "firstAC": 3392
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12133",
+      "trainName": "Haridwar - Agra Garib Rath Express",
+      "sourceStationCode": "HW",
+      "sourceCity": "Haridwar",
+      "destinationStationCode": "AGC",
+      "destinationCity": "Agra",
+      "distanceKm": 321,
+      "durationHours": 4.9,
+      "trainType": "Garib Rath Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 324,
+        "threeAC": 819,
+        "twoAC": 1312,
+        "firstAC": 2115
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12134",
+      "trainName": "Haridwar - Amritsar Jan Shatabdi Express",
+      "sourceStationCode": "HW",
+      "sourceCity": "Haridwar",
+      "destinationStationCode": "ASR",
+      "destinationCity": "Amritsar",
+      "distanceKm": 424,
+      "durationHours": 6.5,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 371,
+        "threeAC": 938,
+        "twoAC": 1492,
+        "firstAC": 2408
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12135",
+      "trainName": "Haridwar - Kalka Rajdhani Express",
+      "sourceStationCode": "HW",
+      "sourceCity": "Haridwar",
+      "destinationStationCode": "KLK",
+      "destinationCity": "Kalka",
+      "distanceKm": 173,
+      "durationHours": 2,
+      "trainType": "Rajdhani Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 258,
+        "threeAC": 649,
+        "twoAC": 1053,
+        "firstAC": 1693
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12136",
+      "trainName": "Haridwar - Siliguri Shatabdi Express",
+      "sourceStationCode": "HW",
+      "sourceCity": "Haridwar",
+      "destinationStationCode": "NJP",
+      "destinationCity": "Siliguri",
+      "distanceKm": 1242,
+      "durationHours": 19.1,
+      "trainType": "Shatabdi Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 739,
+        "threeAC": 1878,
+        "twoAC": 2924,
+        "firstAC": 4740
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12137",
+      "trainName": "Haridwar - Ooty Superfast Express",
+      "sourceStationCode": "HW",
+      "sourceCity": "Haridwar",
+      "destinationStationCode": "UAM",
+      "destinationCity": "Ooty",
+      "distanceKm": 2139,
+      "durationHours": 32.9,
+      "trainType": "Superfast Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1143,
+        "threeAC": 2910,
+        "twoAC": 4493,
+        "firstAC": 7296
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12138",
+      "trainName": "Haridwar - Hosapete Garib Rath Express",
+      "sourceStationCode": "HW",
+      "sourceCity": "Haridwar",
+      "destinationStationCode": "HPT",
+      "destinationCity": "Hosapete",
+      "distanceKm": 1699,
+      "durationHours": 26.1,
+      "trainType": "Garib Rath Express",
+      "departureTime": "11:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 945,
+        "threeAC": 2404,
+        "twoAC": 3723,
+        "firstAC": 6042
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12139",
+      "trainName": "Kalka - Delhi Superfast Express",
+      "sourceStationCode": "KLK",
+      "sourceCity": "Kalka",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 254,
+      "durationHours": 3.9,
+      "trainType": "Superfast Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 294,
+        "threeAC": 742,
+        "twoAC": 1195,
+        "firstAC": 1924
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12140",
+      "trainName": "Kalka - Mumbai Garib Rath Express",
+      "sourceStationCode": "KLK",
+      "sourceCity": "Kalka",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 1447,
+      "durationHours": 22.3,
+      "trainType": "Garib Rath Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 831,
+        "threeAC": 2114,
+        "twoAC": 3282,
+        "firstAC": 5324
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12141",
+      "trainName": "Kalka - Varanasi Vande Bharat Express",
+      "sourceStationCode": "KLK",
+      "sourceCity": "Kalka",
+      "destinationStationCode": "BSB",
+      "destinationCity": "Varanasi",
+      "distanceKm": 941,
+      "durationHours": 9.9,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 603,
+        "threeAC": 1532,
+        "twoAC": 2397,
+        "firstAC": 3882
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12142",
+      "trainName": "Kalka - Agra Rajdhani Express",
+      "sourceStationCode": "KLK",
+      "sourceCity": "Kalka",
+      "destinationStationCode": "AGC",
+      "destinationCity": "Agra",
+      "distanceKm": 440,
+      "durationHours": 5.2,
+      "trainType": "Rajdhani Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 378,
+        "threeAC": 956,
+        "twoAC": 1520,
+        "firstAC": 2454
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12143",
+      "trainName": "Kalka - Amritsar Shatabdi Express",
+      "sourceStationCode": "KLK",
+      "sourceCity": "Kalka",
+      "destinationStationCode": "ASR",
+      "destinationCity": "Amritsar",
+      "distanceKm": 255,
+      "durationHours": 3.9,
+      "trainType": "Shatabdi Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 295,
+        "threeAC": 743,
+        "twoAC": 1196,
+        "firstAC": 1927
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12144",
+      "trainName": "Kalka - Haridwar Superfast Express",
+      "sourceStationCode": "KLK",
+      "sourceCity": "Kalka",
+      "destinationStationCode": "HW",
+      "destinationCity": "Haridwar",
+      "distanceKm": 173,
+      "durationHours": 2.7,
+      "trainType": "Superfast Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 258,
+        "threeAC": 649,
+        "twoAC": 1053,
+        "firstAC": 1693
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12145",
+      "trainName": "Kalka - Siliguri Jan Shatabdi Express",
+      "sourceStationCode": "KLK",
+      "sourceCity": "Kalka",
+      "destinationStationCode": "NJP",
+      "destinationCity": "Siliguri",
+      "distanceKm": 1407,
+      "durationHours": 21.6,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 813,
+        "threeAC": 2068,
+        "twoAC": 3212,
+        "firstAC": 5210
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12146",
+      "trainName": "Kalka - Ooty Vande Bharat Express",
+      "sourceStationCode": "KLK",
+      "sourceCity": "Kalka",
+      "destinationStationCode": "UAM",
+      "destinationCity": "Ooty",
+      "distanceKm": 2234,
+      "durationHours": 23.5,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1185,
+        "threeAC": 3019,
+        "twoAC": 4660,
+        "firstAC": 7567
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12147",
+      "trainName": "Kalka - Hosapete Rajdhani Express",
+      "sourceStationCode": "KLK",
+      "sourceCity": "Kalka",
+      "destinationStationCode": "HPT",
+      "destinationCity": "Hosapete",
+      "distanceKm": 1790,
+      "durationHours": 21.1,
+      "trainType": "Rajdhani Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 986,
+        "threeAC": 2509,
+        "twoAC": 3883,
+        "firstAC": 6302
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12148",
+      "trainName": "Kalka - Mysore Shatabdi Express",
+      "sourceStationCode": "KLK",
+      "sourceCity": "Kalka",
+      "destinationStationCode": "MYS",
+      "destinationCity": "Mysore",
+      "distanceKm": 2130,
+      "durationHours": 32.8,
+      "trainType": "Shatabdi Express",
+      "departureTime": "13:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1139,
+        "threeAC": 2900,
+        "twoAC": 4478,
+        "firstAC": 7271
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12149",
+      "trainName": "Siliguri - Delhi Vande Bharat Express",
+      "sourceStationCode": "NJP",
+      "sourceCity": "Siliguri",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1310,
+      "durationHours": 13.8,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 770,
+        "threeAC": 1956,
+        "twoAC": 3043,
+        "firstAC": 4934
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12150",
+      "trainName": "Siliguri - Mumbai Rajdhani Express",
+      "sourceStationCode": "NJP",
+      "sourceCity": "Siliguri",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 2004,
+      "durationHours": 23.6,
+      "trainType": "Rajdhani Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1082,
+        "threeAC": 2755,
+        "twoAC": 4257,
+        "firstAC": 6911
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12151",
+      "trainName": "Siliguri - Agra Garib Rath Express",
+      "sourceStationCode": "NJP",
+      "sourceCity": "Siliguri",
+      "destinationStationCode": "AGC",
+      "destinationCity": "Agra",
+      "distanceKm": 1201,
+      "durationHours": 18.5,
+      "trainType": "Garib Rath Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 720,
+        "threeAC": 1831,
+        "twoAC": 2852,
+        "firstAC": 4623
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12152",
+      "trainName": "Siliguri - Amritsar Jan Shatabdi Express",
+      "sourceStationCode": "NJP",
+      "sourceCity": "Siliguri",
+      "destinationStationCode": "ASR",
+      "destinationCity": "Amritsar",
+      "distanceKm": 1661,
+      "durationHours": 25.6,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 927,
+        "threeAC": 2360,
+        "twoAC": 3657,
+        "firstAC": 5934
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12153",
+      "trainName": "Siliguri - Haridwar Vande Bharat Express",
+      "sourceStationCode": "NJP",
+      "sourceCity": "Siliguri",
+      "destinationStationCode": "HW",
+      "destinationCity": "Haridwar",
+      "distanceKm": 1242,
+      "durationHours": 13.1,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 739,
+        "threeAC": 1878,
+        "twoAC": 2924,
+        "firstAC": 4740
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12154",
+      "trainName": "Siliguri - Kalka Rajdhani Express",
+      "sourceStationCode": "NJP",
+      "sourceCity": "Siliguri",
+      "destinationStationCode": "KLK",
+      "destinationCity": "Kalka",
+      "distanceKm": 1407,
+      "durationHours": 16.6,
+      "trainType": "Rajdhani Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 813,
+        "threeAC": 2068,
+        "twoAC": 3212,
+        "firstAC": 5210
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12155",
+      "trainName": "Siliguri - Ooty Superfast Express",
+      "sourceStationCode": "NJP",
+      "sourceCity": "Siliguri",
+      "destinationStationCode": "UAM",
+      "destinationCity": "Ooty",
+      "distanceKm": 2217,
+      "durationHours": 34.1,
+      "trainType": "Superfast Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1178,
+        "threeAC": 3000,
+        "twoAC": 4630,
+        "firstAC": 7518
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12156",
+      "trainName": "Siliguri - Hosapete Garib Rath Express",
+      "sourceStationCode": "NJP",
+      "sourceCity": "Siliguri",
+      "destinationStationCode": "HPT",
+      "destinationCity": "Hosapete",
+      "distanceKm": 1909,
+      "durationHours": 29.4,
+      "trainType": "Garib Rath Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1039,
+        "threeAC": 2645,
+        "twoAC": 4091,
+        "firstAC": 6641
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12157",
+      "trainName": "Siliguri - Mysore Jan Shatabdi Express",
+      "sourceStationCode": "NJP",
+      "sourceCity": "Siliguri",
+      "destinationStationCode": "MYS",
+      "destinationCity": "Mysore",
+      "distanceKm": 2138,
+      "durationHours": 32.9,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1142,
+        "threeAC": 2909,
+        "twoAC": 4492,
+        "firstAC": 7293
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12158",
+      "trainName": "Siliguri - Pondicherry Vande Bharat Express",
+      "sourceStationCode": "NJP",
+      "sourceCity": "Siliguri",
+      "destinationStationCode": "PDY",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 1965,
+      "durationHours": 20.7,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "15:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1064,
+        "threeAC": 2710,
+        "twoAC": 4189,
+        "firstAC": 6800
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12159",
+      "trainName": "Ooty - Delhi Superfast Express",
+      "sourceStationCode": "UAM",
+      "sourceCity": "Ooty",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1983,
+      "durationHours": 30.5,
+      "trainType": "Superfast Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1072,
+        "threeAC": 2730,
+        "twoAC": 4220,
+        "firstAC": 6852
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12160",
+      "trainName": "Ooty - Mumbai Garib Rath Express",
+      "sourceStationCode": "UAM",
+      "sourceCity": "Ooty",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 973,
+      "durationHours": 15,
+      "trainType": "Garib Rath Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 618,
+        "threeAC": 1569,
+        "twoAC": 2453,
+        "firstAC": 3973
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12161",
+      "trainName": "Ooty - Amritsar Shatabdi Express",
+      "sourceStationCode": "UAM",
+      "sourceCity": "Ooty",
+      "destinationStationCode": "ASR",
+      "destinationCity": "Amritsar",
+      "distanceKm": 2336,
+      "durationHours": 35.9,
+      "trainType": "Shatabdi Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1231,
+        "threeAC": 3136,
+        "twoAC": 4838,
+        "firstAC": 7858
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12162",
+      "trainName": "Ooty - Haridwar Superfast Express",
+      "sourceStationCode": "UAM",
+      "sourceCity": "Ooty",
+      "destinationStationCode": "HW",
+      "destinationCity": "Haridwar",
+      "distanceKm": 2139,
+      "durationHours": 32.9,
+      "trainType": "Superfast Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1143,
+        "threeAC": 2910,
+        "twoAC": 4493,
+        "firstAC": 7296
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12163",
+      "trainName": "Ooty - Kalka Garib Rath Express",
+      "sourceStationCode": "UAM",
+      "sourceCity": "Ooty",
+      "destinationStationCode": "KLK",
+      "destinationCity": "Kalka",
+      "distanceKm": 2234,
+      "durationHours": 34.4,
+      "trainType": "Garib Rath Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1185,
+        "threeAC": 3019,
+        "twoAC": 4660,
+        "firstAC": 7567
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12164",
+      "trainName": "Ooty - Siliguri Jan Shatabdi Express",
+      "sourceStationCode": "UAM",
+      "sourceCity": "Ooty",
+      "destinationStationCode": "NJP",
+      "destinationCity": "Siliguri",
+      "distanceKm": 2217,
+      "durationHours": 34.1,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1178,
+        "threeAC": 3000,
+        "twoAC": 4630,
+        "firstAC": 7518
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12165",
+      "trainName": "Ooty - Hosapete Rajdhani Express",
+      "sourceStationCode": "UAM",
+      "sourceCity": "Ooty",
+      "destinationStationCode": "HPT",
+      "destinationCity": "Hosapete",
+      "distanceKm": 446,
+      "durationHours": 5.2,
+      "trainType": "Rajdhani Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 381,
+        "threeAC": 963,
+        "twoAC": 1531,
+        "firstAC": 2471
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12166",
+      "trainName": "Ooty - Mysore Shatabdi Express",
+      "sourceStationCode": "UAM",
+      "sourceCity": "Ooty",
+      "destinationStationCode": "MYS",
+      "destinationCity": "Mysore",
+      "distanceKm": 105,
+      "durationHours": 1.6,
+      "trainType": "Shatabdi Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 227,
+        "threeAC": 571,
+        "twoAC": 934,
+        "firstAC": 1499
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12167",
+      "trainName": "Ooty - Pondicherry Superfast Express",
+      "sourceStationCode": "UAM",
+      "sourceCity": "Ooty",
+      "destinationStationCode": "PDY",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 365,
+      "durationHours": 5.6,
+      "trainType": "Superfast Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 344,
+        "threeAC": 870,
+        "twoAC": 1389,
+        "firstAC": 2240
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12168",
+      "trainName": "Ooty - Jaisalmer Garib Rath Express",
+      "sourceStationCode": "UAM",
+      "sourceCity": "Ooty",
+      "destinationStationCode": "JSM",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 1902,
+      "durationHours": 29.3,
+      "trainType": "Garib Rath Express",
+      "departureTime": "17:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1036,
+        "threeAC": 2637,
+        "twoAC": 4079,
+        "firstAC": 6621
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12169",
+      "trainName": "Hosapete - Delhi Vande Bharat Express",
+      "sourceStationCode": "HPT",
+      "sourceCity": "Hosapete",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1540,
+      "durationHours": 16.2,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 873,
+        "threeAC": 2221,
+        "twoAC": 3445,
+        "firstAC": 5589
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12170",
+      "trainName": "Hosapete - Mumbai Rajdhani Express",
+      "sourceStationCode": "HPT",
+      "sourceCity": "Hosapete",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 587,
+      "durationHours": 6.9,
+      "trainType": "Rajdhani Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 444,
+        "threeAC": 1125,
+        "twoAC": 1777,
+        "firstAC": 2873
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12171",
+      "trainName": "Hosapete - Haridwar Vande Bharat Express",
+      "sourceStationCode": "HPT",
+      "sourceCity": "Hosapete",
+      "destinationStationCode": "HW",
+      "destinationCity": "Haridwar",
+      "distanceKm": 1699,
+      "durationHours": 17.9,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 945,
+        "threeAC": 2404,
+        "twoAC": 3723,
+        "firstAC": 6042
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12172",
+      "trainName": "Hosapete - Kalka Rajdhani Express",
+      "sourceStationCode": "HPT",
+      "sourceCity": "Hosapete",
+      "destinationStationCode": "KLK",
+      "destinationCity": "Kalka",
+      "distanceKm": 1790,
+      "durationHours": 21.1,
+      "trainType": "Rajdhani Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 986,
+        "threeAC": 2509,
+        "twoAC": 3883,
+        "firstAC": 6302
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12173",
+      "trainName": "Hosapete - Siliguri Shatabdi Express",
+      "sourceStationCode": "HPT",
+      "sourceCity": "Hosapete",
+      "destinationStationCode": "NJP",
+      "destinationCity": "Siliguri",
+      "distanceKm": 1909,
+      "durationHours": 29.4,
+      "trainType": "Shatabdi Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1039,
+        "threeAC": 2645,
+        "twoAC": 4091,
+        "firstAC": 6641
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12174",
+      "trainName": "Hosapete - Ooty Superfast Express",
+      "sourceStationCode": "HPT",
+      "sourceCity": "Hosapete",
+      "destinationStationCode": "UAM",
+      "destinationCity": "Ooty",
+      "distanceKm": 446,
+      "durationHours": 6.9,
+      "trainType": "Superfast Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 381,
+        "threeAC": 963,
+        "twoAC": 1531,
+        "firstAC": 2471
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12175",
+      "trainName": "Hosapete - Mysore Jan Shatabdi Express",
+      "sourceStationCode": "HPT",
+      "sourceCity": "Hosapete",
+      "destinationStationCode": "MYS",
+      "destinationCity": "Mysore",
+      "distanceKm": 342,
+      "durationHours": 5.3,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 334,
+        "threeAC": 843,
+        "twoAC": 1349,
+        "firstAC": 2175
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12176",
+      "trainName": "Hosapete - Pondicherry Vande Bharat Express",
+      "sourceStationCode": "HPT",
+      "sourceCity": "Hosapete",
+      "destinationStationCode": "PDY",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 552,
+      "durationHours": 5.8,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 428,
+        "threeAC": 1085,
+        "twoAC": 1716,
+        "firstAC": 2773
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12177",
+      "trainName": "Hosapete - Jaisalmer Rajdhani Express",
+      "sourceStationCode": "HPT",
+      "sourceCity": "Hosapete",
+      "destinationStationCode": "JSM",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 1478,
+      "durationHours": 17.4,
+      "trainType": "Rajdhani Express",
+      "departureTime": "19:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 845,
+        "threeAC": 2150,
+        "twoAC": 3337,
+        "firstAC": 5412
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12178",
+      "trainName": "Mysore - Delhi Superfast Express",
+      "sourceStationCode": "MYS",
+      "sourceCity": "Mysore",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1879,
+      "durationHours": 28.9,
+      "trainType": "Superfast Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1026,
+        "threeAC": 2611,
+        "twoAC": 4038,
+        "firstAC": 6555
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12179",
+      "trainName": "Mysore - Mumbai Garib Rath Express",
+      "sourceStationCode": "MYS",
+      "sourceCity": "Mysore",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 879,
+      "durationHours": 13.5,
+      "trainType": "Garib Rath Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 576,
+        "threeAC": 1461,
+        "twoAC": 2288,
+        "firstAC": 3705
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12180",
+      "trainName": "Mysore - Kalka Garib Rath Express",
+      "sourceStationCode": "MYS",
+      "sourceCity": "Mysore",
+      "destinationStationCode": "KLK",
+      "destinationCity": "Kalka",
+      "distanceKm": 2130,
+      "durationHours": 32.8,
+      "trainType": "Garib Rath Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1139,
+        "threeAC": 2900,
+        "twoAC": 4478,
+        "firstAC": 7271
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12181",
+      "trainName": "Mysore - Siliguri Jan Shatabdi Express",
+      "sourceStationCode": "MYS",
+      "sourceCity": "Mysore",
+      "destinationStationCode": "NJP",
+      "destinationCity": "Siliguri",
+      "distanceKm": 2138,
+      "durationHours": 32.9,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1142,
+        "threeAC": 2909,
+        "twoAC": 4492,
+        "firstAC": 7293
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12182",
+      "trainName": "Mysore - Ooty Vande Bharat Express",
+      "sourceStationCode": "MYS",
+      "sourceCity": "Mysore",
+      "destinationStationCode": "UAM",
+      "destinationCity": "Ooty",
+      "distanceKm": 105,
+      "durationHours": 1.1,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 227,
+        "threeAC": 571,
+        "twoAC": 934,
+        "firstAC": 1499
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12183",
+      "trainName": "Mysore - Hosapete Rajdhani Express",
+      "sourceStationCode": "MYS",
+      "sourceCity": "Mysore",
+      "destinationStationCode": "HPT",
+      "destinationCity": "Hosapete",
+      "distanceKm": 342,
+      "durationHours": 4,
+      "trainType": "Rajdhani Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 334,
+        "threeAC": 843,
+        "twoAC": 1349,
+        "firstAC": 2175
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12184",
+      "trainName": "Mysore - Pondicherry Superfast Express",
+      "sourceStationCode": "MYS",
+      "sourceCity": "Mysore",
+      "destinationStationCode": "PDY",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 369,
+      "durationHours": 5.7,
+      "trainType": "Superfast Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 346,
+        "threeAC": 874,
+        "twoAC": 1396,
+        "firstAC": 2252
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12185",
+      "trainName": "Mysore - Jaisalmer Garib Rath Express",
+      "sourceStationCode": "MYS",
+      "sourceCity": "Mysore",
+      "destinationStationCode": "JSM",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 1802,
+      "durationHours": 27.7,
+      "trainType": "Garib Rath Express",
+      "departureTime": "21:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 991,
+        "threeAC": 2522,
+        "twoAC": 3904,
+        "firstAC": 6336
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12186",
+      "trainName": "Pondicherry - Delhi Vande Bharat Express",
+      "sourceStationCode": "PDY",
+      "sourceCity": "Pondicherry",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 1946,
+      "durationHours": 20.5,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1056,
+        "threeAC": 2688,
+        "twoAC": 4156,
+        "firstAC": 6746
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12187",
+      "trainName": "Pondicherry - Mumbai Rajdhani Express",
+      "sourceStationCode": "PDY",
+      "sourceCity": "Pondicherry",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 1139,
+      "durationHours": 13.4,
+      "trainType": "Rajdhani Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 693,
+        "threeAC": 1760,
+        "twoAC": 2743,
+        "firstAC": 4446
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12188",
+      "trainName": "Pondicherry - Siliguri Shatabdi Express",
+      "sourceStationCode": "PDY",
+      "sourceCity": "Pondicherry",
+      "destinationStationCode": "NJP",
+      "destinationCity": "Siliguri",
+      "distanceKm": 1965,
+      "durationHours": 30.2,
+      "trainType": "Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1064,
+        "threeAC": 2710,
+        "twoAC": 4189,
+        "firstAC": 6800
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12189",
+      "trainName": "Pondicherry - Ooty Superfast Express",
+      "sourceStationCode": "PDY",
+      "sourceCity": "Pondicherry",
+      "destinationStationCode": "UAM",
+      "destinationCity": "Ooty",
+      "distanceKm": 365,
+      "durationHours": 5.6,
+      "trainType": "Superfast Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 344,
+        "threeAC": 870,
+        "twoAC": 1389,
+        "firstAC": 2240
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12190",
+      "trainName": "Pondicherry - Hosapete Garib Rath Express",
+      "sourceStationCode": "PDY",
+      "sourceCity": "Pondicherry",
+      "destinationStationCode": "HPT",
+      "destinationCity": "Hosapete",
+      "distanceKm": 552,
+      "durationHours": 8.5,
+      "trainType": "Garib Rath Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 428,
+        "threeAC": 1085,
+        "twoAC": 1716,
+        "firstAC": 2773
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12191",
+      "trainName": "Pondicherry - Mysore Jan Shatabdi Express",
+      "sourceStationCode": "PDY",
+      "sourceCity": "Pondicherry",
+      "destinationStationCode": "MYS",
+      "destinationCity": "Mysore",
+      "distanceKm": 369,
+      "durationHours": 5.7,
+      "trainType": "Jan Shatabdi Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 346,
+        "threeAC": 874,
+        "twoAC": 1396,
+        "firstAC": 2252
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12192",
+      "trainName": "Pondicherry - Jaisalmer Rajdhani Express",
+      "sourceStationCode": "PDY",
+      "sourceCity": "Pondicherry",
+      "destinationStationCode": "JSM",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 2004,
+      "durationHours": 23.6,
+      "trainType": "Rajdhani Express",
+      "departureTime": "05:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1082,
+        "threeAC": 2755,
+        "twoAC": 4257,
+        "firstAC": 6911
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12193",
+      "trainName": "Jaisalmer - Delhi Superfast Express",
+      "sourceStationCode": "JSM",
+      "sourceCity": "Jaisalmer",
+      "destinationStationCode": "NDLS",
+      "destinationCity": "Delhi",
+      "distanceKm": 751,
+      "durationHours": 11.6,
+      "trainType": "Superfast Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 518,
+        "threeAC": 1314,
+        "twoAC": 2064,
+        "firstAC": 3340
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12194",
+      "trainName": "Jaisalmer - Mumbai Garib Rath Express",
+      "sourceStationCode": "JSM",
+      "sourceCity": "Jaisalmer",
+      "destinationStationCode": "CSMT",
+      "destinationCity": "Mumbai",
+      "distanceKm": 942,
+      "durationHours": 14.5,
+      "trainType": "Garib Rath Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 604,
+        "threeAC": 1533,
+        "twoAC": 2399,
+        "firstAC": 3885
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12195",
+      "trainName": "Jaisalmer - Ooty Vande Bharat Express",
+      "sourceStationCode": "JSM",
+      "sourceCity": "Jaisalmer",
+      "destinationStationCode": "UAM",
+      "destinationCity": "Ooty",
+      "distanceKm": 1902,
+      "durationHours": 20,
+      "trainType": "Vande Bharat Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1036,
+        "threeAC": 2637,
+        "twoAC": 4079,
+        "firstAC": 6621
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12196",
+      "trainName": "Jaisalmer - Hosapete Rajdhani Express",
+      "sourceStationCode": "JSM",
+      "sourceCity": "Jaisalmer",
+      "destinationStationCode": "HPT",
+      "destinationCity": "Hosapete",
+      "distanceKm": 1478,
+      "durationHours": 17.4,
+      "trainType": "Rajdhani Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 845,
+        "threeAC": 2150,
+        "twoAC": 3337,
+        "firstAC": 5412
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12197",
+      "trainName": "Jaisalmer - Mysore Shatabdi Express",
+      "sourceStationCode": "JSM",
+      "sourceCity": "Jaisalmer",
+      "destinationStationCode": "MYS",
+      "destinationCity": "Mysore",
+      "distanceKm": 1802,
+      "durationHours": 27.7,
+      "trainType": "Shatabdi Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 991,
+        "threeAC": 2522,
+        "twoAC": 3904,
+        "firstAC": 6336
+      },
+      "pantryAvailable": true
+    },
+    {
+      "trainNumber": "12198",
+      "trainName": "Jaisalmer - Pondicherry Superfast Express",
+      "sourceStationCode": "JSM",
+      "sourceCity": "Jaisalmer",
+      "destinationStationCode": "PDY",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 2004,
+      "durationHours": 30.8,
+      "trainType": "Superfast Express",
+      "departureTime": "07:30",
+      "daysOfRun": [
+        "DAILY"
+      ],
+      "classesAvailable": [
+        "1A",
+        "2A",
+        "3A",
+        "SL"
+      ],
+      "fares": {
+        "sleeper": 1082,
+        "threeAC": 2755,
+        "twoAC": 4257,
+        "firstAC": 6911
+      },
+      "pantryAvailable": true
+    }
+  ]
+}
