@@ -1,0 +1,549 @@
+{
+  "totalServices": 17,
+  "waterTransit": [
+    {
+      "serviceId": "water-transit-1",
+      "region": "Kerala Backwaters",
+      "terminalHub": "Alleppey (Alappuzha) Jetty",
+      "routeName": "Alleppey - Kottayam",
+      "vesselType": "SOLAR_POWERED_FERRY",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-2",
+      "region": "Kerala Backwaters",
+      "terminalHub": "Alleppey (Alappuzha) Jetty",
+      "routeName": "Alleppey - Nedumudy",
+      "vesselType": "SOLAR_POWERED_FERRY",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-3",
+      "region": "Kerala Backwaters",
+      "terminalHub": "Alleppey (Alappuzha) Jetty",
+      "routeName": "Alleppey - Kumarakom",
+      "vesselType": "SOLAR_POWERED_FERRY",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-4",
+      "region": "Kerala Backwaters",
+      "terminalHub": "Alleppey (Alappuzha) Jetty",
+      "routeName": "Alleppey - Kollam Long-Haul",
+      "vesselType": "SOLAR_POWERED_FERRY",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-5",
+      "region": "Goa Coastal Waters",
+      "terminalHub": "Panaji River Front",
+      "routeName": "Panaji - Betim Ferry",
+      "vesselType": "HIGH_SPEED_CATAMARAN",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-6",
+      "region": "Goa Coastal Waters",
+      "terminalHub": "Panaji River Front",
+      "routeName": "Old Goa - Divar Island",
+      "vesselType": "HIGH_SPEED_CATAMARAN",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-7",
+      "region": "Goa Coastal Waters",
+      "terminalHub": "Panaji River Front",
+      "routeName": "Ribandar - Chorao Island",
+      "vesselType": "HIGH_SPEED_CATAMARAN",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-8",
+      "region": "Goa Coastal Waters",
+      "terminalHub": "Panaji River Front",
+      "routeName": "Cortalim - Agassaim River Crossing",
+      "vesselType": "HIGH_SPEED_CATAMARAN",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-9",
+      "region": "Mumbai Coastal",
+      "terminalHub": "Gateway of India",
+      "routeName": "Gateway - Mandwa (Alibaug)",
+      "vesselType": "HIGH_SPEED_CATAMARAN",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-10",
+      "region": "Mumbai Coastal",
+      "terminalHub": "Gateway of India",
+      "routeName": "Gateway - Elephanta Caves",
+      "vesselType": "HIGH_SPEED_CATAMARAN",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-11",
+      "region": "Mumbai Coastal",
+      "terminalHub": "Gateway of India",
+      "routeName": "Bhaucha Dhakka - Mandwa Ro-Pax Ferry",
+      "vesselType": "HIGH_SPEED_CATAMARAN",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-12",
+      "region": "Varanasi Ganga Ghats",
+      "terminalHub": "Dashashwamedh Ghat",
+      "routeName": "Assi Ghat - Dashashwamedh Heritage Boat",
+      "vesselType": "WOODEN_HERITAGE_BAJRA",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-13",
+      "region": "Varanasi Ganga Ghats",
+      "terminalHub": "Dashashwamedh Ghat",
+      "routeName": "Manikarnika - Rajghat Morning Aarti Tour",
+      "vesselType": "WOODEN_HERITAGE_BAJRA",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-14",
+      "region": "Varanasi Ganga Ghats",
+      "terminalHub": "Dashashwamedh Ghat",
+      "routeName": "Panchganga - Ramnagar Fort River Cruise",
+      "vesselType": "WOODEN_HERITAGE_BAJRA",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "NORMAL"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-15",
+      "region": "Andaman & Nicobar",
+      "terminalHub": "Phoenix Bay Jetty Port Blair",
+      "routeName": "Port Blair - Swaraj Dweep (Havelock)",
+      "vesselType": "HIGH_SPEED_CATAMARAN",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "WEATHER_PERMITTING"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-16",
+      "region": "Andaman & Nicobar",
+      "terminalHub": "Phoenix Bay Jetty Port Blair",
+      "routeName": "Swaraj Dweep - Shaheed Dweep (Neil)",
+      "vesselType": "HIGH_SPEED_CATAMARAN",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "WEATHER_PERMITTING"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    },
+    {
+      "serviceId": "water-transit-17",
+      "region": "Andaman & Nicobar",
+      "terminalHub": "Phoenix Bay Jetty Port Blair",
+      "routeName": "Port Blair - Baratang Island Jetty",
+      "vesselType": "HIGH_SPEED_CATAMARAN",
+      "operatingSchedule": {
+        "firstDeparture": "06:00",
+        "lastDeparture": "20:30",
+        "frequencyMinutes": 30,
+        "seasonalMonsoonOperation": "WEATHER_PERMITTING"
+      },
+      "fareTiers": [
+        {
+          "class": "General Deck",
+          "fareInr": 40
+        },
+        {
+          "class": "Upper Observation Deck",
+          "fareInr": 120
+        },
+        {
+          "class": "VIP Air-Conditioned Cabin",
+          "fareInr": 350
+        }
+      ],
+      "safetyCertifications": {
+        "lifejacketsAvailable": true,
+        "merchantNavyCertifiedCrew": true,
+        "fireSuppressionSystem": true
+      }
+    }
+  ]
+}

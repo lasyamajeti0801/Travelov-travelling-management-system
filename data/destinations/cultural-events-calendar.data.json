@@ -1,0 +1,112 @@
+{
+  "totalFestivals": 9,
+  "festivals": [
+    {
+      "festivalId": "fest-1",
+      "name": "Diwali (Festival of Lights)",
+      "celebrationSeason": "OCT_NOV",
+      "participatingDestinations": [
+        "Varanasi",
+        "Jaipur",
+        "Amritsar",
+        "Delhi",
+        "Ayodhya"
+      ],
+      "culturalSignificance": "Grand oil lamps, Ganga fireworks, Golden Temple illumination.",
+      "visitorTips": "Advance hotel reservations 3 months prior essential due to peak festive crowd surges.",
+      "localTreats": "Festive regional sweets prepared exclusively during the event week."
+    },
+    {
+      "festivalId": "fest-2",
+      "name": "Holi (Festival of Colors)",
+      "celebrationSeason": "MARCH",
+      "participatingDestinations": [
+        "Mathura",
+        "Vrindavan",
+        "Jaipur",
+        "Pushkar",
+        "Udaipur"
+      ],
+      "culturalSignificance": "Gulal colors, royal palace processions, folk music.",
+      "visitorTips": "Advance hotel reservations 3 months prior essential due to peak festive crowd surges.",
+      "localTreats": "Festive regional sweets prepared exclusively during the event week."
+    },
+    {
+      "festivalId": "fest-3",
+      "name": "Goa Carnival",
+      "celebrationSeason": "FEBRUARY",
+      "participatingDestinations": [
+        "Goa (Panaji, Margao, Mapusa)"
+      ],
+      "culturalSignificance": "King Momo parade, samba floats, street dancers, masquerade.",
+      "visitorTips": "Advance hotel reservations 3 months prior essential due to peak festive crowd surges.",
+      "localTreats": "Festive regional sweets prepared exclusively during the event week."
+    },
+    {
+      "festivalId": "fest-4",
+      "name": "Pushkar Camel Fair",
+      "celebrationSeason": "NOVEMBER",
+      "participatingDestinations": [
+        "Pushkar / Jaipur"
+      ],
+      "culturalSignificance": "World largest livestock fair, hot air balloons, desert dances.",
+      "visitorTips": "Advance hotel reservations 3 months prior essential due to peak festive crowd surges.",
+      "localTreats": "Festive regional sweets prepared exclusively during the event week."
+    },
+    {
+      "festivalId": "fest-5",
+      "name": "Hemis Monastery Festival",
+      "celebrationSeason": "JUNE_JULY",
+      "participatingDestinations": [
+        "Leh Ladakh"
+      ],
+      "culturalSignificance": "Sacred cham mask dances, silk thangka display, Tibetan trumpet fanfares.",
+      "visitorTips": "Advance hotel reservations 3 months prior essential due to peak festive crowd surges.",
+      "localTreats": "Festive regional sweets prepared exclusively during the event week."
+    },
+    {
+      "festivalId": "fest-6",
+      "name": "Onam Grand Festival",
+      "celebrationSeason": "AUG_SEP",
+      "participatingDestinations": [
+        "Kerala (Kochi, Alleppey, Trivandrum)"
+      ],
+      "culturalSignificance": "Nehru Trophy Snake Boat Race, tiger dance (Pulikali), floral rangoli carpet (Pookkalam).",
+      "visitorTips": "Advance hotel reservations 3 months prior essential due to peak festive crowd surges.",
+      "localTreats": "Festive regional sweets prepared exclusively during the event week."
+    },
+    {
+      "festivalId": "fest-7",
+      "name": "Mysore Dasara Procession",
+      "celebrationSeason": "OCTOBER",
+      "participatingDestinations": [
+        "Mysore"
+      ],
+      "culturalSignificance": "Illuminated Mysore Palace (100,000 bulbs), royal elephant procession with golden howdah.",
+      "visitorTips": "Advance hotel reservations 3 months prior essential due to peak festive crowd surges.",
+      "localTreats": "Festive regional sweets prepared exclusively during the event week."
+    },
+    {
+      "festivalId": "fest-8",
+      "name": "Ganga Mahotsav & Dev Deepawali",
+      "celebrationSeason": "NOVEMBER",
+      "participatingDestinations": [
+        "Varanasi"
+      ],
+      "culturalSignificance": "One million earthen lamps lit across all 84 ghats on Karthik Poornima.",
+      "visitorTips": "Advance hotel reservations 3 months prior essential due to peak festive crowd surges.",
+      "localTreats": "Festive regional sweets prepared exclusively during the event week."
+    },
+    {
+      "festivalId": "fest-9",
+      "name": "Rishikesh International Yoga Festival",
+      "celebrationSeason": "MARCH",
+      "participatingDestinations": [
+        "Rishikesh"
+      ],
+      "culturalSignificance": "Global gathering of yoga masters, spiritual discourses on the banks of holy Ganga.",
+      "visitorTips": "Advance hotel reservations 3 months prior essential due to peak festive crowd surges.",
+      "localTreats": "Festive regional sweets prepared exclusively during the event week."
+    }
+  ]
+}
