@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-jaipur",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-jaipur-stop-1",
+      "name": "Jaipur Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7673
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaipur-stop-2",
+      "name": "Jaipur Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.8974,
+        "lng": 75.7723
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaipur-stop-3",
+      "name": "Jaipur Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9024,
+        "lng": 75.7773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaipur-stop-4",
+      "name": "Jaipur Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9074,
+        "lng": 75.7823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaipur-stop-5",
+      "name": "Jaipur Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaipur-stop-6",
+      "name": "Jaipur Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9174,
+        "lng": 75.7923
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaipur-stop-7",
+      "name": "Jaipur Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9224,
+        "lng": 75.7973
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaipur-stop-8",
+      "name": "Jaipur Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9274,
+        "lng": 75.8023
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaipur-stop-9",
+      "name": "Jaipur Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7673
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaipur-stop-10",
+      "name": "Jaipur Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.8974,
+        "lng": 75.7723
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaipur-stop-11",
+      "name": "Jaipur Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9024,
+        "lng": 75.7773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaipur-stop-12",
+      "name": "Jaipur Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9074,
+        "lng": 75.7823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaipur-stop-13",
+      "name": "Jaipur Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaipur-stop-14",
+      "name": "Jaipur Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9174,
+        "lng": 75.7923
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaipur-stop-15",
+      "name": "Jaipur Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9224,
+        "lng": 75.7973
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaipur-stop-16",
+      "name": "Jaipur Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9274,
+        "lng": 75.8023
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaipur-stop-17",
+      "name": "Jaipur Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7673
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaipur-stop-18",
+      "name": "Jaipur Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.8974,
+        "lng": 75.7723
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaipur-stop-19",
+      "name": "Jaipur Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9024,
+        "lng": 75.7773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaipur-stop-20",
+      "name": "Jaipur Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9074,
+        "lng": 75.7823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaipur-stop-21",
+      "name": "Jaipur Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaipur-stop-22",
+      "name": "Jaipur Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9174,
+        "lng": 75.7923
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaipur-stop-23",
+      "name": "Jaipur Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9224,
+        "lng": 75.7973
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaipur-stop-24",
+      "name": "Jaipur Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9274,
+        "lng": 75.8023
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaipur-stop-25",
+      "name": "Jaipur Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7673
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaipur-stop-26",
+      "name": "Jaipur Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.8974,
+        "lng": 75.7723
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaipur-stop-27",
+      "name": "Jaipur Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9024,
+        "lng": 75.7773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaipur-stop-28",
+      "name": "Jaipur Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9074,
+        "lng": 75.7823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaipur-stop-29",
+      "name": "Jaipur Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaipur-stop-30",
+      "name": "Jaipur Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaipur",
+      "coordinates": {
+        "lat": 26.9174,
+        "lng": 75.7923
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}

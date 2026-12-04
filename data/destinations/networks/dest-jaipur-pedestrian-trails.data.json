@@ -1,0 +1,2280 @@
+{
+  "destinationId": "dest-jaipur",
+  "totalTrailNodes": 120,
+  "totalTrailEdges": 119,
+  "trailNodes": [
+    {
+      "id": "dest-jaipur-trail-node-1",
+      "name": "Jaipur Trail Landmark 1",
+      "coordinates": {
+        "lat": 26.8844,
+        "lng": 75.7713
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-2",
+      "name": "Jaipur Trail Landmark 2",
+      "coordinates": {
+        "lat": 26.8884,
+        "lng": 75.7713
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-3",
+      "name": "Jaipur Trail Landmark 3",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7713
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-4",
+      "name": "Jaipur Trail Landmark 4",
+      "coordinates": {
+        "lat": 26.8964,
+        "lng": 75.7713
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-5",
+      "name": "Jaipur Trail Landmark 5",
+      "coordinates": {
+        "lat": 26.9004,
+        "lng": 75.7713
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-6",
+      "name": "Jaipur Trail Landmark 6",
+      "coordinates": {
+        "lat": 26.9044,
+        "lng": 75.7713
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-7",
+      "name": "Jaipur Trail Landmark 7",
+      "coordinates": {
+        "lat": 26.9084,
+        "lng": 75.7713
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-8",
+      "name": "Jaipur Trail Landmark 8",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7713
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-9",
+      "name": "Jaipur Trail Landmark 9",
+      "coordinates": {
+        "lat": 26.9164,
+        "lng": 75.7713
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-10",
+      "name": "Jaipur Trail Landmark 10",
+      "coordinates": {
+        "lat": 26.9204,
+        "lng": 75.7713
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-11",
+      "name": "Jaipur Trail Landmark 11",
+      "coordinates": {
+        "lat": 26.9244,
+        "lng": 75.7713
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-12",
+      "name": "Jaipur Trail Landmark 12",
+      "coordinates": {
+        "lat": 26.9284,
+        "lng": 75.7713
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-13",
+      "name": "Jaipur Trail Landmark 13",
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.7713
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-14",
+      "name": "Jaipur Trail Landmark 14",
+      "coordinates": {
+        "lat": 26.9364,
+        "lng": 75.7713
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-15",
+      "name": "Jaipur Trail Landmark 15",
+      "coordinates": {
+        "lat": 26.9404,
+        "lng": 75.7713
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-16",
+      "name": "Jaipur Trail Landmark 16",
+      "coordinates": {
+        "lat": 26.8844,
+        "lng": 75.7753
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-17",
+      "name": "Jaipur Trail Landmark 17",
+      "coordinates": {
+        "lat": 26.8884,
+        "lng": 75.7753
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-18",
+      "name": "Jaipur Trail Landmark 18",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7753
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-19",
+      "name": "Jaipur Trail Landmark 19",
+      "coordinates": {
+        "lat": 26.8964,
+        "lng": 75.7753
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-20",
+      "name": "Jaipur Trail Landmark 20",
+      "coordinates": {
+        "lat": 26.9004,
+        "lng": 75.7753
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-21",
+      "name": "Jaipur Trail Landmark 21",
+      "coordinates": {
+        "lat": 26.9044,
+        "lng": 75.7753
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-22",
+      "name": "Jaipur Trail Landmark 22",
+      "coordinates": {
+        "lat": 26.9084,
+        "lng": 75.7753
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-23",
+      "name": "Jaipur Trail Landmark 23",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7753
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-24",
+      "name": "Jaipur Trail Landmark 24",
+      "coordinates": {
+        "lat": 26.9164,
+        "lng": 75.7753
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-25",
+      "name": "Jaipur Trail Landmark 25",
+      "coordinates": {
+        "lat": 26.9204,
+        "lng": 75.7753
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-26",
+      "name": "Jaipur Trail Landmark 26",
+      "coordinates": {
+        "lat": 26.9244,
+        "lng": 75.7753
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-27",
+      "name": "Jaipur Trail Landmark 27",
+      "coordinates": {
+        "lat": 26.9284,
+        "lng": 75.7753
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-28",
+      "name": "Jaipur Trail Landmark 28",
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.7753
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-29",
+      "name": "Jaipur Trail Landmark 29",
+      "coordinates": {
+        "lat": 26.9364,
+        "lng": 75.7753
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-30",
+      "name": "Jaipur Trail Landmark 30",
+      "coordinates": {
+        "lat": 26.9404,
+        "lng": 75.7753
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-31",
+      "name": "Jaipur Trail Landmark 31",
+      "coordinates": {
+        "lat": 26.8844,
+        "lng": 75.7793
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-32",
+      "name": "Jaipur Trail Landmark 32",
+      "coordinates": {
+        "lat": 26.8884,
+        "lng": 75.7793
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-33",
+      "name": "Jaipur Trail Landmark 33",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7793
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-34",
+      "name": "Jaipur Trail Landmark 34",
+      "coordinates": {
+        "lat": 26.8964,
+        "lng": 75.7793
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-35",
+      "name": "Jaipur Trail Landmark 35",
+      "coordinates": {
+        "lat": 26.9004,
+        "lng": 75.7793
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-36",
+      "name": "Jaipur Trail Landmark 36",
+      "coordinates": {
+        "lat": 26.9044,
+        "lng": 75.7793
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-37",
+      "name": "Jaipur Trail Landmark 37",
+      "coordinates": {
+        "lat": 26.9084,
+        "lng": 75.7793
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-38",
+      "name": "Jaipur Trail Landmark 38",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7793
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-39",
+      "name": "Jaipur Trail Landmark 39",
+      "coordinates": {
+        "lat": 26.9164,
+        "lng": 75.7793
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-40",
+      "name": "Jaipur Trail Landmark 40",
+      "coordinates": {
+        "lat": 26.9204,
+        "lng": 75.7793
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-41",
+      "name": "Jaipur Trail Landmark 41",
+      "coordinates": {
+        "lat": 26.9244,
+        "lng": 75.7793
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-42",
+      "name": "Jaipur Trail Landmark 42",
+      "coordinates": {
+        "lat": 26.9284,
+        "lng": 75.7793
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-43",
+      "name": "Jaipur Trail Landmark 43",
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.7793
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-44",
+      "name": "Jaipur Trail Landmark 44",
+      "coordinates": {
+        "lat": 26.9364,
+        "lng": 75.7793
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-45",
+      "name": "Jaipur Trail Landmark 45",
+      "coordinates": {
+        "lat": 26.9404,
+        "lng": 75.7793
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-46",
+      "name": "Jaipur Trail Landmark 46",
+      "coordinates": {
+        "lat": 26.8844,
+        "lng": 75.7833
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-47",
+      "name": "Jaipur Trail Landmark 47",
+      "coordinates": {
+        "lat": 26.8884,
+        "lng": 75.7833
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-48",
+      "name": "Jaipur Trail Landmark 48",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7833
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-49",
+      "name": "Jaipur Trail Landmark 49",
+      "coordinates": {
+        "lat": 26.8964,
+        "lng": 75.7833
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-50",
+      "name": "Jaipur Trail Landmark 50",
+      "coordinates": {
+        "lat": 26.9004,
+        "lng": 75.7833
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-51",
+      "name": "Jaipur Trail Landmark 51",
+      "coordinates": {
+        "lat": 26.9044,
+        "lng": 75.7833
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-52",
+      "name": "Jaipur Trail Landmark 52",
+      "coordinates": {
+        "lat": 26.9084,
+        "lng": 75.7833
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-53",
+      "name": "Jaipur Trail Landmark 53",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7833
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-54",
+      "name": "Jaipur Trail Landmark 54",
+      "coordinates": {
+        "lat": 26.9164,
+        "lng": 75.7833
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-55",
+      "name": "Jaipur Trail Landmark 55",
+      "coordinates": {
+        "lat": 26.9204,
+        "lng": 75.7833
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-56",
+      "name": "Jaipur Trail Landmark 56",
+      "coordinates": {
+        "lat": 26.9244,
+        "lng": 75.7833
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-57",
+      "name": "Jaipur Trail Landmark 57",
+      "coordinates": {
+        "lat": 26.9284,
+        "lng": 75.7833
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-58",
+      "name": "Jaipur Trail Landmark 58",
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.7833
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-59",
+      "name": "Jaipur Trail Landmark 59",
+      "coordinates": {
+        "lat": 26.9364,
+        "lng": 75.7833
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-60",
+      "name": "Jaipur Trail Landmark 60",
+      "coordinates": {
+        "lat": 26.9404,
+        "lng": 75.7833
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-61",
+      "name": "Jaipur Trail Landmark 61",
+      "coordinates": {
+        "lat": 26.8844,
+        "lng": 75.7873
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-62",
+      "name": "Jaipur Trail Landmark 62",
+      "coordinates": {
+        "lat": 26.8884,
+        "lng": 75.7873
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-63",
+      "name": "Jaipur Trail Landmark 63",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7873
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-64",
+      "name": "Jaipur Trail Landmark 64",
+      "coordinates": {
+        "lat": 26.8964,
+        "lng": 75.7873
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-65",
+      "name": "Jaipur Trail Landmark 65",
+      "coordinates": {
+        "lat": 26.9004,
+        "lng": 75.7873
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-66",
+      "name": "Jaipur Trail Landmark 66",
+      "coordinates": {
+        "lat": 26.9044,
+        "lng": 75.7873
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-67",
+      "name": "Jaipur Trail Landmark 67",
+      "coordinates": {
+        "lat": 26.9084,
+        "lng": 75.7873
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-68",
+      "name": "Jaipur Trail Landmark 68",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7873
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-69",
+      "name": "Jaipur Trail Landmark 69",
+      "coordinates": {
+        "lat": 26.9164,
+        "lng": 75.7873
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-70",
+      "name": "Jaipur Trail Landmark 70",
+      "coordinates": {
+        "lat": 26.9204,
+        "lng": 75.7873
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-71",
+      "name": "Jaipur Trail Landmark 71",
+      "coordinates": {
+        "lat": 26.9244,
+        "lng": 75.7873
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-72",
+      "name": "Jaipur Trail Landmark 72",
+      "coordinates": {
+        "lat": 26.9284,
+        "lng": 75.7873
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-73",
+      "name": "Jaipur Trail Landmark 73",
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.7873
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-74",
+      "name": "Jaipur Trail Landmark 74",
+      "coordinates": {
+        "lat": 26.9364,
+        "lng": 75.7873
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-75",
+      "name": "Jaipur Trail Landmark 75",
+      "coordinates": {
+        "lat": 26.9404,
+        "lng": 75.7873
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-76",
+      "name": "Jaipur Trail Landmark 76",
+      "coordinates": {
+        "lat": 26.8844,
+        "lng": 75.7913
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-77",
+      "name": "Jaipur Trail Landmark 77",
+      "coordinates": {
+        "lat": 26.8884,
+        "lng": 75.7913
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-78",
+      "name": "Jaipur Trail Landmark 78",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7913
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-79",
+      "name": "Jaipur Trail Landmark 79",
+      "coordinates": {
+        "lat": 26.8964,
+        "lng": 75.7913
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-80",
+      "name": "Jaipur Trail Landmark 80",
+      "coordinates": {
+        "lat": 26.9004,
+        "lng": 75.7913
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-81",
+      "name": "Jaipur Trail Landmark 81",
+      "coordinates": {
+        "lat": 26.9044,
+        "lng": 75.7913
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-82",
+      "name": "Jaipur Trail Landmark 82",
+      "coordinates": {
+        "lat": 26.9084,
+        "lng": 75.7913
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-83",
+      "name": "Jaipur Trail Landmark 83",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7913
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-84",
+      "name": "Jaipur Trail Landmark 84",
+      "coordinates": {
+        "lat": 26.9164,
+        "lng": 75.7913
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-85",
+      "name": "Jaipur Trail Landmark 85",
+      "coordinates": {
+        "lat": 26.9204,
+        "lng": 75.7913
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-86",
+      "name": "Jaipur Trail Landmark 86",
+      "coordinates": {
+        "lat": 26.9244,
+        "lng": 75.7913
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-87",
+      "name": "Jaipur Trail Landmark 87",
+      "coordinates": {
+        "lat": 26.9284,
+        "lng": 75.7913
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-88",
+      "name": "Jaipur Trail Landmark 88",
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.7913
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-89",
+      "name": "Jaipur Trail Landmark 89",
+      "coordinates": {
+        "lat": 26.9364,
+        "lng": 75.7913
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-90",
+      "name": "Jaipur Trail Landmark 90",
+      "coordinates": {
+        "lat": 26.9404,
+        "lng": 75.7913
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-91",
+      "name": "Jaipur Trail Landmark 91",
+      "coordinates": {
+        "lat": 26.8844,
+        "lng": 75.7953
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-92",
+      "name": "Jaipur Trail Landmark 92",
+      "coordinates": {
+        "lat": 26.8884,
+        "lng": 75.7953
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-93",
+      "name": "Jaipur Trail Landmark 93",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7953
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-94",
+      "name": "Jaipur Trail Landmark 94",
+      "coordinates": {
+        "lat": 26.8964,
+        "lng": 75.7953
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-95",
+      "name": "Jaipur Trail Landmark 95",
+      "coordinates": {
+        "lat": 26.9004,
+        "lng": 75.7953
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-96",
+      "name": "Jaipur Trail Landmark 96",
+      "coordinates": {
+        "lat": 26.9044,
+        "lng": 75.7953
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-97",
+      "name": "Jaipur Trail Landmark 97",
+      "coordinates": {
+        "lat": 26.9084,
+        "lng": 75.7953
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-98",
+      "name": "Jaipur Trail Landmark 98",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7953
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-99",
+      "name": "Jaipur Trail Landmark 99",
+      "coordinates": {
+        "lat": 26.9164,
+        "lng": 75.7953
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-100",
+      "name": "Jaipur Trail Landmark 100",
+      "coordinates": {
+        "lat": 26.9204,
+        "lng": 75.7953
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-101",
+      "name": "Jaipur Trail Landmark 101",
+      "coordinates": {
+        "lat": 26.9244,
+        "lng": 75.7953
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-102",
+      "name": "Jaipur Trail Landmark 102",
+      "coordinates": {
+        "lat": 26.9284,
+        "lng": 75.7953
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-103",
+      "name": "Jaipur Trail Landmark 103",
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.7953
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-104",
+      "name": "Jaipur Trail Landmark 104",
+      "coordinates": {
+        "lat": 26.9364,
+        "lng": 75.7953
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-105",
+      "name": "Jaipur Trail Landmark 105",
+      "coordinates": {
+        "lat": 26.9404,
+        "lng": 75.7953
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-106",
+      "name": "Jaipur Trail Landmark 106",
+      "coordinates": {
+        "lat": 26.8844,
+        "lng": 75.7993
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-107",
+      "name": "Jaipur Trail Landmark 107",
+      "coordinates": {
+        "lat": 26.8884,
+        "lng": 75.7993
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-108",
+      "name": "Jaipur Trail Landmark 108",
+      "coordinates": {
+        "lat": 26.8924,
+        "lng": 75.7993
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-109",
+      "name": "Jaipur Trail Landmark 109",
+      "coordinates": {
+        "lat": 26.8964,
+        "lng": 75.7993
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-110",
+      "name": "Jaipur Trail Landmark 110",
+      "coordinates": {
+        "lat": 26.9004,
+        "lng": 75.7993
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-111",
+      "name": "Jaipur Trail Landmark 111",
+      "coordinates": {
+        "lat": 26.9044,
+        "lng": 75.7993
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-112",
+      "name": "Jaipur Trail Landmark 112",
+      "coordinates": {
+        "lat": 26.9084,
+        "lng": 75.7993
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-113",
+      "name": "Jaipur Trail Landmark 113",
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7993
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-114",
+      "name": "Jaipur Trail Landmark 114",
+      "coordinates": {
+        "lat": 26.9164,
+        "lng": 75.7993
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-115",
+      "name": "Jaipur Trail Landmark 115",
+      "coordinates": {
+        "lat": 26.9204,
+        "lng": 75.7993
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-116",
+      "name": "Jaipur Trail Landmark 116",
+      "coordinates": {
+        "lat": 26.9244,
+        "lng": 75.7993
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-117",
+      "name": "Jaipur Trail Landmark 117",
+      "coordinates": {
+        "lat": 26.9284,
+        "lng": 75.7993
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-118",
+      "name": "Jaipur Trail Landmark 118",
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.7993
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-jaipur-trail-node-119",
+      "name": "Jaipur Trail Landmark 119",
+      "coordinates": {
+        "lat": 26.9364,
+        "lng": 75.7993
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-jaipur-trail-node-120",
+      "name": "Jaipur Trail Landmark 120",
+      "coordinates": {
+        "lat": 26.9404,
+        "lng": 75.7993
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "MODERATE_OPEN"
+    }
+  ],
+  "trailEdges": [
+    {
+      "id": "dest-jaipur-trail-edge-1",
+      "fromNode": "dest-jaipur-trail-node-1",
+      "toNode": "dest-jaipur-trail-node-2",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-2",
+      "fromNode": "dest-jaipur-trail-node-2",
+      "toNode": "dest-jaipur-trail-node-3",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-3",
+      "fromNode": "dest-jaipur-trail-node-3",
+      "toNode": "dest-jaipur-trail-node-4",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-4",
+      "fromNode": "dest-jaipur-trail-node-4",
+      "toNode": "dest-jaipur-trail-node-5",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-5",
+      "fromNode": "dest-jaipur-trail-node-5",
+      "toNode": "dest-jaipur-trail-node-6",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-6",
+      "fromNode": "dest-jaipur-trail-node-6",
+      "toNode": "dest-jaipur-trail-node-7",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-7",
+      "fromNode": "dest-jaipur-trail-node-7",
+      "toNode": "dest-jaipur-trail-node-8",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-8",
+      "fromNode": "dest-jaipur-trail-node-8",
+      "toNode": "dest-jaipur-trail-node-9",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-9",
+      "fromNode": "dest-jaipur-trail-node-9",
+      "toNode": "dest-jaipur-trail-node-10",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-10",
+      "fromNode": "dest-jaipur-trail-node-10",
+      "toNode": "dest-jaipur-trail-node-11",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-11",
+      "fromNode": "dest-jaipur-trail-node-11",
+      "toNode": "dest-jaipur-trail-node-12",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-12",
+      "fromNode": "dest-jaipur-trail-node-12",
+      "toNode": "dest-jaipur-trail-node-13",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-13",
+      "fromNode": "dest-jaipur-trail-node-13",
+      "toNode": "dest-jaipur-trail-node-14",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-14",
+      "fromNode": "dest-jaipur-trail-node-14",
+      "toNode": "dest-jaipur-trail-node-15",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-15",
+      "fromNode": "dest-jaipur-trail-node-15",
+      "toNode": "dest-jaipur-trail-node-16",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-16",
+      "fromNode": "dest-jaipur-trail-node-16",
+      "toNode": "dest-jaipur-trail-node-17",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-17",
+      "fromNode": "dest-jaipur-trail-node-17",
+      "toNode": "dest-jaipur-trail-node-18",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-18",
+      "fromNode": "dest-jaipur-trail-node-18",
+      "toNode": "dest-jaipur-trail-node-19",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-19",
+      "fromNode": "dest-jaipur-trail-node-19",
+      "toNode": "dest-jaipur-trail-node-20",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-20",
+      "fromNode": "dest-jaipur-trail-node-20",
+      "toNode": "dest-jaipur-trail-node-21",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-21",
+      "fromNode": "dest-jaipur-trail-node-21",
+      "toNode": "dest-jaipur-trail-node-22",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-22",
+      "fromNode": "dest-jaipur-trail-node-22",
+      "toNode": "dest-jaipur-trail-node-23",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-23",
+      "fromNode": "dest-jaipur-trail-node-23",
+      "toNode": "dest-jaipur-trail-node-24",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-24",
+      "fromNode": "dest-jaipur-trail-node-24",
+      "toNode": "dest-jaipur-trail-node-25",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-25",
+      "fromNode": "dest-jaipur-trail-node-25",
+      "toNode": "dest-jaipur-trail-node-26",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-26",
+      "fromNode": "dest-jaipur-trail-node-26",
+      "toNode": "dest-jaipur-trail-node-27",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-27",
+      "fromNode": "dest-jaipur-trail-node-27",
+      "toNode": "dest-jaipur-trail-node-28",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-28",
+      "fromNode": "dest-jaipur-trail-node-28",
+      "toNode": "dest-jaipur-trail-node-29",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-29",
+      "fromNode": "dest-jaipur-trail-node-29",
+      "toNode": "dest-jaipur-trail-node-30",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-30",
+      "fromNode": "dest-jaipur-trail-node-30",
+      "toNode": "dest-jaipur-trail-node-31",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-31",
+      "fromNode": "dest-jaipur-trail-node-31",
+      "toNode": "dest-jaipur-trail-node-32",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-32",
+      "fromNode": "dest-jaipur-trail-node-32",
+      "toNode": "dest-jaipur-trail-node-33",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-33",
+      "fromNode": "dest-jaipur-trail-node-33",
+      "toNode": "dest-jaipur-trail-node-34",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-34",
+      "fromNode": "dest-jaipur-trail-node-34",
+      "toNode": "dest-jaipur-trail-node-35",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-35",
+      "fromNode": "dest-jaipur-trail-node-35",
+      "toNode": "dest-jaipur-trail-node-36",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-36",
+      "fromNode": "dest-jaipur-trail-node-36",
+      "toNode": "dest-jaipur-trail-node-37",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-37",
+      "fromNode": "dest-jaipur-trail-node-37",
+      "toNode": "dest-jaipur-trail-node-38",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-38",
+      "fromNode": "dest-jaipur-trail-node-38",
+      "toNode": "dest-jaipur-trail-node-39",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-39",
+      "fromNode": "dest-jaipur-trail-node-39",
+      "toNode": "dest-jaipur-trail-node-40",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-40",
+      "fromNode": "dest-jaipur-trail-node-40",
+      "toNode": "dest-jaipur-trail-node-41",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-41",
+      "fromNode": "dest-jaipur-trail-node-41",
+      "toNode": "dest-jaipur-trail-node-42",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-42",
+      "fromNode": "dest-jaipur-trail-node-42",
+      "toNode": "dest-jaipur-trail-node-43",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-43",
+      "fromNode": "dest-jaipur-trail-node-43",
+      "toNode": "dest-jaipur-trail-node-44",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-44",
+      "fromNode": "dest-jaipur-trail-node-44",
+      "toNode": "dest-jaipur-trail-node-45",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-45",
+      "fromNode": "dest-jaipur-trail-node-45",
+      "toNode": "dest-jaipur-trail-node-46",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-46",
+      "fromNode": "dest-jaipur-trail-node-46",
+      "toNode": "dest-jaipur-trail-node-47",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-47",
+      "fromNode": "dest-jaipur-trail-node-47",
+      "toNode": "dest-jaipur-trail-node-48",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-48",
+      "fromNode": "dest-jaipur-trail-node-48",
+      "toNode": "dest-jaipur-trail-node-49",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-49",
+      "fromNode": "dest-jaipur-trail-node-49",
+      "toNode": "dest-jaipur-trail-node-50",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-50",
+      "fromNode": "dest-jaipur-trail-node-50",
+      "toNode": "dest-jaipur-trail-node-51",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-51",
+      "fromNode": "dest-jaipur-trail-node-51",
+      "toNode": "dest-jaipur-trail-node-52",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-52",
+      "fromNode": "dest-jaipur-trail-node-52",
+      "toNode": "dest-jaipur-trail-node-53",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-53",
+      "fromNode": "dest-jaipur-trail-node-53",
+      "toNode": "dest-jaipur-trail-node-54",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-54",
+      "fromNode": "dest-jaipur-trail-node-54",
+      "toNode": "dest-jaipur-trail-node-55",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-55",
+      "fromNode": "dest-jaipur-trail-node-55",
+      "toNode": "dest-jaipur-trail-node-56",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-56",
+      "fromNode": "dest-jaipur-trail-node-56",
+      "toNode": "dest-jaipur-trail-node-57",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-57",
+      "fromNode": "dest-jaipur-trail-node-57",
+      "toNode": "dest-jaipur-trail-node-58",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-58",
+      "fromNode": "dest-jaipur-trail-node-58",
+      "toNode": "dest-jaipur-trail-node-59",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-59",
+      "fromNode": "dest-jaipur-trail-node-59",
+      "toNode": "dest-jaipur-trail-node-60",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-60",
+      "fromNode": "dest-jaipur-trail-node-60",
+      "toNode": "dest-jaipur-trail-node-61",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-61",
+      "fromNode": "dest-jaipur-trail-node-61",
+      "toNode": "dest-jaipur-trail-node-62",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-62",
+      "fromNode": "dest-jaipur-trail-node-62",
+      "toNode": "dest-jaipur-trail-node-63",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-63",
+      "fromNode": "dest-jaipur-trail-node-63",
+      "toNode": "dest-jaipur-trail-node-64",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-64",
+      "fromNode": "dest-jaipur-trail-node-64",
+      "toNode": "dest-jaipur-trail-node-65",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-65",
+      "fromNode": "dest-jaipur-trail-node-65",
+      "toNode": "dest-jaipur-trail-node-66",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-66",
+      "fromNode": "dest-jaipur-trail-node-66",
+      "toNode": "dest-jaipur-trail-node-67",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-67",
+      "fromNode": "dest-jaipur-trail-node-67",
+      "toNode": "dest-jaipur-trail-node-68",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-68",
+      "fromNode": "dest-jaipur-trail-node-68",
+      "toNode": "dest-jaipur-trail-node-69",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-69",
+      "fromNode": "dest-jaipur-trail-node-69",
+      "toNode": "dest-jaipur-trail-node-70",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-70",
+      "fromNode": "dest-jaipur-trail-node-70",
+      "toNode": "dest-jaipur-trail-node-71",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-71",
+      "fromNode": "dest-jaipur-trail-node-71",
+      "toNode": "dest-jaipur-trail-node-72",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-72",
+      "fromNode": "dest-jaipur-trail-node-72",
+      "toNode": "dest-jaipur-trail-node-73",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-73",
+      "fromNode": "dest-jaipur-trail-node-73",
+      "toNode": "dest-jaipur-trail-node-74",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-74",
+      "fromNode": "dest-jaipur-trail-node-74",
+      "toNode": "dest-jaipur-trail-node-75",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-75",
+      "fromNode": "dest-jaipur-trail-node-75",
+      "toNode": "dest-jaipur-trail-node-76",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-76",
+      "fromNode": "dest-jaipur-trail-node-76",
+      "toNode": "dest-jaipur-trail-node-77",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-77",
+      "fromNode": "dest-jaipur-trail-node-77",
+      "toNode": "dest-jaipur-trail-node-78",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-78",
+      "fromNode": "dest-jaipur-trail-node-78",
+      "toNode": "dest-jaipur-trail-node-79",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-79",
+      "fromNode": "dest-jaipur-trail-node-79",
+      "toNode": "dest-jaipur-trail-node-80",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-80",
+      "fromNode": "dest-jaipur-trail-node-80",
+      "toNode": "dest-jaipur-trail-node-81",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-81",
+      "fromNode": "dest-jaipur-trail-node-81",
+      "toNode": "dest-jaipur-trail-node-82",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-82",
+      "fromNode": "dest-jaipur-trail-node-82",
+      "toNode": "dest-jaipur-trail-node-83",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-83",
+      "fromNode": "dest-jaipur-trail-node-83",
+      "toNode": "dest-jaipur-trail-node-84",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-84",
+      "fromNode": "dest-jaipur-trail-node-84",
+      "toNode": "dest-jaipur-trail-node-85",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-85",
+      "fromNode": "dest-jaipur-trail-node-85",
+      "toNode": "dest-jaipur-trail-node-86",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-86",
+      "fromNode": "dest-jaipur-trail-node-86",
+      "toNode": "dest-jaipur-trail-node-87",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-87",
+      "fromNode": "dest-jaipur-trail-node-87",
+      "toNode": "dest-jaipur-trail-node-88",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-88",
+      "fromNode": "dest-jaipur-trail-node-88",
+      "toNode": "dest-jaipur-trail-node-89",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-89",
+      "fromNode": "dest-jaipur-trail-node-89",
+      "toNode": "dest-jaipur-trail-node-90",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-90",
+      "fromNode": "dest-jaipur-trail-node-90",
+      "toNode": "dest-jaipur-trail-node-91",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-91",
+      "fromNode": "dest-jaipur-trail-node-91",
+      "toNode": "dest-jaipur-trail-node-92",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-92",
+      "fromNode": "dest-jaipur-trail-node-92",
+      "toNode": "dest-jaipur-trail-node-93",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-93",
+      "fromNode": "dest-jaipur-trail-node-93",
+      "toNode": "dest-jaipur-trail-node-94",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-94",
+      "fromNode": "dest-jaipur-trail-node-94",
+      "toNode": "dest-jaipur-trail-node-95",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-95",
+      "fromNode": "dest-jaipur-trail-node-95",
+      "toNode": "dest-jaipur-trail-node-96",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-96",
+      "fromNode": "dest-jaipur-trail-node-96",
+      "toNode": "dest-jaipur-trail-node-97",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-97",
+      "fromNode": "dest-jaipur-trail-node-97",
+      "toNode": "dest-jaipur-trail-node-98",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-98",
+      "fromNode": "dest-jaipur-trail-node-98",
+      "toNode": "dest-jaipur-trail-node-99",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-99",
+      "fromNode": "dest-jaipur-trail-node-99",
+      "toNode": "dest-jaipur-trail-node-100",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-100",
+      "fromNode": "dest-jaipur-trail-node-100",
+      "toNode": "dest-jaipur-trail-node-101",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-101",
+      "fromNode": "dest-jaipur-trail-node-101",
+      "toNode": "dest-jaipur-trail-node-102",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-102",
+      "fromNode": "dest-jaipur-trail-node-102",
+      "toNode": "dest-jaipur-trail-node-103",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-103",
+      "fromNode": "dest-jaipur-trail-node-103",
+      "toNode": "dest-jaipur-trail-node-104",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-104",
+      "fromNode": "dest-jaipur-trail-node-104",
+      "toNode": "dest-jaipur-trail-node-105",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-105",
+      "fromNode": "dest-jaipur-trail-node-105",
+      "toNode": "dest-jaipur-trail-node-106",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-106",
+      "fromNode": "dest-jaipur-trail-node-106",
+      "toNode": "dest-jaipur-trail-node-107",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-107",
+      "fromNode": "dest-jaipur-trail-node-107",
+      "toNode": "dest-jaipur-trail-node-108",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-108",
+      "fromNode": "dest-jaipur-trail-node-108",
+      "toNode": "dest-jaipur-trail-node-109",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-109",
+      "fromNode": "dest-jaipur-trail-node-109",
+      "toNode": "dest-jaipur-trail-node-110",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-110",
+      "fromNode": "dest-jaipur-trail-node-110",
+      "toNode": "dest-jaipur-trail-node-111",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-111",
+      "fromNode": "dest-jaipur-trail-node-111",
+      "toNode": "dest-jaipur-trail-node-112",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-112",
+      "fromNode": "dest-jaipur-trail-node-112",
+      "toNode": "dest-jaipur-trail-node-113",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-113",
+      "fromNode": "dest-jaipur-trail-node-113",
+      "toNode": "dest-jaipur-trail-node-114",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-114",
+      "fromNode": "dest-jaipur-trail-node-114",
+      "toNode": "dest-jaipur-trail-node-115",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-115",
+      "fromNode": "dest-jaipur-trail-node-115",
+      "toNode": "dest-jaipur-trail-node-116",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-116",
+      "fromNode": "dest-jaipur-trail-node-116",
+      "toNode": "dest-jaipur-trail-node-117",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-117",
+      "fromNode": "dest-jaipur-trail-node-117",
+      "toNode": "dest-jaipur-trail-node-118",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-118",
+      "fromNode": "dest-jaipur-trail-node-118",
+      "toNode": "dest-jaipur-trail-node-119",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-jaipur-trail-edge-119",
+      "fromNode": "dest-jaipur-trail-node-119",
+      "toNode": "dest-jaipur-trail-node-120",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    }
+  ]
+}
