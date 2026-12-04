@@ -5,6 +5,7 @@
   },
   "include": [
     "packages/*/src/**/*",
-    "backend/src/**/*"
+    "backend/src/**/*",
+    "apps/*/src/**/*"
   ]
 }
