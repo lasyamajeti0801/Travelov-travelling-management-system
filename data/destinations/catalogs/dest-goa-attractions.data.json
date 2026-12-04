@@ -1,0 +1,1606 @@
+{
+  "destinationId": "dest-goa",
+  "totalAttractions": 40,
+  "attractions": [
+    {
+      "id": "dest-goa-poi-1",
+      "name": "Goa Heritage Monument & Sight 1",
+      "destinationId": "dest-goa",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2573,
+        "lng": 74.082
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-2",
+      "name": "Goa Heritage Monument & Sight 2",
+      "destinationId": "dest-goa",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2643,
+        "lng": 74.089
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-3",
+      "name": "Goa Heritage Monument & Sight 3",
+      "destinationId": "dest-goa",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2713,
+        "lng": 74.096
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-4",
+      "name": "Goa Heritage Monument & Sight 4",
+      "destinationId": "dest-goa",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2783,
+        "lng": 74.103
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-5",
+      "name": "Goa Heritage Monument & Sight 5",
+      "destinationId": "dest-goa",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2853,
+        "lng": 74.11
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-6",
+      "name": "Goa Heritage Monument & Sight 6",
+      "destinationId": "dest-goa",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2923,
+        "lng": 74.117
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-7",
+      "name": "Goa Heritage Monument & Sight 7",
+      "destinationId": "dest-goa",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2993,
+        "lng": 74.124
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-8",
+      "name": "Goa Heritage Monument & Sight 8",
+      "destinationId": "dest-goa",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3063,
+        "lng": 74.131
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-9",
+      "name": "Goa Heritage Monument & Sight 9",
+      "destinationId": "dest-goa",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3133,
+        "lng": 74.138
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-10",
+      "name": "Goa Heritage Monument & Sight 10",
+      "destinationId": "dest-goa",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3203,
+        "lng": 74.145
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-11",
+      "name": "Goa Heritage Monument & Sight 11",
+      "destinationId": "dest-goa",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3273,
+        "lng": 74.152
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-12",
+      "name": "Goa Heritage Monument & Sight 12",
+      "destinationId": "dest-goa",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3343,
+        "lng": 74.159
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-13",
+      "name": "Goa Heritage Monument & Sight 13",
+      "destinationId": "dest-goa",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2573,
+        "lng": 74.082
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-14",
+      "name": "Goa Heritage Monument & Sight 14",
+      "destinationId": "dest-goa",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2643,
+        "lng": 74.089
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-15",
+      "name": "Goa Heritage Monument & Sight 15",
+      "destinationId": "dest-goa",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2713,
+        "lng": 74.096
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-16",
+      "name": "Goa Heritage Monument & Sight 16",
+      "destinationId": "dest-goa",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2783,
+        "lng": 74.103
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-17",
+      "name": "Goa Heritage Monument & Sight 17",
+      "destinationId": "dest-goa",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2853,
+        "lng": 74.11
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-18",
+      "name": "Goa Heritage Monument & Sight 18",
+      "destinationId": "dest-goa",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2923,
+        "lng": 74.117
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-19",
+      "name": "Goa Heritage Monument & Sight 19",
+      "destinationId": "dest-goa",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2993,
+        "lng": 74.124
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-20",
+      "name": "Goa Heritage Monument & Sight 20",
+      "destinationId": "dest-goa",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3063,
+        "lng": 74.131
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-21",
+      "name": "Goa Heritage Monument & Sight 21",
+      "destinationId": "dest-goa",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3133,
+        "lng": 74.138
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-22",
+      "name": "Goa Heritage Monument & Sight 22",
+      "destinationId": "dest-goa",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3203,
+        "lng": 74.145
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-23",
+      "name": "Goa Heritage Monument & Sight 23",
+      "destinationId": "dest-goa",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3273,
+        "lng": 74.152
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-24",
+      "name": "Goa Heritage Monument & Sight 24",
+      "destinationId": "dest-goa",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3343,
+        "lng": 74.159
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-25",
+      "name": "Goa Heritage Monument & Sight 25",
+      "destinationId": "dest-goa",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2573,
+        "lng": 74.082
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-26",
+      "name": "Goa Heritage Monument & Sight 26",
+      "destinationId": "dest-goa",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2643,
+        "lng": 74.089
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-27",
+      "name": "Goa Heritage Monument & Sight 27",
+      "destinationId": "dest-goa",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2713,
+        "lng": 74.096
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-28",
+      "name": "Goa Heritage Monument & Sight 28",
+      "destinationId": "dest-goa",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2783,
+        "lng": 74.103
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-29",
+      "name": "Goa Heritage Monument & Sight 29",
+      "destinationId": "dest-goa",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2853,
+        "lng": 74.11
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-30",
+      "name": "Goa Heritage Monument & Sight 30",
+      "destinationId": "dest-goa",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2923,
+        "lng": 74.117
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-31",
+      "name": "Goa Heritage Monument & Sight 31",
+      "destinationId": "dest-goa",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2993,
+        "lng": 74.124
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-32",
+      "name": "Goa Heritage Monument & Sight 32",
+      "destinationId": "dest-goa",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3063,
+        "lng": 74.131
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-33",
+      "name": "Goa Heritage Monument & Sight 33",
+      "destinationId": "dest-goa",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3133,
+        "lng": 74.138
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-34",
+      "name": "Goa Heritage Monument & Sight 34",
+      "destinationId": "dest-goa",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3203,
+        "lng": 74.145
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-35",
+      "name": "Goa Heritage Monument & Sight 35",
+      "destinationId": "dest-goa",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3273,
+        "lng": 74.152
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-36",
+      "name": "Goa Heritage Monument & Sight 36",
+      "destinationId": "dest-goa",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.3343,
+        "lng": 74.159
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-37",
+      "name": "Goa Heritage Monument & Sight 37",
+      "destinationId": "dest-goa",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2573,
+        "lng": 74.082
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-38",
+      "name": "Goa Heritage Monument & Sight 38",
+      "destinationId": "dest-goa",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2643,
+        "lng": 74.089
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-39",
+      "name": "Goa Heritage Monument & Sight 39",
+      "destinationId": "dest-goa",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2713,
+        "lng": 74.096
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-goa-poi-40",
+      "name": "Goa Heritage Monument & Sight 40",
+      "destinationId": "dest-goa",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Goa, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 15.2783,
+        "lng": 74.103
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    }
+  ]
+}

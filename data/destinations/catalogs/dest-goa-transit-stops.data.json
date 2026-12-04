@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-goa",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-goa-stop-1",
+      "name": "Goa Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2793,
+        "lng": 74.104
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-goa-stop-2",
+      "name": "Goa Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2843,
+        "lng": 74.109
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-goa-stop-3",
+      "name": "Goa Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2893,
+        "lng": 74.114
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-goa-stop-4",
+      "name": "Goa Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2943,
+        "lng": 74.119
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-goa-stop-5",
+      "name": "Goa Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2993,
+        "lng": 74.124
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-goa-stop-6",
+      "name": "Goa Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.3043,
+        "lng": 74.129
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-goa-stop-7",
+      "name": "Goa Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.3093,
+        "lng": 74.134
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-goa-stop-8",
+      "name": "Goa Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.3143,
+        "lng": 74.139
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-goa-stop-9",
+      "name": "Goa Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2793,
+        "lng": 74.104
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-goa-stop-10",
+      "name": "Goa Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2843,
+        "lng": 74.109
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-goa-stop-11",
+      "name": "Goa Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2893,
+        "lng": 74.114
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-goa-stop-12",
+      "name": "Goa Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2943,
+        "lng": 74.119
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-goa-stop-13",
+      "name": "Goa Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2993,
+        "lng": 74.124
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-goa-stop-14",
+      "name": "Goa Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.3043,
+        "lng": 74.129
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-goa-stop-15",
+      "name": "Goa Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.3093,
+        "lng": 74.134
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-goa-stop-16",
+      "name": "Goa Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.3143,
+        "lng": 74.139
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-goa-stop-17",
+      "name": "Goa Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2793,
+        "lng": 74.104
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-goa-stop-18",
+      "name": "Goa Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2843,
+        "lng": 74.109
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-goa-stop-19",
+      "name": "Goa Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2893,
+        "lng": 74.114
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-goa-stop-20",
+      "name": "Goa Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2943,
+        "lng": 74.119
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-goa-stop-21",
+      "name": "Goa Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2993,
+        "lng": 74.124
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-goa-stop-22",
+      "name": "Goa Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.3043,
+        "lng": 74.129
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-goa-stop-23",
+      "name": "Goa Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.3093,
+        "lng": 74.134
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-goa-stop-24",
+      "name": "Goa Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.3143,
+        "lng": 74.139
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-goa-stop-25",
+      "name": "Goa Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2793,
+        "lng": 74.104
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-goa-stop-26",
+      "name": "Goa Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2843,
+        "lng": 74.109
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-goa-stop-27",
+      "name": "Goa Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2893,
+        "lng": 74.114
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-goa-stop-28",
+      "name": "Goa Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2943,
+        "lng": 74.119
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-goa-stop-29",
+      "name": "Goa Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.2993,
+        "lng": 74.124
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-goa-stop-30",
+      "name": "Goa Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-goa",
+      "coordinates": {
+        "lat": 15.3043,
+        "lng": 74.129
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
