@@ -1,0 +1,59 @@
+export const APP_METADATA = {
+  NAME: 'TRAVELOV',
+  TAGLINE: 'Plan • Book • Explore • Together',
+  DESCRIPTION: 'All-in-one intelligent travel planning and management platform',
+  VERSION: '1.0.0',
+  DEFAULT_CURRENCY: 'INR',
+  CURRENCY_SYMBOL: '₹',
+  DEFAULT_LOCALE: 'en-IN'
+} as const;
+
+export const GEOGRAPHIC_BOUNDS = {
+  INDIA: {
+    MIN_LATITUDE: 6.75,
+    MAX_LATITUDE: 35.5,
+    MIN_LONGITUDE: 68.1,
+    MAX_LONGITUDE: 97.4
+  }
+} as const;
+
+export const DEFAULT_BUDGET_RATIOS = {
+  TRANSPORT: 0.28,
+  HOTEL: 0.32,
+  FOOD: 0.18,
+  ACTIVITIES: 0.12,
+  LOCAL_TRANSPORT: 0.06,
+  EMERGENCY_BUFFER: 0.04
+} as const;
+
+export const TRANSIT_SPEEDS_KMPH = {
+  FLIGHT: 650,
+  TRAIN: 75,
+  BUS: 50,
+  CAB: 45,
+  RENTAL_CAR: 50,
+  WALK: 4.5
+} as const;
+
+export const GST_RATES = {
+  HOTEL_BUDGET: 0.0,      // Room < 1000
+  HOTEL_MID: 0.12,        // 1000 - 7500
+  HOTEL_LUXURY: 0.18,     // > 7500
+  RESTAURANT_STANDARD: 0.05,
+  TRANSPORT_FLIGHT_ECO: 0.05,
+  TRANSPORT_FLIGHT_BIZ: 0.12,
+  TRANSPORT_TRAIN_AC: 0.05,
+  ACTIVITIES: 0.18
+} as const;
+
+export const PLANNING_DEFAULTS = {
+  MIN_TRIP_DAYS: 1,
+  MAX_TRIP_DAYS: 30,
+  MIN_TRAVELERS: 1,
+  MAX_TRAVELERS: 50,
+  MIN_BUDGET_PER_PERSON_PER_DAY: 800,
+  DAY_START_TIME: '08:30',
+  DAY_END_TIME: '22:00',
+  DEFAULT_ACTIVITY_DURATION_MINUTES: 90,
+  DEFAULT_MEAL_DURATION_MINUTES: 60
+} as const;
