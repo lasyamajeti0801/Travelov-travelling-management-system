@@ -6,6 +6,8 @@
 ## Author
 Nikhitha (@nikhitha-fintech)
 
+**Status:** Merged
+
 ## Description
 This PR introduces the complete Commercial Partner Portal (`apps/partner`) built using React 18, TypeScript, and shared Travelov UI/algorithm packages, adhering strictly to the zero external API constraint:
 

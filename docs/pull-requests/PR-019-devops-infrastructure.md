@@ -6,6 +6,8 @@
 ## Author
 Kalyani (@kalyani-devops)
 
+**Status:** Merged
+
 ## Description
 This PR delivers production deployment and automated continuous integration infrastructure for Travelov:
 

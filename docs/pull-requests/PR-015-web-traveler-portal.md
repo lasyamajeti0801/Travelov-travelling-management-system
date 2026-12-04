@@ -6,6 +6,8 @@
 ## Author
 Lasya (@lasya-frontend)
 
+**Status:** Merged
+
 ## Description
 This PR introduces the complete frontend traveler portal application (`apps/web`) built with React 18 and pure TypeScript, adhering strictly to the architectural mandate of zero external third-party APIs:
 

@@ -6,6 +6,8 @@
 ## Author
 Kalyani (@kalyani-devops)
 
+**Status:** Merged
+
 ## Description
 This PR introduces the complete Administrative Operations and Platform Governance application (`apps/admin`) built using React 18, TypeScript, and shared Travelov packages:
 
