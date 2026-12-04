@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-mysore",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-mysore-stop-1",
+      "name": "Mysore Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2758,
+        "lng": 76.6194
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-mysore-stop-2",
+      "name": "Mysore Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2808,
+        "lng": 76.6244
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-mysore-stop-3",
+      "name": "Mysore Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2858,
+        "lng": 76.6294
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-mysore-stop-4",
+      "name": "Mysore Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2908,
+        "lng": 76.6344
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-mysore-stop-5",
+      "name": "Mysore Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2958,
+        "lng": 76.6394
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-mysore-stop-6",
+      "name": "Mysore Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.3008,
+        "lng": 76.6444
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-mysore-stop-7",
+      "name": "Mysore Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.3058,
+        "lng": 76.6494
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-mysore-stop-8",
+      "name": "Mysore Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.3108,
+        "lng": 76.6544
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-mysore-stop-9",
+      "name": "Mysore Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2758,
+        "lng": 76.6194
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-mysore-stop-10",
+      "name": "Mysore Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2808,
+        "lng": 76.6244
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-mysore-stop-11",
+      "name": "Mysore Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2858,
+        "lng": 76.6294
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-mysore-stop-12",
+      "name": "Mysore Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2908,
+        "lng": 76.6344
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-mysore-stop-13",
+      "name": "Mysore Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2958,
+        "lng": 76.6394
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-mysore-stop-14",
+      "name": "Mysore Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.3008,
+        "lng": 76.6444
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-mysore-stop-15",
+      "name": "Mysore Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.3058,
+        "lng": 76.6494
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-mysore-stop-16",
+      "name": "Mysore Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.3108,
+        "lng": 76.6544
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-mysore-stop-17",
+      "name": "Mysore Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2758,
+        "lng": 76.6194
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-mysore-stop-18",
+      "name": "Mysore Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2808,
+        "lng": 76.6244
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-mysore-stop-19",
+      "name": "Mysore Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2858,
+        "lng": 76.6294
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-mysore-stop-20",
+      "name": "Mysore Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2908,
+        "lng": 76.6344
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-mysore-stop-21",
+      "name": "Mysore Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2958,
+        "lng": 76.6394
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-mysore-stop-22",
+      "name": "Mysore Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.3008,
+        "lng": 76.6444
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-mysore-stop-23",
+      "name": "Mysore Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.3058,
+        "lng": 76.6494
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-mysore-stop-24",
+      "name": "Mysore Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.3108,
+        "lng": 76.6544
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-mysore-stop-25",
+      "name": "Mysore Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2758,
+        "lng": 76.6194
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-mysore-stop-26",
+      "name": "Mysore Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2808,
+        "lng": 76.6244
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-mysore-stop-27",
+      "name": "Mysore Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2858,
+        "lng": 76.6294
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-mysore-stop-28",
+      "name": "Mysore Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2908,
+        "lng": 76.6344
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-mysore-stop-29",
+      "name": "Mysore Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.2958,
+        "lng": 76.6394
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-mysore-stop-30",
+      "name": "Mysore Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-mysore",
+      "coordinates": {
+        "lat": 12.3008,
+        "lng": 76.6444
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
