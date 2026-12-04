@@ -1,0 +1,45 @@
+{
+  "circuit": "Cultural Heritage Circuit",
+  "monuments": [
+    {
+      "name": "Taj Mahal",
+      "city": "Agra",
+      "unesco": true,
+      "openingHours": "Sunrise to Sunset",
+      "closedOn": "FRIDAY",
+      "entryFeeInr": 50,
+      "foreignerFeeInr": 1100
+    },
+    {
+      "name": "Kashi Vishwanath Temple",
+      "city": "Varanasi",
+      "unesco": false,
+      "openingHours": "03:00 - 23:00",
+      "entryFeeInr": 0
+    },
+    {
+      "name": "Golden Temple (Harmandir Sahib)",
+      "city": "Amritsar",
+      "unesco": false,
+      "openingHours": "24 Hours",
+      "entryFeeInr": 0,
+      "langarServed": true
+    },
+    {
+      "name": "Virupaksha Temple & Hampi Ruins",
+      "city": "Hampi",
+      "unesco": true,
+      "openingHours": "06:00 - 18:00",
+      "entryFeeInr": 40,
+      "foreignerFeeInr": 600
+    },
+    {
+      "name": "Western Group of Temples",
+      "city": "Khajuraho",
+      "unesco": true,
+      "openingHours": "Sunrise to Sunset",
+      "entryFeeInr": 40,
+      "foreignerFeeInr": 600
+    }
+  ]
+}
