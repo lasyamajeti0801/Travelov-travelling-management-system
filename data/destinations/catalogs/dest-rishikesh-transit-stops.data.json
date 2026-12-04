@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-rishikesh",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-rishikesh-stop-1",
+      "name": "Rishikesh Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0669,
+        "lng": 78.2476
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-rishikesh-stop-2",
+      "name": "Rishikesh Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0719,
+        "lng": 78.2526
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-rishikesh-stop-3",
+      "name": "Rishikesh Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0769,
+        "lng": 78.2576
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-rishikesh-stop-4",
+      "name": "Rishikesh Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0819,
+        "lng": 78.2626
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-rishikesh-stop-5",
+      "name": "Rishikesh Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0869,
+        "lng": 78.2676
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-rishikesh-stop-6",
+      "name": "Rishikesh Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0919,
+        "lng": 78.2726
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-rishikesh-stop-7",
+      "name": "Rishikesh Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0969,
+        "lng": 78.2776
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-rishikesh-stop-8",
+      "name": "Rishikesh Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.1019,
+        "lng": 78.2826
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-rishikesh-stop-9",
+      "name": "Rishikesh Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0669,
+        "lng": 78.2476
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-rishikesh-stop-10",
+      "name": "Rishikesh Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0719,
+        "lng": 78.2526
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-rishikesh-stop-11",
+      "name": "Rishikesh Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0769,
+        "lng": 78.2576
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-rishikesh-stop-12",
+      "name": "Rishikesh Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0819,
+        "lng": 78.2626
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-rishikesh-stop-13",
+      "name": "Rishikesh Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0869,
+        "lng": 78.2676
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-rishikesh-stop-14",
+      "name": "Rishikesh Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0919,
+        "lng": 78.2726
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-rishikesh-stop-15",
+      "name": "Rishikesh Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0969,
+        "lng": 78.2776
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-rishikesh-stop-16",
+      "name": "Rishikesh Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.1019,
+        "lng": 78.2826
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-rishikesh-stop-17",
+      "name": "Rishikesh Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0669,
+        "lng": 78.2476
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-rishikesh-stop-18",
+      "name": "Rishikesh Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0719,
+        "lng": 78.2526
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-rishikesh-stop-19",
+      "name": "Rishikesh Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0769,
+        "lng": 78.2576
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-rishikesh-stop-20",
+      "name": "Rishikesh Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0819,
+        "lng": 78.2626
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-rishikesh-stop-21",
+      "name": "Rishikesh Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0869,
+        "lng": 78.2676
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-rishikesh-stop-22",
+      "name": "Rishikesh Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0919,
+        "lng": 78.2726
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-rishikesh-stop-23",
+      "name": "Rishikesh Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0969,
+        "lng": 78.2776
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-rishikesh-stop-24",
+      "name": "Rishikesh Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.1019,
+        "lng": 78.2826
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-rishikesh-stop-25",
+      "name": "Rishikesh Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0669,
+        "lng": 78.2476
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-rishikesh-stop-26",
+      "name": "Rishikesh Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0719,
+        "lng": 78.2526
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-rishikesh-stop-27",
+      "name": "Rishikesh Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0769,
+        "lng": 78.2576
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-rishikesh-stop-28",
+      "name": "Rishikesh Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0819,
+        "lng": 78.2626
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-rishikesh-stop-29",
+      "name": "Rishikesh Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0869,
+        "lng": 78.2676
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-rishikesh-stop-30",
+      "name": "Rishikesh Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-rishikesh",
+      "coordinates": {
+        "lat": 30.0919,
+        "lng": 78.2726
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
