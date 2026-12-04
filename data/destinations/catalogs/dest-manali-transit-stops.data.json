@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-manali",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-manali-stop-1",
+      "name": "Manali Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2196,
+        "lng": 77.1687
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-manali-stop-2",
+      "name": "Manali Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2246,
+        "lng": 77.1737
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-manali-stop-3",
+      "name": "Manali Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2296,
+        "lng": 77.1787
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-manali-stop-4",
+      "name": "Manali Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2346,
+        "lng": 77.1837
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-manali-stop-5",
+      "name": "Manali Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2396,
+        "lng": 77.1887
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-manali-stop-6",
+      "name": "Manali Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2446,
+        "lng": 77.1937
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-manali-stop-7",
+      "name": "Manali Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2496,
+        "lng": 77.1987
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-manali-stop-8",
+      "name": "Manali Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2546,
+        "lng": 77.2037
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-manali-stop-9",
+      "name": "Manali Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2196,
+        "lng": 77.1687
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-manali-stop-10",
+      "name": "Manali Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2246,
+        "lng": 77.1737
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-manali-stop-11",
+      "name": "Manali Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2296,
+        "lng": 77.1787
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-manali-stop-12",
+      "name": "Manali Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2346,
+        "lng": 77.1837
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-manali-stop-13",
+      "name": "Manali Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2396,
+        "lng": 77.1887
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-manali-stop-14",
+      "name": "Manali Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2446,
+        "lng": 77.1937
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-manali-stop-15",
+      "name": "Manali Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2496,
+        "lng": 77.1987
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-manali-stop-16",
+      "name": "Manali Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2546,
+        "lng": 77.2037
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-manali-stop-17",
+      "name": "Manali Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2196,
+        "lng": 77.1687
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-manali-stop-18",
+      "name": "Manali Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2246,
+        "lng": 77.1737
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-manali-stop-19",
+      "name": "Manali Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2296,
+        "lng": 77.1787
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-manali-stop-20",
+      "name": "Manali Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2346,
+        "lng": 77.1837
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-manali-stop-21",
+      "name": "Manali Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2396,
+        "lng": 77.1887
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-manali-stop-22",
+      "name": "Manali Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2446,
+        "lng": 77.1937
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-manali-stop-23",
+      "name": "Manali Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2496,
+        "lng": 77.1987
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-manali-stop-24",
+      "name": "Manali Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2546,
+        "lng": 77.2037
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-manali-stop-25",
+      "name": "Manali Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2196,
+        "lng": 77.1687
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-manali-stop-26",
+      "name": "Manali Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2246,
+        "lng": 77.1737
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-manali-stop-27",
+      "name": "Manali Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2296,
+        "lng": 77.1787
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-manali-stop-28",
+      "name": "Manali Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2346,
+        "lng": 77.1837
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-manali-stop-29",
+      "name": "Manali Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2396,
+        "lng": 77.1887
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-manali-stop-30",
+      "name": "Manali Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-manali",
+      "coordinates": {
+        "lat": 32.2446,
+        "lng": 77.1937
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
