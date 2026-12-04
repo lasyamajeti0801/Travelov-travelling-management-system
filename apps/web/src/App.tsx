@@ -62,8 +62,9 @@ export const App: React.FC = () => {
       display: 'flex',
       flexDirection: 'column',
       minHeight: '100vh',
-      backgroundColor: '#0B1120',
-      fontFamily: 'Inter, system-ui, -apple-system, sans-serif'
+      backgroundColor: '#FFF9F2',
+      fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
+      color: '#102A43'
     }}>
       {/* Top Navigation */}
       <Navbar

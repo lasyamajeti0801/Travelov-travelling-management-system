@@ -102,8 +102,14 @@ export const ExpenseHubPage: React.FC = () => {
   };
 
   return (
-    <div style={{ backgroundColor: '#0B1120', minHeight: '100vh', padding: '36px 24px', color: '#F8FAFC' }}>
-      <div style={{ maxWidth: 1200, margin: '0 auto' }}>
+    <div style={{
+      backgroundColor: '#FFF9F2',
+      minHeight: '100vh',
+      padding: '36px 24px 80px',
+      color: '#102A43',
+      backgroundImage: 'radial-gradient(ellipse at top left, rgba(8, 126, 139, 0.04), transparent 60%), radial-gradient(ellipse at bottom right, rgba(231, 111, 81, 0.05), transparent 60%)'
+    }}>
+      <div style={{ maxWidth: 1240, margin: '0 auto' }}>
         {/* Header */}
         <div style={{
           display: 'flex',
@@ -114,15 +120,41 @@ export const ExpenseHubPage: React.FC = () => {
           gap: 16
         }}>
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 4 }}>
-              <Badge variant="success">Min-Cash-Flow Algorithmic Solver</Badge>
-              <span style={{ fontSize: 13, color: '#94A3B8' }}>Zero-Friction Group Settle-Up</span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 4, flexWrap: 'wrap' }}>
+              <span style={{
+                backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                color: '#059669',
+                padding: '4px 10px',
+                borderRadius: 9999,
+                fontSize: 12,
+                fontWeight: 700
+              }}>
+                ✓ Min-Cash-Flow Algorithmic Solver
+              </span>
+              <span style={{ fontSize: 13, color: '#627D98', fontWeight: 500 }}>
+                Zero-Friction Group Settle-Up • O(V log V) Greedy Matcher
+              </span>
             </div>
-            <h1 style={{ fontSize: 28, fontWeight: 800, margin: 0, color: '#FFFFFF' }}>
+            <h1 style={{
+              fontSize: 28,
+              fontWeight: 800,
+              margin: 0,
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               Group Trip Expense Splitter
             </h1>
           </div>
-          <Button variant="primary" onClick={() => setShowAddModal(true)}>
+          <Button
+            variant="primary"
+            onClick={() => setShowAddModal(true)}
+            style={{
+              backgroundColor: '#087E8B',
+              borderRadius: 12,
+              fontWeight: 700,
+              boxShadow: '0 4px 14px rgba(8, 126, 139, 0.25)'
+            }}
+          >
             + Add New Expense
           </Button>
         </div>
@@ -130,40 +162,96 @@ export const ExpenseHubPage: React.FC = () => {
         {/* Top Metric Cards */}
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
           gap: 16,
           marginBottom: 32
         }}>
-          <div style={{ backgroundColor: '#1E293B', padding: 20, borderRadius: 12, border: '1px solid #334155' }}>
-            <div style={{ fontSize: 12, color: '#94A3B8', fontWeight: 600 }}>TOTAL TRIP EXPENDITURE</div>
-            <div style={{ fontSize: 28, fontWeight: 800, color: '#38BDF8', marginTop: 4 }}>
+          <div style={{
+            backgroundColor: '#FFFFFF',
+            padding: 22,
+            borderRadius: 18,
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)'
+          }}>
+            <div style={{ fontSize: 11, color: '#627D98', fontWeight: 700, letterSpacing: 0.5, textTransform: 'uppercase' }}>
+              TOTAL TRIP EXPENDITURE
+            </div>
+            <div style={{
+              fontSize: 32,
+              fontWeight: 800,
+              color: '#087E8B',
+              marginTop: 4,
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               ₹{totalSpent.toLocaleString('en-IN')}
             </div>
-            <div style={{ fontSize: 12, color: '#64748B', marginTop: 2 }}>{expenses.length} shared entries</div>
+            <div style={{ fontSize: 12, color: '#627D98', marginTop: 2 }}>{expenses.length} shared entries</div>
           </div>
 
-          <div style={{ backgroundColor: '#1E293B', padding: 20, borderRadius: 12, border: '1px solid #334155' }}>
-            <div style={{ fontSize: 12, color: '#94A3B8', fontWeight: 600 }}>YOUR PAID AMOUNT</div>
-            <div style={{ fontSize: 28, fontWeight: 800, color: '#10B981', marginTop: 4 }}>
+          <div style={{
+            backgroundColor: '#FFFFFF',
+            padding: 22,
+            borderRadius: 18,
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)'
+          }}>
+            <div style={{ fontSize: 11, color: '#627D98', fontWeight: 700, letterSpacing: 0.5, textTransform: 'uppercase' }}>
+              YOUR PAID AMOUNT
+            </div>
+            <div style={{
+              fontSize: 32,
+              fontWeight: 800,
+              color: '#059669',
+              marginTop: 4,
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               ₹18,300
             </div>
-            <div style={{ fontSize: 12, color: '#10B981', marginTop: 2 }}>Arjun Sharma</div>
+            <div style={{ fontSize: 12, color: '#059669', fontWeight: 600, marginTop: 2 }}>Arjun Sharma</div>
           </div>
 
-          <div style={{ backgroundColor: '#1E293B', padding: 20, borderRadius: 12, border: '1px solid #334155' }}>
-            <div style={{ fontSize: 12, color: '#94A3B8', fontWeight: 600 }}>YOUR EXACT SHARE</div>
-            <div style={{ fontSize: 28, fontWeight: 800, color: '#F1F5F9', marginTop: 4 }}>
+          <div style={{
+            backgroundColor: '#FFFFFF',
+            padding: 22,
+            borderRadius: 18,
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)'
+          }}>
+            <div style={{ fontSize: 11, color: '#627D98', fontWeight: 700, letterSpacing: 0.5, textTransform: 'uppercase' }}>
+              YOUR EXACT SHARE
+            </div>
+            <div style={{
+              fontSize: 32,
+              fontWeight: 800,
+              color: '#102A43',
+              marginTop: 4,
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               ₹{(Math.round(totalSpent / 4)).toLocaleString('en-IN')}
             </div>
-            <div style={{ fontSize: 12, color: '#64748B', marginTop: 2 }}>25% equal share</div>
+            <div style={{ fontSize: 12, color: '#627D98', marginTop: 2 }}>25% equal 4-way share</div>
           </div>
 
-          <div style={{ backgroundColor: '#1E293B', padding: 20, borderRadius: 12, border: '1px solid #334155' }}>
-            <div style={{ fontSize: 12, color: '#94A3B8', fontWeight: 600 }}>YOU GET BACK</div>
-            <div style={{ fontSize: 28, fontWeight: 800, color: '#10B981', marginTop: 4 }}>
+          <div style={{
+            backgroundColor: '#FFFFFF',
+            padding: 22,
+            borderRadius: 18,
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)'
+          }}>
+            <div style={{ fontSize: 11, color: '#627D98', fontWeight: 700, letterSpacing: 0.5, textTransform: 'uppercase' }}>
+              YOU GET BACK
+            </div>
+            <div style={{
+              fontSize: 32,
+              fontWeight: 800,
+              color: '#059669',
+              marginTop: 4,
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               +₹7,700
             </div>
-            <div style={{ fontSize: 12, color: '#10B981', marginTop: 2 }}>Net Creditor</div>
+            <div style={{ fontSize: 12, color: '#059669', fontWeight: 600, marginTop: 2 }}>Net Creditor</div>
           </div>
         </div>
 
@@ -171,15 +259,22 @@ export const ExpenseHubPage: React.FC = () => {
         <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 1.8fr', gap: 28, alignItems: 'start' }}>
           {/* Left: Simplified Debt Settlement Cards */}
           <div style={{
-            backgroundColor: '#1E293B',
-            borderRadius: 14,
+            backgroundColor: '#FFFFFF',
+            borderRadius: 20,
             padding: 24,
-            border: '1px solid #334155'
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)'
           }}>
-            <h3 style={{ fontSize: 17, fontWeight: 700, margin: '0 0 6px', color: '#FFFFFF' }}>
+            <h3 style={{
+              fontSize: 17,
+              fontWeight: 800,
+              margin: '0 0 6px',
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               Minimum Cash Flow Settlements
             </h3>
-            <p style={{ fontSize: 12, color: '#94A3B8', margin: '0 0 20px' }}>
+            <p style={{ fontSize: 12, color: '#627D98', margin: '0 0 20px', lineHeight: 1.5 }}>
               Greedy matching resolves 12 possible cross-debts into just 3 optimized payments.
             </p>
 
@@ -188,20 +283,26 @@ export const ExpenseHubPage: React.FC = () => {
                 <div
                   key={s.id}
                   style={{
-                    backgroundColor: '#0F172A',
+                    backgroundColor: '#F8F4EE',
                     padding: 16,
-                    borderRadius: 10,
-                    border: `1px solid ${s.isSettled ? '#10B981' : '#334155'}`,
+                    borderRadius: 14,
+                    border: `1.5px solid ${s.isSettled ? '#10B981' : '#E2E8F0'}`,
                     display: 'flex',
                     justifyContent: 'space-between',
                     alignItems: 'center'
                   }}
                 >
                   <div>
-                    <div style={{ fontSize: 14, fontWeight: 600, color: '#F8FAFC' }}>
+                    <div style={{ fontSize: 14, fontWeight: 700, color: '#102A43' }}>
                       <strong>{s.fromUser}</strong> ➔ <strong>{s.toUser}</strong>
                     </div>
-                    <div style={{ fontSize: 18, fontWeight: 800, color: '#38BDF8', marginTop: 2 }}>
+                    <div style={{
+                      fontSize: 20,
+                      fontWeight: 800,
+                      color: '#087E8B',
+                      marginTop: 2,
+                      fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+                    }}>
                       ₹{s.amount.toLocaleString('en-IN')}
                     </div>
                   </div>
@@ -209,14 +310,15 @@ export const ExpenseHubPage: React.FC = () => {
                   <button
                     onClick={() => handleToggleSettle(s.id)}
                     style={{
-                      padding: '6px 14px',
-                      borderRadius: 6,
-                      backgroundColor: s.isSettled ? '#10B981' : '#0284C7',
-                      color: '#FFF',
+                      padding: '8px 16px',
+                      borderRadius: 10,
+                      backgroundColor: s.isSettled ? '#059669' : '#087E8B',
+                      color: '#FFFFFF',
                       border: 'none',
                       fontSize: 12,
-                      fontWeight: 600,
-                      cursor: 'pointer'
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                      boxShadow: s.isSettled ? 'none' : '0 2px 8px rgba(8, 126, 139, 0.2)'
                     }}
                   >
                     {s.isSettled ? '✓ Settled' : 'Mark Paid'}
@@ -228,12 +330,19 @@ export const ExpenseHubPage: React.FC = () => {
 
           {/* Right: Expenses History Stream */}
           <div style={{
-            backgroundColor: '#1E293B',
-            borderRadius: 14,
+            backgroundColor: '#FFFFFF',
+            borderRadius: 20,
             padding: 24,
-            border: '1px solid #334155'
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)'
           }}>
-            <h3 style={{ fontSize: 17, fontWeight: 700, margin: '0 0 16px', color: '#FFFFFF' }}>
+            <h3 style={{
+              fontSize: 17,
+              fontWeight: 800,
+              margin: '0 0 16px',
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               Shared Expenses Stream
             </h3>
 
@@ -242,31 +351,43 @@ export const ExpenseHubPage: React.FC = () => {
                 <div
                   key={item.id}
                   style={{
-                    backgroundColor: '#0F172A',
+                    backgroundColor: '#F8F4EE',
                     padding: 16,
-                    borderRadius: 10,
-                    border: '1px solid #334155',
+                    borderRadius: 14,
+                    border: '1px solid #E2E8F0',
                     display: 'flex',
                     justifyContent: 'space-between',
                     alignItems: 'center'
                   }}
                 >
                   <div>
-                    <div style={{ fontSize: 15, fontWeight: 600, color: '#F1F5F9' }}>
+                    <div style={{ fontSize: 14, fontWeight: 700, color: '#102A43' }}>
                       {item.title}
                     </div>
-                    <div style={{ fontSize: 12, color: '#94A3B8', marginTop: 4 }}>
+                    <div style={{ fontSize: 12, color: '#627D98', marginTop: 4 }}>
                       Paid by <strong>{item.paidBy}</strong> • {item.splitMethod} • {item.date}
                     </div>
                   </div>
                   <div style={{ textAlign: 'right' }}>
-                    <div style={{ fontSize: 18, fontWeight: 800, color: '#38BDF8' }}>
+                    <div style={{
+                      fontSize: 18,
+                      fontWeight: 800,
+                      color: '#087E8B',
+                      fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+                    }}>
                       ₹{item.amount.toLocaleString('en-IN')}
                     </div>
                     <div style={{ marginTop: 4 }}>
-                      <Badge variant="neutral">
+                      <span style={{
+                        backgroundColor: 'rgba(8, 126, 139, 0.08)',
+                        color: '#087E8B',
+                        padding: '3px 8px',
+                        borderRadius: 6,
+                        fontSize: 11,
+                        fontWeight: 700
+                      }}>
                         {item.category.replace(/_/g, ' ')}
-                      </Badge>
+                      </span>
                     </div>
                   </div>
                 </div>
@@ -280,7 +401,7 @@ export const ExpenseHubPage: React.FC = () => {
           <div style={{
             position: 'fixed',
             inset: 0,
-            backgroundColor: 'rgba(0,0,0,0.7)',
+            backgroundColor: 'rgba(11, 57, 84, 0.4)',
             backdropFilter: 'blur(4px)',
             display: 'flex',
             alignItems: 'center',
@@ -288,20 +409,26 @@ export const ExpenseHubPage: React.FC = () => {
             zIndex: 1000
           }}>
             <div style={{
-              backgroundColor: '#1E293B',
-              borderRadius: 16,
-              padding: 28,
+              backgroundColor: '#FFFFFF',
+              borderRadius: 20,
+              padding: 32,
               width: '100%',
               maxWidth: 480,
-              border: '1px solid #334155',
-              boxShadow: '0 20px 25px -5px rgba(0,0,0,0.5)'
+              border: '1px solid rgba(8, 126, 139, 0.12)',
+              boxShadow: '0 20px 50px rgba(11, 57, 84, 0.16)'
             }}>
-              <h3 style={{ fontSize: 20, fontWeight: 700, margin: '0 0 16px', color: '#FFF' }}>
+              <h3 style={{
+                fontSize: 20,
+                fontWeight: 800,
+                margin: '0 0 16px',
+                color: '#102A43',
+                fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+              }}>
                 Record Shared Group Expense
               </h3>
               <form onSubmit={handleAddExpense}>
                 <div style={{ marginBottom: 14 }}>
-                  <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#94A3B8', marginBottom: 6 }}>
+                  <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334E68', marginBottom: 6, textTransform: 'uppercase' }}>
                     EXPENSE TITLE
                   </label>
                   <input
@@ -312,18 +439,20 @@ export const ExpenseHubPage: React.FC = () => {
                     required
                     style={{
                       width: '100%',
-                      padding: 10,
-                      borderRadius: 6,
-                      backgroundColor: '#0F172A',
-                      color: '#FFF',
-                      border: '1px solid #334155',
-                      fontSize: 14
+                      padding: '10px 12px',
+                      borderRadius: 8,
+                      backgroundColor: '#F8F4EE',
+                      color: '#102A43',
+                      border: '1px solid #CBD5E1',
+                      fontSize: 14,
+                      outline: 'none',
+                      boxSizing: 'border-box'
                     }}
                   />
                 </div>
 
                 <div style={{ marginBottom: 14 }}>
-                  <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#94A3B8', marginBottom: 6 }}>
+                  <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334E68', marginBottom: 6, textTransform: 'uppercase' }}>
                     AMOUNT (INR)
                   </label>
                   <input
@@ -334,18 +463,20 @@ export const ExpenseHubPage: React.FC = () => {
                     required
                     style={{
                       width: '100%',
-                      padding: 10,
-                      borderRadius: 6,
-                      backgroundColor: '#0F172A',
-                      color: '#FFF',
-                      border: '1px solid #334155',
-                      fontSize: 14
+                      padding: '10px 12px',
+                      borderRadius: 8,
+                      backgroundColor: '#F8F4EE',
+                      color: '#102A43',
+                      border: '1px solid #CBD5E1',
+                      fontSize: 14,
+                      outline: 'none',
+                      boxSizing: 'border-box'
                     }}
                   />
                 </div>
 
                 <div style={{ marginBottom: 14 }}>
-                  <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#94A3B8', marginBottom: 6 }}>
+                  <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334E68', marginBottom: 6, textTransform: 'uppercase' }}>
                     CATEGORY
                   </label>
                   <select
@@ -353,12 +484,14 @@ export const ExpenseHubPage: React.FC = () => {
                     onChange={e => setNewCategory(e.target.value)}
                     style={{
                       width: '100%',
-                      padding: 10,
-                      borderRadius: 6,
-                      backgroundColor: '#0F172A',
-                      color: '#FFF',
-                      border: '1px solid #334155',
-                      fontSize: 14
+                      padding: '10px 12px',
+                      borderRadius: 8,
+                      backgroundColor: '#F8F4EE',
+                      color: '#102A43',
+                      border: '1px solid #CBD5E1',
+                      fontSize: 14,
+                      outline: 'none',
+                      boxSizing: 'border-box'
                     }}
                   >
                     <option value="FOOD_DINING">Food & Dining</option>
@@ -370,7 +503,7 @@ export const ExpenseHubPage: React.FC = () => {
                 </div>
 
                 <div style={{ marginBottom: 24 }}>
-                  <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#94A3B8', marginBottom: 6 }}>
+                  <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334E68', marginBottom: 6, textTransform: 'uppercase' }}>
                     PAID BY
                   </label>
                   <select
@@ -378,12 +511,14 @@ export const ExpenseHubPage: React.FC = () => {
                     onChange={e => setNewPaidBy(e.target.value)}
                     style={{
                       width: '100%',
-                      padding: 10,
-                      borderRadius: 6,
-                      backgroundColor: '#0F172A',
-                      color: '#FFF',
-                      border: '1px solid #334155',
-                      fontSize: 14
+                      padding: '10px 12px',
+                      borderRadius: 8,
+                      backgroundColor: '#F8F4EE',
+                      color: '#102A43',
+                      border: '1px solid #CBD5E1',
+                      fontSize: 14,
+                      outline: 'none',
+                      boxSizing: 'border-box'
                     }}
                   >
                     <option value="Arjun Sharma">Arjun Sharma</option>
@@ -394,10 +529,28 @@ export const ExpenseHubPage: React.FC = () => {
                 </div>
 
                 <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 10 }}>
-                  <Button variant="outline" onClick={() => setShowAddModal(false)}>
+                  <Button
+                    variant="outline"
+                    onClick={() => setShowAddModal(false)}
+                    style={{
+                      borderRadius: 10,
+                      borderColor: '#CBD5E1',
+                      color: '#334E68',
+                      fontWeight: 600
+                    }}
+                  >
                     Cancel
                   </Button>
-                  <Button variant="primary" type="submit">
+                  <Button
+                    variant="primary"
+                    type="submit"
+                    style={{
+                      backgroundColor: '#087E8B',
+                      borderRadius: 10,
+                      fontWeight: 700,
+                      padding: '10px 20px'
+                    }}
+                  >
                     Save Expense
                   </Button>
                 </div>

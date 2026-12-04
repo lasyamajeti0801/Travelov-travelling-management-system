@@ -90,20 +90,53 @@ export const CheckoutBookingPage: React.FC<CheckoutBookingPageProps> = ({
   };
 
   return (
-    <div style={{ backgroundColor: '#0B1120', minHeight: '100vh', padding: '36px 24px', color: '#F8FAFC' }}>
-      <div style={{ maxWidth: 1000, margin: '0 auto' }}>
+    <div style={{
+      backgroundColor: '#FFF9F2',
+      minHeight: '100vh',
+      padding: '36px 24px 80px',
+      color: '#102A43',
+      backgroundImage: 'radial-gradient(ellipse at top left, rgba(8, 126, 139, 0.04), transparent 60%), radial-gradient(ellipse at bottom right, rgba(231, 111, 81, 0.05), transparent 60%)'
+    }}>
+      <div style={{ maxWidth: 1040, margin: '0 auto' }}>
         {/* Header */}
-        <div style={{ marginBottom: 28, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <div style={{ marginBottom: 28, display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 16 }}>
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 4 }}>
-              <Badge variant="success">Simulated Gateway</Badge>
-              <span style={{ fontSize: 13, color: '#94A3B8' }}>Zero Real Money Charged • Instant Authorization</span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 4, flexWrap: 'wrap' }}>
+              <span style={{
+                backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                color: '#059669',
+                padding: '4px 10px',
+                borderRadius: 9999,
+                fontSize: 12,
+                fontWeight: 700
+              }}>
+                ✓ Simulated Gateway
+              </span>
+              <span style={{ fontSize: 13, color: '#627D98', fontWeight: 500 }}>
+                Zero Real Money Charged • Instant Authorization Sandbox
+              </span>
             </div>
-            <h1 style={{ fontSize: 28, fontWeight: 800, margin: 0, color: '#FFFFFF' }}>
+            <h1 style={{
+              fontSize: 28,
+              fontWeight: 800,
+              margin: 0,
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               Checkout & Trip Reservation
             </h1>
           </div>
-          <Button variant="outline" onClick={onBackToItinerary}>
+          <Button
+            variant="outline"
+            onClick={onBackToItinerary}
+            style={{
+              borderRadius: 12,
+              borderColor: '#CBD5E1',
+              color: '#334E68',
+              fontWeight: 700,
+              backgroundColor: '#FFFFFF'
+            }}
+          >
             ← Back to Itinerary
           </Button>
         </div>
@@ -111,83 +144,128 @@ export const CheckoutBookingPage: React.FC<CheckoutBookingPageProps> = ({
         {confirmedBooking ? (
           /* Confirmation Success Card */
           <div style={{
-            backgroundColor: '#1E293B',
-            borderRadius: 16,
-            padding: 40,
+            backgroundColor: '#FFFFFF',
+            borderRadius: 24,
+            padding: 48,
             textAlign: 'center',
-            border: '1px solid #10B981',
-            boxShadow: '0 20px 25px -5px rgba(0,0,0,0.5)'
+            border: '2px solid #10B981',
+            boxShadow: '0 20px 40px rgba(16, 185, 129, 0.12)'
           }}>
-            <div style={{ fontSize: 56, marginBottom: 16 }}>🎉</div>
-            <h2 style={{ fontSize: 28, fontWeight: 800, color: '#FFFFFF', margin: '0 0 8px' }}>
+            <div style={{ fontSize: 60, marginBottom: 16 }}>🎉</div>
+            <h2 style={{
+              fontSize: 30,
+              fontWeight: 800,
+              color: '#102A43',
+              margin: '0 0 8px',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               Simulated Booking Confirmed!
             </h2>
-            <p style={{ fontSize: 14, color: '#94A3B8', marginBottom: 24 }}>
-              Your hotel stay, flights, and activities are reserved and confirmed.
+            <p style={{ fontSize: 15, color: '#486581', marginBottom: 28 }}>
+              Your hotel stay, flights, and activities are reserved and confirmed in your itinerary.
             </p>
 
             <div style={{
               display: 'inline-block',
-              backgroundColor: '#0F172A',
-              padding: '16px 32px',
-              borderRadius: 12,
-              border: '1px solid #334155',
-              marginBottom: 28
+              backgroundColor: '#F8F4EE',
+              padding: '20px 36px',
+              borderRadius: 18,
+              border: '1px solid #E2E8F0',
+              marginBottom: 32
             }}>
-              <div style={{ fontSize: 12, color: '#94A3B8', letterSpacing: 0.5 }}>BOOKING REFERENCE CODE</div>
-              <div style={{ fontSize: 28, fontWeight: 800, color: '#38BDF8', letterSpacing: 1.5, marginTop: 4 }}>
+              <div style={{ fontSize: 11, color: '#627D98', letterSpacing: 0.8, fontWeight: 700, textTransform: 'uppercase' }}>
+                BOOKING REFERENCE CODE
+              </div>
+              <div style={{
+                fontSize: 32,
+                fontWeight: 800,
+                color: '#087E8B',
+                letterSpacing: 2,
+                marginTop: 4,
+                fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+              }}>
                 {confirmedBooking.referenceCode}
               </div>
-              <div style={{ fontSize: 12, color: '#10B981', marginTop: 4 }}>
+              <div style={{ fontSize: 13, color: '#059669', fontWeight: 600, marginTop: 6 }}>
                 Transaction ID: {confirmedBooking.transactionId} • Total Paid: ₹{confirmedBooking.totalPaid.toLocaleString('en-IN')}
               </div>
             </div>
 
-            <div style={{ display: 'flex', justifyContent: 'center', gap: 12 }}>
-              <Button variant="outline" onClick={() => window.print()}>
+            <div style={{ display: 'flex', justifyContent: 'center', gap: 14 }}>
+              <Button
+                variant="outline"
+                onClick={() => window.print()}
+                style={{
+                  borderRadius: 12,
+                  borderColor: '#CBD5E1',
+                  color: '#334E68',
+                  fontWeight: 700,
+                  padding: '12px 24px'
+                }}
+              >
                 🖨️ Print Trip Voucher
               </Button>
-              <Button variant="primary" onClick={onBackToItinerary}>
+              <Button
+                variant="primary"
+                onClick={onBackToItinerary}
+                style={{
+                  backgroundColor: '#087E8B',
+                  borderRadius: 12,
+                  fontWeight: 700,
+                  padding: '12px 28px',
+                  boxShadow: '0 4px 14px rgba(8, 126, 139, 0.25)'
+                }}
+              >
                 Back to Trip Hub
               </Button>
             </div>
           </div>
         ) : (
           /* Checkout Layout */
-          <div style={{ display: 'grid', gridTemplateColumns: '1.6fr 1fr', gap: 28 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: '1.6fr 1fr', gap: 28, alignItems: 'start' }}>
             {/* Left: Items Breakdown & Payment Method */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
               {/* Selected Services */}
               <div style={{
-                backgroundColor: '#1E293B',
-                borderRadius: 14,
-                padding: 24,
-                border: '1px solid #334155'
+                backgroundColor: '#FFFFFF',
+                borderRadius: 20,
+                padding: 26,
+                border: '1px solid rgba(8, 126, 139, 0.12)',
+                boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)'
               }}>
-                <h3 style={{ fontSize: 16, fontWeight: 700, margin: '0 0 16px', color: '#F1F5F9' }}>
+                <h3 style={{
+                  fontSize: 17,
+                  fontWeight: 800,
+                  margin: '0 0 18px',
+                  color: '#102A43',
+                  fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+                }}>
                   Trip Items Summary ({items.length} Components)
                 </h3>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
                   {items.map(item => (
                     <div
                       key={item.id}
                       style={{
-                        padding: 14,
-                        backgroundColor: '#0F172A',
-                        borderRadius: 8,
-                        border: '1px solid #334155',
+                        padding: 16,
+                        backgroundColor: '#F8F4EE',
+                        borderRadius: 14,
+                        border: '1px solid #E2E8F0',
                         display: 'flex',
                         justifyContent: 'space-between',
                         alignItems: 'center'
                       }}
                     >
                       <div>
-                        <div style={{ fontSize: 14, fontWeight: 600, color: '#F8FAFC' }}>{item.title}</div>
-                        <div style={{ fontSize: 12, color: '#94A3B8', marginTop: 2 }}>
+                        <div style={{ fontSize: 14, fontWeight: 700, color: '#102A43' }}>
+                          {item.serviceType === 'FLIGHT' ? '✈️ ' : item.serviceType === 'HOTEL' ? '🏨 ' : '🏄 '}
+                          {item.title}
+                        </div>
+                        <div style={{ fontSize: 12, color: '#627D98', marginTop: 3 }}>
                           Qty: {item.quantity} × ₹{item.unitPrice.toLocaleString('en-IN')}
                         </div>
                       </div>
-                      <div style={{ fontSize: 15, fontWeight: 700, color: '#38BDF8' }}>
+                      <div style={{ fontSize: 16, fontWeight: 800, color: '#087E8B' }}>
                         ₹{item.totalPrice.toLocaleString('en-IN')}
                       </div>
                     </div>
@@ -197,61 +275,79 @@ export const CheckoutBookingPage: React.FC<CheckoutBookingPageProps> = ({
 
               {/* Payment Method Selector */}
               <div style={{
-                backgroundColor: '#1E293B',
-                borderRadius: 14,
-                padding: 24,
-                border: '1px solid #334155'
+                backgroundColor: '#FFFFFF',
+                borderRadius: 20,
+                padding: 26,
+                border: '1px solid rgba(8, 126, 139, 0.12)',
+                boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)'
               }}>
-                <h3 style={{ fontSize: 16, fontWeight: 700, margin: '0 0 16px', color: '#F1F5F9' }}>
+                <h3 style={{
+                  fontSize: 17,
+                  fontWeight: 800,
+                  margin: '0 0 16px',
+                  color: '#102A43',
+                  fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+                }}>
                   Select Payment Method
                 </h3>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
                   <div
                     onClick={() => setPaymentMethod('SIMULATED_UPI')}
                     style={{
-                      padding: 16,
-                      borderRadius: 10,
-                      backgroundColor: paymentMethod === 'SIMULATED_UPI' ? '#1E3A5F' : '#0F172A',
-                      border: `1px solid ${paymentMethod === 'SIMULATED_UPI' ? '#38BDF8' : '#334155'}`,
+                      padding: '18px 12px',
+                      borderRadius: 14,
+                      backgroundColor: paymentMethod === 'SIMULATED_UPI' ? 'rgba(8, 126, 139, 0.08)' : '#F8F4EE',
+                      border: `2px solid ${paymentMethod === 'SIMULATED_UPI' ? '#087E8B' : '#E2E8F0'}`,
                       cursor: 'pointer',
-                      textAlign: 'center'
+                      textAlign: 'center',
+                      transition: 'all 0.15s ease'
                     }}
                   >
-                    <div style={{ fontSize: 24, marginBottom: 6 }}>📱</div>
-                    <div style={{ fontSize: 13, fontWeight: 700, color: '#FFF' }}>Simulated UPI</div>
-                    <div style={{ fontSize: 11, color: '#94A3B8' }}>GPay / PhonePe</div>
+                    <div style={{ fontSize: 28, marginBottom: 6 }}>📱</div>
+                    <div style={{ fontSize: 14, fontWeight: 700, color: paymentMethod === 'SIMULATED_UPI' ? '#087E8B' : '#102A43' }}>
+                      Simulated UPI
+                    </div>
+                    <div style={{ fontSize: 11, color: '#627D98', marginTop: 2 }}>GPay / PhonePe</div>
                   </div>
 
                   <div
                     onClick={() => setPaymentMethod('SIMULATED_CARD')}
                     style={{
-                      padding: 16,
-                      borderRadius: 10,
-                      backgroundColor: paymentMethod === 'SIMULATED_CARD' ? '#1E3A5F' : '#0F172A',
-                      border: `1px solid ${paymentMethod === 'SIMULATED_CARD' ? '#38BDF8' : '#334155'}`,
+                      padding: '18px 12px',
+                      borderRadius: 14,
+                      backgroundColor: paymentMethod === 'SIMULATED_CARD' ? 'rgba(8, 126, 139, 0.08)' : '#F8F4EE',
+                      border: `2px solid ${paymentMethod === 'SIMULATED_CARD' ? '#087E8B' : '#E2E8F0'}`,
                       cursor: 'pointer',
-                      textAlign: 'center'
+                      textAlign: 'center',
+                      transition: 'all 0.15s ease'
                     }}
                   >
-                    <div style={{ fontSize: 24, marginBottom: 6 }}>💳</div>
-                    <div style={{ fontSize: 13, fontWeight: 700, color: '#FFF' }}>Credit / Debit</div>
-                    <div style={{ fontSize: 11, color: '#94A3B8' }}>Visa / RuPay / MC</div>
+                    <div style={{ fontSize: 28, marginBottom: 6 }}>💳</div>
+                    <div style={{ fontSize: 14, fontWeight: 700, color: paymentMethod === 'SIMULATED_CARD' ? '#087E8B' : '#102A43' }}>
+                      Credit / Debit
+                    </div>
+                    <div style={{ fontSize: 11, color: '#627D98', marginTop: 2 }}>Visa / RuPay / MC</div>
                   </div>
 
                   <div
                     onClick={() => setPaymentMethod('TRAVELOV_WALLET')}
                     style={{
-                      padding: 16,
-                      borderRadius: 10,
-                      backgroundColor: paymentMethod === 'TRAVELOV_WALLET' ? '#1E3A5F' : '#0F172A',
-                      border: `1px solid ${paymentMethod === 'TRAVELOV_WALLET' ? '#38BDF8' : '#334155'}`,
+                      padding: '18px 12px',
+                      borderRadius: 14,
+                      backgroundColor: paymentMethod === 'TRAVELOV_WALLET' ? 'rgba(8, 126, 139, 0.08)' : '#F8F4EE',
+                      border: `2px solid ${paymentMethod === 'TRAVELOV_WALLET' ? '#087E8B' : '#E2E8F0'}`,
                       cursor: 'pointer',
-                      textAlign: 'center'
+                      textAlign: 'center',
+                      transition: 'all 0.15s ease'
                     }}
                   >
-                    <div style={{ fontSize: 24, marginBottom: 6 }}>🪙</div>
-                    <div style={{ fontSize: 13, fontWeight: 700, color: '#FFF' }}>Travelov Wallet</div>
-                    <div style={{ fontSize: 11, color: '#10B981' }}>₹{walletBalance.toLocaleString('en-IN')} avail</div>
+                    <div style={{ fontSize: 28, marginBottom: 6 }}>🪙</div>
+                    <div style={{ fontSize: 14, fontWeight: 700, color: paymentMethod === 'TRAVELOV_WALLET' ? '#087E8B' : '#102A43' }}>
+                      Travelov Wallet
+                    </div>
+                    <div style={{ fontSize: 11, color: '#059669', fontWeight: 600, marginTop: 2 }}>
+                      ₹{walletBalance.toLocaleString('en-IN')} avail
+                    </div>
                   </div>
                 </div>
               </div>
@@ -261,12 +357,13 @@ export const CheckoutBookingPage: React.FC<CheckoutBookingPageProps> = ({
             <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
               {/* Promo Coupon Form */}
               <div style={{
-                backgroundColor: '#1E293B',
-                borderRadius: 14,
-                padding: 20,
-                border: '1px solid #334155'
+                backgroundColor: '#FFFFFF',
+                borderRadius: 20,
+                padding: 22,
+                border: '1px solid rgba(8, 126, 139, 0.12)',
+                boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)'
               }}>
-                <h4 style={{ fontSize: 14, fontWeight: 700, margin: '0 0 10px', color: '#F1F5F9' }}>
+                <h4 style={{ fontSize: 14, fontWeight: 800, margin: '0 0 10px', color: '#102A43' }}>
                   Have a Coupon?
                 </h4>
                 <form onSubmit={handleApplyCoupon} style={{ display: 'flex', gap: 8 }}>
@@ -277,16 +374,28 @@ export const CheckoutBookingPage: React.FC<CheckoutBookingPageProps> = ({
                     onChange={e => setCouponCode(e.target.value)}
                     style={{
                       flex: 1,
-                      padding: '8px 12px',
-                      borderRadius: 6,
-                      backgroundColor: '#0F172A',
-                      color: '#FFF',
-                      border: '1px solid #334155',
+                      padding: '10px 14px',
+                      borderRadius: 10,
+                      backgroundColor: '#F8F4EE',
+                      color: '#102A43',
+                      border: '1px solid #CBD5E1',
                       fontSize: 13,
-                      textTransform: 'uppercase'
+                      textTransform: 'uppercase',
+                      outline: 'none',
+                      fontWeight: 600
                     }}
                   />
-                  <Button variant="outline" size="sm" type="submit">
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    type="submit"
+                    style={{
+                      borderRadius: 10,
+                      borderColor: '#087E8B',
+                      color: '#087E8B',
+                      fontWeight: 700
+                    }}
+                  >
                     Apply
                   </Button>
                 </form>
@@ -294,7 +403,8 @@ export const CheckoutBookingPage: React.FC<CheckoutBookingPageProps> = ({
                   <div style={{
                     fontSize: 12,
                     marginTop: 8,
-                    color: couponApplied ? '#10B981' : '#F87171'
+                    fontWeight: 600,
+                    color: couponApplied ? '#059669' : '#DC2626'
                   }}>
                     {couponMessage}
                   </div>
@@ -303,45 +413,59 @@ export const CheckoutBookingPage: React.FC<CheckoutBookingPageProps> = ({
 
               {/* Price Breakdown */}
               <div style={{
-                backgroundColor: '#1E293B',
-                borderRadius: 14,
+                backgroundColor: '#FFFFFF',
+                borderRadius: 20,
                 padding: 24,
-                border: '1px solid #334155'
+                border: '1px solid rgba(8, 126, 139, 0.12)',
+                boxShadow: '0 8px 24px rgba(11, 57, 84, 0.05)'
               }}>
-                <h4 style={{ fontSize: 15, fontWeight: 700, margin: '0 0 16px', color: '#F1F5F9' }}>
+                <h4 style={{
+                  fontSize: 16,
+                  fontWeight: 800,
+                  margin: '0 0 16px',
+                  color: '#102A43',
+                  fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+                }}>
                   Price Summary
                 </h4>
 
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 10, fontSize: 13, color: '#94A3B8' }}>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 12, fontSize: 13, color: '#486581' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                     <span>Subtotal</span>
-                    <span style={{ color: '#F1F5F9' }}>₹{subtotal.toLocaleString('en-IN')}</span>
+                    <span style={{ color: '#102A43', fontWeight: 600 }}>₹{subtotal.toLocaleString('en-IN')}</span>
                   </div>
 
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                     <span>GST & Travel Taxes (12%)</span>
-                    <span style={{ color: '#F1F5F9' }}>₹{taxAmount.toLocaleString('en-IN')}</span>
+                    <span style={{ color: '#102A43', fontWeight: 600 }}>₹{taxAmount.toLocaleString('en-IN')}</span>
                   </div>
 
                   {discountAmount > 0 && (
-                    <div style={{ display: 'flex', justifyContent: 'space-between', color: '#10B981' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', color: '#059669', fontWeight: 700 }}>
                       <span>Promotional Discount</span>
                       <span>-₹{discountAmount.toLocaleString('en-IN')}</span>
                     </div>
                   )}
 
                   <div style={{
-                    borderTop: '1px solid #334155',
-                    paddingTop: 12,
-                    marginTop: 6,
+                    borderTop: '1px solid #E2E8F0',
+                    paddingTop: 14,
+                    marginTop: 4,
                     display: 'flex',
                     justifyContent: 'space-between',
+                    alignItems: 'baseline',
                     fontSize: 18,
                     fontWeight: 800,
-                    color: '#FFFFFF'
+                    color: '#102A43'
                   }}>
                     <span>Net Payable</span>
-                    <span style={{ color: '#38BDF8' }}>₹{netTotal.toLocaleString('en-IN')}</span>
+                    <span style={{
+                      fontSize: 26,
+                      color: '#087E8B',
+                      fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+                    }}>
+                      ₹{netTotal.toLocaleString('en-IN')}
+                    </span>
                   </div>
                 </div>
 
@@ -349,16 +473,25 @@ export const CheckoutBookingPage: React.FC<CheckoutBookingPageProps> = ({
                   <Button
                     variant="primary"
                     size="lg"
-                    style={{ width: '100%' }}
+                    style={{
+                      width: '100%',
+                      background: 'linear-gradient(135deg, #E76F51 0%, #F4A261 100%)',
+                      borderRadius: 12,
+                      fontWeight: 800,
+                      border: 'none',
+                      color: '#FFFFFF',
+                      boxShadow: '0 8px 20px rgba(231, 111, 81, 0.35)',
+                      padding: '14px'
+                    }}
                     onClick={handleConfirmPayment}
                     disabled={isProcessing}
                   >
-                    {isProcessing ? 'Processing Transaction...' : `Pay ₹${netTotal.toLocaleString('en-IN')} & Confirm`}
+                    {isProcessing ? 'Processing Simulated Transaction...' : `Pay ₹${netTotal.toLocaleString('en-IN')} & Confirm`}
                   </Button>
                 </div>
 
-                <div style={{ fontSize: 11, textAlign: 'center', color: '#64748B', marginTop: 12 }}>
-                  🔒 Simulated Payment Sandbox • No actual money charged
+                <div style={{ fontSize: 11, textAlign: 'center', color: '#627D98', marginTop: 14 }}>
+                  🔒 Simulated Payment Sandbox • No real money charged
                 </div>
               </div>
             </div>
