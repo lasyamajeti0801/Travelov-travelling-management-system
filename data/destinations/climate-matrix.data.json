@@ -1,0 +1,1222 @@
+{
+  "Goa": [
+    {
+      "month": "JAN",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "FEB",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAR",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "APR",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAY",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUN",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 450,
+      "rainyDays": 18,
+      "humidityPercent": 88,
+      "crowdIndex": 4,
+      "recommendationTier": "OFF_SEASON_PEACEFUL"
+    },
+    {
+      "month": "JUL",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 450,
+      "rainyDays": 18,
+      "humidityPercent": 88,
+      "crowdIndex": 6,
+      "recommendationTier": "OFF_SEASON_PEACEFUL"
+    },
+    {
+      "month": "AUG",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 450,
+      "rainyDays": 18,
+      "humidityPercent": 88,
+      "crowdIndex": 6,
+      "recommendationTier": "OFF_SEASON_PEACEFUL"
+    },
+    {
+      "month": "SEP",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 450,
+      "rainyDays": 18,
+      "humidityPercent": 88,
+      "crowdIndex": 6,
+      "recommendationTier": "OFF_SEASON_PEACEFUL"
+    },
+    {
+      "month": "OCT",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "NOV",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "DEC",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    }
+  ],
+  "Jaipur": [
+    {
+      "month": "JAN",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "FEB",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAR",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "APR",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAY",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUN",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUL",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "AUG",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "SEP",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "OCT",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "NOV",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "DEC",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    }
+  ],
+  "Kerala": [
+    {
+      "month": "JAN",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "FEB",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAR",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "APR",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAY",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUN",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 450,
+      "rainyDays": 18,
+      "humidityPercent": 88,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUL",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 450,
+      "rainyDays": 18,
+      "humidityPercent": 88,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "AUG",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 450,
+      "rainyDays": 18,
+      "humidityPercent": 88,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "SEP",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 450,
+      "rainyDays": 18,
+      "humidityPercent": 88,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "OCT",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "NOV",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "DEC",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    }
+  ],
+  "Manali": [
+    {
+      "month": "JAN",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "FEB",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAR",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "APR",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAY",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUN",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUL",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "AUG",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "SEP",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "OCT",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "NOV",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "DEC",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    }
+  ],
+  "Ladakh": [
+    {
+      "month": "JAN",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "FEB",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAR",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "APR",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAY",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUN",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUL",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "AUG",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "SEP",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "OCT",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "NOV",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "DEC",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    }
+  ],
+  "Varanasi": [
+    {
+      "month": "JAN",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "FEB",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAR",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "APR",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAY",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUN",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUL",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "AUG",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "SEP",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "OCT",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "NOV",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "DEC",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    }
+  ],
+  "Udaipur": [
+    {
+      "month": "JAN",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "FEB",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAR",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "APR",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAY",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUN",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUL",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "AUG",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "SEP",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "OCT",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "NOV",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "DEC",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    }
+  ],
+  "Agra": [
+    {
+      "month": "JAN",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "FEB",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAR",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "APR",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAY",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUN",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUL",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "AUG",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "SEP",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "OCT",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "NOV",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "DEC",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    }
+  ],
+  "Amritsar": [
+    {
+      "month": "JAN",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "FEB",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAR",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "APR",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAY",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUN",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUL",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "AUG",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "SEP",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "OCT",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "NOV",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "DEC",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    }
+  ],
+  "Rishikesh": [
+    {
+      "month": "JAN",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "FEB",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAR",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "APR",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "MAY",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUN",
+      "avgHighTempC": 36,
+      "avgLowTempC": 22,
+      "rainfallMm": 25,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 4,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "JUL",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "AUG",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "SEP",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "OCT",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "NOV",
+      "avgHighTempC": 30,
+      "avgLowTempC": 22,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 6,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    },
+    {
+      "month": "DEC",
+      "avgHighTempC": 24,
+      "avgLowTempC": 12,
+      "rainfallMm": 5,
+      "rainyDays": 2,
+      "humidityPercent": 55,
+      "crowdIndex": 9,
+      "recommendationTier": "HIGH_SEASON_IDEAL"
+    }
+  ]
+}
