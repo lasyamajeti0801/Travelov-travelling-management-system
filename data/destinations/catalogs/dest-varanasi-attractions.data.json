@@ -1,0 +1,1606 @@
+{
+  "destinationId": "dest-varanasi",
+  "totalAttractions": 40,
+  "attractions": [
+    {
+      "id": "dest-varanasi-poi-1",
+      "name": "Varanasi Heritage Monument & Sight 1",
+      "destinationId": "dest-varanasi",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2756,
+        "lng": 82.9319
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-2",
+      "name": "Varanasi Heritage Monument & Sight 2",
+      "destinationId": "dest-varanasi",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2826,
+        "lng": 82.9389
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-3",
+      "name": "Varanasi Heritage Monument & Sight 3",
+      "destinationId": "dest-varanasi",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2896,
+        "lng": 82.9459
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-4",
+      "name": "Varanasi Heritage Monument & Sight 4",
+      "destinationId": "dest-varanasi",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2966,
+        "lng": 82.9529
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-5",
+      "name": "Varanasi Heritage Monument & Sight 5",
+      "destinationId": "dest-varanasi",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3036,
+        "lng": 82.9599
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-6",
+      "name": "Varanasi Heritage Monument & Sight 6",
+      "destinationId": "dest-varanasi",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3106,
+        "lng": 82.9669
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-7",
+      "name": "Varanasi Heritage Monument & Sight 7",
+      "destinationId": "dest-varanasi",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-8",
+      "name": "Varanasi Heritage Monument & Sight 8",
+      "destinationId": "dest-varanasi",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3246,
+        "lng": 82.9809
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-9",
+      "name": "Varanasi Heritage Monument & Sight 9",
+      "destinationId": "dest-varanasi",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3316,
+        "lng": 82.9879
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-10",
+      "name": "Varanasi Heritage Monument & Sight 10",
+      "destinationId": "dest-varanasi",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3386,
+        "lng": 82.9949
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-11",
+      "name": "Varanasi Heritage Monument & Sight 11",
+      "destinationId": "dest-varanasi",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3456,
+        "lng": 83.0019
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-12",
+      "name": "Varanasi Heritage Monument & Sight 12",
+      "destinationId": "dest-varanasi",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3526,
+        "lng": 83.0089
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-13",
+      "name": "Varanasi Heritage Monument & Sight 13",
+      "destinationId": "dest-varanasi",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2756,
+        "lng": 82.9319
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-14",
+      "name": "Varanasi Heritage Monument & Sight 14",
+      "destinationId": "dest-varanasi",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2826,
+        "lng": 82.9389
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-15",
+      "name": "Varanasi Heritage Monument & Sight 15",
+      "destinationId": "dest-varanasi",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2896,
+        "lng": 82.9459
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-16",
+      "name": "Varanasi Heritage Monument & Sight 16",
+      "destinationId": "dest-varanasi",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2966,
+        "lng": 82.9529
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-17",
+      "name": "Varanasi Heritage Monument & Sight 17",
+      "destinationId": "dest-varanasi",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3036,
+        "lng": 82.9599
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-18",
+      "name": "Varanasi Heritage Monument & Sight 18",
+      "destinationId": "dest-varanasi",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3106,
+        "lng": 82.9669
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-19",
+      "name": "Varanasi Heritage Monument & Sight 19",
+      "destinationId": "dest-varanasi",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-20",
+      "name": "Varanasi Heritage Monument & Sight 20",
+      "destinationId": "dest-varanasi",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3246,
+        "lng": 82.9809
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-21",
+      "name": "Varanasi Heritage Monument & Sight 21",
+      "destinationId": "dest-varanasi",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3316,
+        "lng": 82.9879
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-22",
+      "name": "Varanasi Heritage Monument & Sight 22",
+      "destinationId": "dest-varanasi",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3386,
+        "lng": 82.9949
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-23",
+      "name": "Varanasi Heritage Monument & Sight 23",
+      "destinationId": "dest-varanasi",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3456,
+        "lng": 83.0019
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-24",
+      "name": "Varanasi Heritage Monument & Sight 24",
+      "destinationId": "dest-varanasi",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3526,
+        "lng": 83.0089
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-25",
+      "name": "Varanasi Heritage Monument & Sight 25",
+      "destinationId": "dest-varanasi",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2756,
+        "lng": 82.9319
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-26",
+      "name": "Varanasi Heritage Monument & Sight 26",
+      "destinationId": "dest-varanasi",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2826,
+        "lng": 82.9389
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-27",
+      "name": "Varanasi Heritage Monument & Sight 27",
+      "destinationId": "dest-varanasi",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2896,
+        "lng": 82.9459
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-28",
+      "name": "Varanasi Heritage Monument & Sight 28",
+      "destinationId": "dest-varanasi",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2966,
+        "lng": 82.9529
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-29",
+      "name": "Varanasi Heritage Monument & Sight 29",
+      "destinationId": "dest-varanasi",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3036,
+        "lng": 82.9599
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-30",
+      "name": "Varanasi Heritage Monument & Sight 30",
+      "destinationId": "dest-varanasi",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3106,
+        "lng": 82.9669
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-31",
+      "name": "Varanasi Heritage Monument & Sight 31",
+      "destinationId": "dest-varanasi",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-32",
+      "name": "Varanasi Heritage Monument & Sight 32",
+      "destinationId": "dest-varanasi",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3246,
+        "lng": 82.9809
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-33",
+      "name": "Varanasi Heritage Monument & Sight 33",
+      "destinationId": "dest-varanasi",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3316,
+        "lng": 82.9879
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-34",
+      "name": "Varanasi Heritage Monument & Sight 34",
+      "destinationId": "dest-varanasi",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3386,
+        "lng": 82.9949
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-35",
+      "name": "Varanasi Heritage Monument & Sight 35",
+      "destinationId": "dest-varanasi",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3456,
+        "lng": 83.0019
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-36",
+      "name": "Varanasi Heritage Monument & Sight 36",
+      "destinationId": "dest-varanasi",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.3526,
+        "lng": 83.0089
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-37",
+      "name": "Varanasi Heritage Monument & Sight 37",
+      "destinationId": "dest-varanasi",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2756,
+        "lng": 82.9319
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-38",
+      "name": "Varanasi Heritage Monument & Sight 38",
+      "destinationId": "dest-varanasi",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2826,
+        "lng": 82.9389
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-39",
+      "name": "Varanasi Heritage Monument & Sight 39",
+      "destinationId": "dest-varanasi",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2896,
+        "lng": 82.9459
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-varanasi-poi-40",
+      "name": "Varanasi Heritage Monument & Sight 40",
+      "destinationId": "dest-varanasi",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Varanasi, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 25.2966,
+        "lng": 82.9529
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    }
+  ]
+}

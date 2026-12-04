@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-varanasi",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-varanasi-stop-1",
+      "name": "Varanasi Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.2976,
+        "lng": 82.9539
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-varanasi-stop-2",
+      "name": "Varanasi Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3026,
+        "lng": 82.9589
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-varanasi-stop-3",
+      "name": "Varanasi Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3076,
+        "lng": 82.9639
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-varanasi-stop-4",
+      "name": "Varanasi Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3126,
+        "lng": 82.9689
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-varanasi-stop-5",
+      "name": "Varanasi Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-varanasi-stop-6",
+      "name": "Varanasi Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3226,
+        "lng": 82.9789
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-varanasi-stop-7",
+      "name": "Varanasi Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3276,
+        "lng": 82.9839
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-varanasi-stop-8",
+      "name": "Varanasi Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3326,
+        "lng": 82.9889
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-varanasi-stop-9",
+      "name": "Varanasi Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.2976,
+        "lng": 82.9539
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-varanasi-stop-10",
+      "name": "Varanasi Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3026,
+        "lng": 82.9589
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-varanasi-stop-11",
+      "name": "Varanasi Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3076,
+        "lng": 82.9639
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-varanasi-stop-12",
+      "name": "Varanasi Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3126,
+        "lng": 82.9689
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-varanasi-stop-13",
+      "name": "Varanasi Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-varanasi-stop-14",
+      "name": "Varanasi Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3226,
+        "lng": 82.9789
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-varanasi-stop-15",
+      "name": "Varanasi Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3276,
+        "lng": 82.9839
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-varanasi-stop-16",
+      "name": "Varanasi Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3326,
+        "lng": 82.9889
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-varanasi-stop-17",
+      "name": "Varanasi Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.2976,
+        "lng": 82.9539
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-varanasi-stop-18",
+      "name": "Varanasi Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3026,
+        "lng": 82.9589
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-varanasi-stop-19",
+      "name": "Varanasi Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3076,
+        "lng": 82.9639
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-varanasi-stop-20",
+      "name": "Varanasi Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3126,
+        "lng": 82.9689
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-varanasi-stop-21",
+      "name": "Varanasi Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-varanasi-stop-22",
+      "name": "Varanasi Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3226,
+        "lng": 82.9789
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-varanasi-stop-23",
+      "name": "Varanasi Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3276,
+        "lng": 82.9839
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-varanasi-stop-24",
+      "name": "Varanasi Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3326,
+        "lng": 82.9889
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-varanasi-stop-25",
+      "name": "Varanasi Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.2976,
+        "lng": 82.9539
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-varanasi-stop-26",
+      "name": "Varanasi Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3026,
+        "lng": 82.9589
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-varanasi-stop-27",
+      "name": "Varanasi Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3076,
+        "lng": 82.9639
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-varanasi-stop-28",
+      "name": "Varanasi Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3126,
+        "lng": 82.9689
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-varanasi-stop-29",
+      "name": "Varanasi Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-varanasi-stop-30",
+      "name": "Varanasi Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-varanasi",
+      "coordinates": {
+        "lat": 25.3226,
+        "lng": 82.9789
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
