@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-udaipur",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-udaipur-stop-1",
+      "name": "Udaipur Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5654,
+        "lng": 73.6925
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-udaipur-stop-2",
+      "name": "Udaipur Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5704,
+        "lng": 73.6975
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-udaipur-stop-3",
+      "name": "Udaipur Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5754,
+        "lng": 73.7025
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-udaipur-stop-4",
+      "name": "Udaipur Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5804,
+        "lng": 73.7075
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-udaipur-stop-5",
+      "name": "Udaipur Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.7125
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-udaipur-stop-6",
+      "name": "Udaipur Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5904,
+        "lng": 73.7175
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-udaipur-stop-7",
+      "name": "Udaipur Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5954,
+        "lng": 73.7225
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-udaipur-stop-8",
+      "name": "Udaipur Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.6004,
+        "lng": 73.7275
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-udaipur-stop-9",
+      "name": "Udaipur Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5654,
+        "lng": 73.6925
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-udaipur-stop-10",
+      "name": "Udaipur Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5704,
+        "lng": 73.6975
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-udaipur-stop-11",
+      "name": "Udaipur Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5754,
+        "lng": 73.7025
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-udaipur-stop-12",
+      "name": "Udaipur Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5804,
+        "lng": 73.7075
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-udaipur-stop-13",
+      "name": "Udaipur Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.7125
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-udaipur-stop-14",
+      "name": "Udaipur Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5904,
+        "lng": 73.7175
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-udaipur-stop-15",
+      "name": "Udaipur Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5954,
+        "lng": 73.7225
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-udaipur-stop-16",
+      "name": "Udaipur Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.6004,
+        "lng": 73.7275
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-udaipur-stop-17",
+      "name": "Udaipur Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5654,
+        "lng": 73.6925
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-udaipur-stop-18",
+      "name": "Udaipur Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5704,
+        "lng": 73.6975
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-udaipur-stop-19",
+      "name": "Udaipur Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5754,
+        "lng": 73.7025
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-udaipur-stop-20",
+      "name": "Udaipur Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5804,
+        "lng": 73.7075
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-udaipur-stop-21",
+      "name": "Udaipur Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.7125
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-udaipur-stop-22",
+      "name": "Udaipur Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5904,
+        "lng": 73.7175
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-udaipur-stop-23",
+      "name": "Udaipur Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5954,
+        "lng": 73.7225
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-udaipur-stop-24",
+      "name": "Udaipur Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.6004,
+        "lng": 73.7275
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-udaipur-stop-25",
+      "name": "Udaipur Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5654,
+        "lng": 73.6925
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-udaipur-stop-26",
+      "name": "Udaipur Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5704,
+        "lng": 73.6975
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-udaipur-stop-27",
+      "name": "Udaipur Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5754,
+        "lng": 73.7025
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-udaipur-stop-28",
+      "name": "Udaipur Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5804,
+        "lng": 73.7075
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-udaipur-stop-29",
+      "name": "Udaipur Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.7125
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-udaipur-stop-30",
+      "name": "Udaipur Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-udaipur",
+      "coordinates": {
+        "lat": 24.5904,
+        "lng": 73.7175
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
