@@ -6,6 +6,8 @@
 ## Author
 Kalyani (@kalyani-devops) & Travelov Engineering Team
 
+**Status:** Merged
+
 ## Description
 This PR introduces the complete automated testing infrastructure and test suites for Travelov, executing 533 tests with 100% pass rate in 0.128 seconds:
 
