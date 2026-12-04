@@ -1,0 +1,68 @@
+[
+  {
+    "id": "edge-hyd-goa-highway",
+    "fromNodeId": "dest-hyderabad",
+    "toNodeId": "dest-goa",
+    "distanceMeters": 650000,
+    "averageSpeedKmph": 60,
+    "estimatedDurationSeconds": 39000,
+    "roadType": "HIGHWAY",
+    "isOneWay": false,
+    "tollCostInr": 480
+  },
+  {
+    "id": "edge-blr-goa-highway",
+    "fromNodeId": "dest-bengaluru",
+    "toNodeId": "dest-goa",
+    "distanceMeters": 560000,
+    "averageSpeedKmph": 62,
+    "estimatedDurationSeconds": 32400,
+    "roadType": "HIGHWAY",
+    "isOneWay": false,
+    "tollCostInr": 420
+  },
+  {
+    "id": "edge-bom-goa-highway",
+    "fromNodeId": "dest-mumbai",
+    "toNodeId": "dest-goa",
+    "distanceMeters": 590000,
+    "averageSpeedKmph": 58,
+    "estimatedDurationSeconds": 36600,
+    "roadType": "COASTAL",
+    "isOneWay": false,
+    "tollCostInr": 550
+  },
+  {
+    "id": "edge-del-jai-highway",
+    "fromNodeId": "dest-delhi",
+    "toNodeId": "dest-jaipur",
+    "distanceMeters": 280000,
+    "averageSpeedKmph": 75,
+    "estimatedDurationSeconds": 13440,
+    "roadType": "HIGHWAY",
+    "isOneWay": false,
+    "tollCostInr": 380
+  },
+  {
+    "id": "edge-del-agr-highway",
+    "fromNodeId": "dest-delhi",
+    "toNodeId": "dest-agra",
+    "distanceMeters": 210000,
+    "averageSpeedKmph": 95,
+    "estimatedDurationSeconds": 7950,
+    "roadType": "HIGHWAY",
+    "isOneWay": false,
+    "tollCostInr": 415
+  },
+  {
+    "id": "edge-cok-mnr-ghat",
+    "fromNodeId": "dest-kochi",
+    "toNodeId": "dest-munnar",
+    "distanceMeters": 130000,
+    "averageSpeedKmph": 35,
+    "estimatedDurationSeconds": 13370,
+    "roadType": "GHAT_ROAD",
+    "isOneWay": false,
+    "tollCostInr": 50
+  }
+]
