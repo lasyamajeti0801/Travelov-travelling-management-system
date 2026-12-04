@@ -1,0 +1,24 @@
+{
+  "name": "@travelov/admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Travelov Admin Governance & Operations Dashboard",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@travelov/algorithms": "workspace:*",
+    "@travelov/types": "workspace:*",
+    "@travelov/ui": "workspace:*",
+    "@travelov/utilities": "workspace:*",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.3.3"
+  }
+}
