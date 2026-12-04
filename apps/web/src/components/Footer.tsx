@@ -1,109 +1,205 @@
 import React from 'react';
 
-export const Footer: React.FC = () => {
+export interface FooterProps {
+  onNavigate?: (view: string) => void;
+}
+
+export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
+  const handleNav = (view: string) => {
+    if (onNavigate) onNavigate(view);
+  };
+
   return (
     <footer style={{
-      backgroundColor: '#090D16',
-      color: '#94A3B8',
-      borderTop: '1px solid #1E293B',
-      padding: '48px 24px 24px',
-      marginTop: 'auto'
+      backgroundColor: '#0B3954',
+      color: '#F8FAFC',
+      padding: '64px 24px 32px',
+      borderTop: '1px solid rgba(255, 255, 255, 0.1)',
+      position: 'relative'
     }}>
-      <div style={{ maxWidth: 1400, margin: '0 auto' }}>
+      <div style={{
+        maxWidth: 1440,
+        margin: '0 auto'
+      }}>
+        {/* Top Grid */}
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
-          gap: 36,
-          marginBottom: 40
+          gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+          gap: 48,
+          marginBottom: 48
         }}>
-          {/* Col 1: Brand */}
-          <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 12 }}>
+          {/* Brand Col */}
+          <div style={{ maxWidth: 360 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 16 }}>
               <div style={{
-                width: 32,
-                height: 32,
-                borderRadius: 8,
-                backgroundColor: '#0284C7',
-                color: '#FFF',
+                width: 38,
+                height: 38,
+                borderRadius: 12,
+                background: 'linear-gradient(135deg, #087E8B 0%, #3FA7D6 100%)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                fontWeight: 800
+                color: '#FFFFFF'
               }}>
-                T
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="#F4A261" />
+                </svg>
               </div>
-              <span style={{ fontSize: 18, fontWeight: 800, color: '#F8FAFC' }}>TRAVELOV</span>
+              <div>
+                <span style={{ fontSize: 22, fontWeight: 800, letterSpacing: '-0.5px', color: '#FFFFFF' }}>
+                  TRAVELOV
+                </span>
+                <span style={{ fontSize: 9, marginLeft: 6, padding: '2px 6px', borderRadius: 999, background: '#F4A261', color: '#0B3954', fontWeight: 800 }}>
+                  INDIA
+                </span>
+              </div>
             </div>
-            <p style={{ fontSize: 13, lineHeight: 1.6, color: '#94A3B8' }}>
-              The all-in-one intelligent travel platform for end-to-end trip planning, booking simulation, vector map navigation, and group collaboration.
+
+            <p style={{ fontSize: 13, color: '#BCCCDC', lineHeight: 1.6, marginBottom: 20 }}>
+              An intelligent travel companion for discovering, planning, and experiencing seamless trips across India. Built with 100% offline deterministic graph routing and multi-variable optimization.
             </p>
-            <p style={{ fontSize: 12, color: '#38BDF8', fontWeight: 600, marginTop: 12 }}>
-              Plan • Book • Explore • Together
-            </p>
+
+            <div style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 8,
+              padding: '6px 12px',
+              borderRadius: 999,
+              backgroundColor: 'rgba(8, 126, 139, 0.25)',
+              border: '1px solid rgba(8, 126, 139, 0.5)',
+              fontSize: 11,
+              fontWeight: 700,
+              color: '#3FA7D6'
+            }}>
+              <span>🛡️</span> Zero External APIs • Pure Local GIS & Routing
+            </div>
           </div>
 
-          {/* Col 2: Top Destinations */}
+          {/* Explore India */}
           <div>
-            <h4 style={{ fontSize: 14, fontWeight: 700, color: '#F1F5F9', marginBottom: 16 }}>
-              Top Indian Destinations
+            <h4 style={{ fontSize: 14, fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.8px', color: '#F4A261', marginBottom: 20 }}>
+              Explore India
             </h4>
-            <ul style={{ listStyle: 'none', padding: 0, margin: 0, fontSize: 13, lineHeight: 2 }}>
-              <li>Goa • Coastal & Beaches</li>
-              <li>Jaipur & Udaipur • Royal Heritage</li>
-              <li>Manali & Ladakh • Himalayan Escapes</li>
-              <li>Munnar & Alleppey • Kerala Backwaters</li>
-              <li>Varanasi & Rishikesh • Spiritual Serenity</li>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 12 }}>
+              {['Goa', 'Jaipur', 'Manali', 'Kerala', 'Ladakh', 'Varanasi', 'Udaipur', 'Rishikesh'].map((dest) => (
+                <li key={dest}>
+                  <button
+                    onClick={() => handleNav('explore')}
+                    style={{
+                      background: 'none',
+                      border: 'none',
+                      color: '#D9E2EC',
+                      fontSize: 13,
+                      fontWeight: 500,
+                      cursor: 'pointer',
+                      padding: 0,
+                      textAlign: 'left',
+                      transition: 'color 0.15s ease'
+                    }}
+                    onMouseEnter={(e) => (e.currentTarget.style.color = '#F4A261')}
+                    onMouseLeave={(e) => (e.currentTarget.style.color = '#D9E2EC')}
+                  >
+                    {dest} Holiday Packages
+                  </button>
+                </li>
+              ))}
             </ul>
           </div>
 
-          {/* Col 3: Core Architecture Highlights */}
+          {/* Travel Tools */}
           <div>
-            <h4 style={{ fontSize: 14, fontWeight: 700, color: '#F1F5F9', marginBottom: 16 }}>
-              Intelligent Engine
+            <h4 style={{ fontSize: 14, fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.8px', color: '#F4A261', marginBottom: 20 }}>
+              Travel Tools
             </h4>
-            <ul style={{ listStyle: 'none', padding: 0, margin: 0, fontSize: 13, lineHeight: 2 }}>
-              <li>⚡ 100% Offline GIS Vector Map Engine</li>
-              <li>🎯 Multi-Criteria Heuristic Scoring & Knapsack Solver</li>
-              <li>🗺️ 2-Opt Traveling Salesperson (TSP) Route Minimizer</li>
-              <li>💰 Minimum Cash Flow Group Debt Simplifier</li>
-              <li>🔒 Zero External APIs — Deterministic Local Datasets</li>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 12 }}>
+              {[
+                { label: 'Intelligent Trip Planner', view: 'wizard' },
+                { label: 'Day-Wise Itinerary Timeline', view: 'itinerary' },
+                { label: 'Offline Vector GIS Map', view: 'map' },
+                { label: 'Group Expense Splitter (Min-Cash-Flow)', view: 'expenses' },
+                { label: 'Group Voting & Collaboration Hub', view: 'group' },
+                { label: 'Rewards & Booking Wallet', view: 'wallet' },
+                { label: 'Simulated Instant Checkout', view: 'checkout' }
+              ].map((tool) => (
+                <li key={tool.view}>
+                  <button
+                    onClick={() => handleNav(tool.view)}
+                    style={{
+                      background: 'none',
+                      border: 'none',
+                      color: '#D9E2EC',
+                      fontSize: 13,
+                      fontWeight: 500,
+                      cursor: 'pointer',
+                      padding: 0,
+                      textAlign: 'left',
+                      transition: 'color 0.15s ease'
+                    }}
+                    onMouseEnter={(e) => (e.currentTarget.style.color = '#F4A261')}
+                    onMouseLeave={(e) => (e.currentTarget.style.color = '#D9E2EC')}
+                  >
+                    {tool.label}
+                  </button>
+                </li>
+              ))}
             </ul>
           </div>
 
-          {/* Col 4: Engineering Team */}
+          {/* Support & Corporate */}
           <div>
-            <h4 style={{ fontSize: 14, fontWeight: 700, color: '#F1F5F9', marginBottom: 16 }}>
-              Engineering Team
+            <h4 style={{ fontSize: 14, fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.8px', color: '#F4A261', marginBottom: 20 }}>
+              Trust & Support
             </h4>
-            <ul style={{ listStyle: 'none', padding: 0, margin: 0, fontSize: 13, lineHeight: 2 }}>
-              <li><strong>Lasya</strong> — Frontend & Design Systems</li>
-              <li><strong>Nikhitha</strong> — Travel & Booking Systems</li>
-              <li><strong>Lakshmi Kala</strong> — AI & Planning Algorithms</li>
-              <li><strong>Mounika</strong> — Backend Architecture & Database</li>
-              <li><strong>Kalyani</strong> — Admin, Analytics & DevOps</li>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 12 }}>
+              {['24/7 Traveler Help Desk', 'Emergency SOS Guidelines', 'Cancellation & Refund Terms', 'Privacy Policy & DPDP', 'Partner Hospitality Network'].map((item, idx) => (
+                <li key={idx}>
+                  <span style={{ color: '#D9E2EC', fontSize: 13, cursor: 'pointer' }}>{item}</span>
+                </li>
+              ))}
             </ul>
+
+            <div style={{ marginTop: 24 }}>
+              <div style={{ fontSize: 11, fontWeight: 700, color: '#829AB1', textTransform: 'uppercase', marginBottom: 10 }}>Connect With Us</div>
+              <div style={{ display: 'flex', gap: 10 }}>
+                {['📸 Instagram', '🐦 X / Twitter', '💼 LinkedIn', '▶️ YouTube'].map((social, idx) => (
+                  <span
+                    key={idx}
+                    style={{
+                      fontSize: 11,
+                      padding: '6px 10px',
+                      borderRadius: 8,
+                      backgroundColor: 'rgba(255, 255, 255, 0.08)',
+                      color: '#F8FAFC',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    {social}
+                  </span>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
 
-        {/* Bottom Bar */}
+        {/* Bottom Strip */}
         <div style={{
-          borderTop: '1px solid #1E293B',
+          borderTop: '1px solid rgba(255, 255, 255, 0.12)',
           paddingTop: 24,
           display: 'flex',
-          justifyContent: 'space-between',
-          alignItems: 'center',
           flexWrap: 'wrap',
-          gap: 12,
-          fontSize: 12
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 16,
+          fontSize: 12,
+          color: '#829AB1'
         }}>
           <div>
-            © 2026 TRAVELOV Platform. All rights reserved. Built for enterprise travel operations.
+            © {new Date().getFullYear()} TRAVELOV Platform Inc. All rights reserved. Plan • Book • Explore • Together.
           </div>
           <div style={{ display: 'flex', gap: 20 }}>
-            <span>Privacy Policy</span>
-            <span>Terms of Service</span>
-            <span>Local Transit Schedules</span>
-            <span>System Status: Healthy</span>
+            <span>Made with ❤️ for Indian Travelers</span>
+            <span>Deterministic Heuristics v1.0.0</span>
           </div>
         </div>
       </div>

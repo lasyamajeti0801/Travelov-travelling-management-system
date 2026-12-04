@@ -375,15 +375,22 @@ export const ItineraryViewPage: React.FC<ItineraryViewPageProps> = ({
   };
 
   return (
-    <div style={{ backgroundColor: '#0B1120', minHeight: '100vh', padding: '36px 24px', color: '#F8FAFC' }}>
+    <div style={{
+      backgroundColor: '#FFF9F2',
+      minHeight: '100vh',
+      padding: '36px 24px 80px',
+      color: '#102A43',
+      backgroundImage: 'radial-gradient(ellipse at top left, rgba(8, 126, 139, 0.04), transparent 60%), radial-gradient(ellipse at bottom right, rgba(231, 111, 81, 0.05), transparent 60%)'
+    }}>
       <div style={{ maxWidth: 1400, margin: '0 auto' }}>
         {/* Itinerary Header Banner */}
         <div style={{
-          backgroundColor: '#1E293B',
-          borderRadius: 16,
-          padding: 28,
+          backgroundColor: '#FFFFFF',
+          borderRadius: 20,
+          padding: '28px 32px',
           marginBottom: 32,
-          border: '1px solid #334155',
+          border: '1px solid rgba(8, 126, 139, 0.12)',
+          boxShadow: '0 12px 32px rgba(11, 57, 84, 0.06)',
           display: 'flex',
           justifyContent: 'space-between',
           alignItems: 'center',
@@ -391,33 +398,106 @@ export const ItineraryViewPage: React.FC<ItineraryViewPageProps> = ({
           gap: 20
         }}>
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 8 }}>
-              <Badge variant="success">✓ AI Optimized Plan</Badge>
-              <Badge variant="primary">2-Opt TSP Route Verified</Badge>
-              <span style={{ fontSize: 13, color: '#94A3B8' }}>Trip ID: TRP-HYD-GOA-5D</span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 8, flexWrap: 'wrap' }}>
+              <span style={{
+                backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                color: '#059669',
+                padding: '4px 10px',
+                borderRadius: 9999,
+                fontSize: 12,
+                fontWeight: 700
+              }}>
+                ✓ AI Optimized Plan
+              </span>
+              <span style={{
+                backgroundColor: 'rgba(8, 126, 139, 0.1)',
+                color: '#087E8B',
+                padding: '4px 10px',
+                borderRadius: 9999,
+                fontSize: 12,
+                fontWeight: 700
+              }}>
+                2-Opt TSP Route Verified
+              </span>
+              <span style={{ fontSize: 13, color: '#627D98', fontWeight: 500 }}>
+                Trip ID: TRP-HYD-GOA-5D
+              </span>
             </div>
-            <h1 style={{ fontSize: 28, fontWeight: 800, margin: '0 0 8px', color: '#FFFFFF' }}>
+
+            <h1 style={{
+              fontSize: 30,
+              fontWeight: 800,
+              margin: '0 0 10px',
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               {tripData.title}
             </h1>
-            <div style={{ display: 'flex', gap: 20, fontSize: 13, color: '#CBD5E1' }}>
-              <span>📍 <strong>{tripData.originCity}</strong> ➔ <strong>{tripData.destinationCity}</strong></span>
+
+            <div style={{ display: 'flex', gap: 18, fontSize: 13, color: '#486581', flexWrap: 'wrap' }}>
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                📍 <strong>{tripData.originCity}</strong> ➔ <strong>{tripData.destinationCity}</strong>
+              </span>
               <span>📅 <strong>{tripData.durationDays} Days</strong></span>
               <span>👥 <strong>{tripData.travelerCount} Travelers</strong></span>
-              <span>💰 Budget: <strong>₹{tripData.totalBudget.toLocaleString('en-IN')}</strong></span>
+              <span>💰 Budget: <strong style={{ color: '#087E8B' }}>₹{tripData.totalBudget.toLocaleString('en-IN')}</strong></span>
             </div>
           </div>
 
-          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-            <Button variant="outline" onClick={onViewVectorMap}>
+          {/* Action CTAs */}
+          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' }}>
+            <Button
+              variant="outline"
+              onClick={onViewVectorMap}
+              style={{
+                borderRadius: 12,
+                borderColor: '#CBD5E1',
+                color: '#334E68',
+                fontWeight: 700,
+                backgroundColor: '#FFFFFF'
+              }}
+            >
               🗺️ Vector Route Map
             </Button>
-            <Button variant="outline" onClick={onViewExpenses}>
+            <Button
+              variant="outline"
+              onClick={onViewExpenses}
+              style={{
+                borderRadius: 12,
+                borderColor: '#CBD5E1',
+                color: '#334E68',
+                fontWeight: 700,
+                backgroundColor: '#FFFFFF'
+              }}
+            >
               💸 Group Expenses
             </Button>
-            <Button variant="outline" onClick={onViewPolls}>
+            <Button
+              variant="outline"
+              onClick={onViewPolls}
+              style={{
+                borderRadius: 12,
+                borderColor: '#CBD5E1',
+                color: '#334E68',
+                fontWeight: 700,
+                backgroundColor: '#FFFFFF'
+              }}
+            >
               🗳️ Member Polls
             </Button>
-            <Button variant="primary" size="lg" onClick={onProceedToCheckout}>
+            <Button
+              variant="primary"
+              size="lg"
+              onClick={onProceedToCheckout}
+              style={{
+                background: 'linear-gradient(135deg, #E76F51 0%, #F4A261 100%)',
+                borderRadius: 12,
+                fontWeight: 800,
+                border: 'none',
+                color: '#FFFFFF',
+                boxShadow: '0 8px 20px rgba(231, 111, 81, 0.3)'
+              }}
+            >
               💳 Book Entire Trip (₹48,900)
             </Button>
           </div>
@@ -428,7 +508,7 @@ export const ItineraryViewPage: React.FC<ItineraryViewPageProps> = ({
           {/* Left: Day Selector and Timeline */}
           <div>
             {/* Day Tabs */}
-            <div style={{ display: 'flex', gap: 8, marginBottom: 20, overflowX: 'auto', paddingBottom: 4 }}>
+            <div style={{ display: 'flex', gap: 10, marginBottom: 20, overflowX: 'auto', paddingBottom: 4 }}>
               {[1, 2, 3, 4, 5].map(d => {
                 const isSelected = selectedDay === d;
                 return (
@@ -436,15 +516,16 @@ export const ItineraryViewPage: React.FC<ItineraryViewPageProps> = ({
                     key={d}
                     onClick={() => setSelectedDay(d)}
                     style={{
-                      padding: '12px 20px',
-                      borderRadius: 10,
-                      backgroundColor: isSelected ? '#0284C7' : '#1E293B',
-                      color: isSelected ? '#FFFFFF' : '#CBD5E1',
-                      border: `1px solid ${isSelected ? '#38BDF8' : '#334155'}`,
+                      padding: '12px 22px',
+                      borderRadius: 12,
+                      backgroundColor: isSelected ? '#087E8B' : '#FFFFFF',
+                      color: isSelected ? '#FFFFFF' : '#334E68',
+                      border: `1.5px solid ${isSelected ? '#087E8B' : '#E2E8F0'}`,
                       fontWeight: 700,
                       fontSize: 14,
                       cursor: 'pointer',
                       whiteSpace: 'nowrap',
+                      boxShadow: isSelected ? '0 4px 14px rgba(8, 126, 139, 0.25)' : '0 2px 6px rgba(11, 57, 84, 0.03)',
                       transition: 'all 0.15s ease-in-out'
                     }}
                   >
@@ -456,72 +537,135 @@ export const ItineraryViewPage: React.FC<ItineraryViewPageProps> = ({
 
             {/* Day Title & Theme Banner */}
             <div style={{
-              backgroundColor: '#0F172A',
-              padding: '16px 20px',
-              borderRadius: 10,
-              border: '1px solid #334155',
+              backgroundColor: '#FFFFFF',
+              padding: '18px 24px',
+              borderRadius: 16,
+              border: '1px solid rgba(8, 126, 139, 0.12)',
+              boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)',
               marginBottom: 20,
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'center'
             }}>
               <div>
-                <span style={{ fontSize: 11, fontWeight: 700, color: '#38BDF8', letterSpacing: 0.5 }}>
+                <span style={{ fontSize: 11, fontWeight: 800, color: '#E76F51', letterSpacing: 0.8, textTransform: 'uppercase' }}>
                   DAY {selectedDay} THEME
                 </span>
-                <h3 style={{ fontSize: 16, fontWeight: 700, margin: '2px 0 0', color: '#F1F5F9' }}>
+                <h3 style={{
+                  fontSize: 18,
+                  fontWeight: 800,
+                  margin: '2px 0 0',
+                  color: '#102A43',
+                  fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+                }}>
                   {currentSchedule.theme}
                 </h3>
               </div>
-              <Badge variant="neutral">
+              <span style={{
+                backgroundColor: 'rgba(8, 126, 139, 0.08)',
+                color: '#087E8B',
+                padding: '6px 12px',
+                borderRadius: 8,
+                fontSize: 12,
+                fontWeight: 700
+              }}>
                 {currentSchedule.items.length} Activities & Stops
-              </Badge>
+              </span>
             </div>
 
             {/* Timeline Items */}
-            <ItineraryTimeline dayPlan={currentDayPlan} />
+            <div style={{
+              backgroundColor: '#FFFFFF',
+              borderRadius: 20,
+              padding: '24px',
+              border: '1px solid rgba(8, 126, 139, 0.1)',
+              boxShadow: '0 8px 24px rgba(11, 57, 84, 0.04)'
+            }}>
+              <ItineraryTimeline dayPlan={currentDayPlan} />
+            </div>
           </div>
 
           {/* Right: Budget Donut & Financial Breakdown */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             {/* Donut Chart Widget */}
-            <BudgetDonutChart breakdown={budgetBreakdown} />
+            <div style={{
+              backgroundColor: '#FFFFFF',
+              borderRadius: 20,
+              border: '1px solid rgba(8, 126, 139, 0.12)',
+              boxShadow: '0 8px 24px rgba(11, 57, 84, 0.05)',
+              overflow: 'hidden'
+            }}>
+              <BudgetDonutChart breakdown={budgetBreakdown} />
+            </div>
 
             {/* AI Optimization Insights Card */}
             <div style={{
-              backgroundColor: '#1E293B',
-              borderRadius: 12,
-              padding: 20,
-              border: '1px solid #334155'
+              backgroundColor: '#FFFFFF',
+              borderRadius: 18,
+              padding: 24,
+              border: '1px solid rgba(8, 126, 139, 0.12)',
+              boxShadow: '0 8px 24px rgba(11, 57, 84, 0.05)'
             }}>
-              <h4 style={{ fontSize: 15, fontWeight: 700, color: '#F1F5F9', margin: '0 0 12px' }}>
-                🧠 Optimization Telemetry
+              <h4 style={{
+                fontSize: 16,
+                fontWeight: 800,
+                color: '#102A43',
+                margin: '0 0 14px',
+                display: 'flex',
+                alignItems: 'center',
+                gap: 8
+              }}>
+                <span>🧠</span>
+                <span>Algorithmic Telemetry</span>
               </h4>
-              <ul style={{ listStyle: 'none', padding: 0, margin: 0, fontSize: 13, lineHeight: 1.8, color: '#94A3B8' }}>
-                <li>✅ <strong>Knapsack Score:</strong> 94.8% utility yield</li>
-                <li>✅ <strong>Transit Distance Saved:</strong> 34.2 km via 2-Opt TSP</li>
-                <li>✅ <strong>Budget Variance:</strong> ₹1,100 unspent reserve (Safe)</li>
-                <li>✅ <strong>Rest Buffers:</strong> 60+ min allocated between stops</li>
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0, fontSize: 13, lineHeight: 2, color: '#334E68' }}>
+                <li style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <span style={{ color: '#10B981', fontWeight: 800 }}>✓</span>
+                  <span><strong>Knapsack Score:</strong> 94.8% utility yield</span>
+                </li>
+                <li style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <span style={{ color: '#10B981', fontWeight: 800 }}>✓</span>
+                  <span><strong>Transit Distance Saved:</strong> 34.2 km via 2-Opt TSP</span>
+                </li>
+                <li style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <span style={{ color: '#10B981', fontWeight: 800 }}>✓</span>
+                  <span><strong>Budget Variance:</strong> ₹1,100 unspent reserve (Safe)</span>
+                </li>
+                <li style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <span style={{ color: '#10B981', fontWeight: 800 }}>✓</span>
+                  <span><strong>Rest Buffers:</strong> 60+ min allocated between stops</span>
+                </li>
               </ul>
             </div>
 
             {/* Group Split Preview Card */}
             <div style={{
-              backgroundColor: '#1E293B',
-              borderRadius: 12,
-              padding: 20,
-              border: '1px solid #334155'
+              backgroundColor: '#FFFFFF',
+              borderRadius: 18,
+              padding: 24,
+              border: '1px solid rgba(8, 126, 139, 0.12)',
+              boxShadow: '0 8px 24px rgba(11, 57, 84, 0.05)'
             }}>
-              <h4 style={{ fontSize: 15, fontWeight: 700, color: '#F1F5F9', margin: '0 0 12px' }}>
-                👥 Group Cost Per Person
-              </h4>
-              <div style={{ fontSize: 24, fontWeight: 800, color: '#10B981', marginBottom: 4 }}>
-                ₹12,225 <span style={{ fontSize: 14, fontWeight: 400, color: '#94A3B8' }}>/ traveler</span>
+              <div style={{ fontSize: 12, fontWeight: 700, color: '#627D98', letterSpacing: 0.5, textTransform: 'uppercase' }}>
+                GROUP COST PER PERSON
               </div>
-              <p style={{ fontSize: 12, color: '#94A3B8', margin: '0 0 16px' }}>
+              <div style={{ fontSize: 32, fontWeight: 800, color: '#087E8B', margin: '4px 0 6px', fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif" }}>
+                ₹12,225 <span style={{ fontSize: 14, fontWeight: 500, color: '#627D98' }}>/ traveler</span>
+              </div>
+              <p style={{ fontSize: 13, color: '#486581', margin: '0 0 18px', lineHeight: 1.5 }}>
                 Includes return flights, luxury resort accommodation, watersports package, and all dining.
               </p>
-              <Button variant="primary" style={{ width: '100%' }} onClick={onViewExpenses}>
+              <Button
+                variant="primary"
+                style={{
+                  width: '100%',
+                  backgroundColor: '#087E8B',
+                  borderRadius: 12,
+                  fontWeight: 700,
+                  boxShadow: '0 4px 14px rgba(8, 126, 139, 0.25)'
+                }}
+                onClick={onViewExpenses}
+              >
                 Manage Group Splits →
               </Button>
             </div>

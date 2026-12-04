@@ -51,3 +51,38 @@ export const SHADOWS = {
   lg: '0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)',
   xl: '0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)'
 } as const;
+
+export const TRAVEL_THEME = {
+  primary: {
+    oceanBlue: '#0B3954',
+    teal: '#087E8B',
+    skyBlue: '#3FA7D6'
+  },
+  accent: {
+    sunsetOrange: '#F4A261',
+    coral: '#E76F51',
+    warmYellow: '#F6BD60'
+  },
+  background: {
+    softSand: '#FFF9F2',
+    white: '#FFFFFF',
+    lightBlue: '#F3F8FA'
+  },
+  text: {
+    deepNavy: '#102A43',
+    secondaryGray: '#627D98',
+    mutedGray: '#829AB1'
+  },
+  radius: {
+    sm: '8px',
+    md: '14px',
+    lg: '20px',
+    full: '9999px'
+  },
+  shadow: {
+    subtle: '0 4px 20px rgba(11, 57, 84, 0.06)',
+    card: '0 8px 30px rgba(11, 57, 84, 0.08)',
+    elevated: '0 20px 40px rgba(11, 57, 84, 0.12)'
+  }
+} as const;
+

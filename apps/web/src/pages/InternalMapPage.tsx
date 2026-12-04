@@ -158,7 +158,13 @@ export const InternalMapPage: React.FC<InternalMapPageProps> = ({ onBackToItiner
   });
 
   return (
-    <div style={{ backgroundColor: '#0B1120', minHeight: '100vh', padding: '36px 24px', color: '#F8FAFC' }}>
+    <div style={{
+      backgroundColor: '#FFF9F2',
+      minHeight: '100vh',
+      padding: '36px 24px 80px',
+      color: '#102A43',
+      backgroundImage: 'radial-gradient(ellipse at top left, rgba(8, 126, 139, 0.04), transparent 60%), radial-gradient(ellipse at bottom right, rgba(231, 111, 81, 0.05), transparent 60%)'
+    }}>
       <div style={{ maxWidth: 1400, margin: '0 auto' }}>
         {/* Header */}
         <div style={{
@@ -170,26 +176,63 @@ export const InternalMapPage: React.FC<InternalMapPageProps> = ({ onBackToItiner
           gap: 16
         }}>
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 6 }}>
-              <Badge variant="success">Local GIS Vector Engine</Badge>
-              <Badge variant="primary">Dijkstra Shortest Path</Badge>
-              <span style={{ fontSize: 13, color: '#94A3B8' }}>Zero External Map APIs</span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 6, flexWrap: 'wrap' }}>
+              <span style={{
+                backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                color: '#059669',
+                padding: '4px 10px',
+                borderRadius: 9999,
+                fontSize: 12,
+                fontWeight: 700
+              }}>
+                ✓ Local GIS Vector Engine
+              </span>
+              <span style={{
+                backgroundColor: 'rgba(8, 126, 139, 0.1)',
+                color: '#087E8B',
+                padding: '4px 10px',
+                borderRadius: 9999,
+                fontSize: 12,
+                fontWeight: 700
+              }}>
+                Dijkstra Shortest Path
+              </span>
+              <span style={{ fontSize: 13, color: '#627D98', fontWeight: 500 }}>
+                Zero External Map APIs • Local Canvas
+              </span>
             </div>
-            <h1 style={{ fontSize: 28, fontWeight: 800, margin: 0, color: '#FFFFFF' }}>
+            <h1 style={{
+              fontSize: 28,
+              fontWeight: 800,
+              margin: 0,
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               Internal Vector Route Map — Goa Itinerary
             </h1>
           </div>
-          <Button variant="outline" onClick={onBackToItinerary}>
+          <Button
+            variant="outline"
+            onClick={onBackToItinerary}
+            style={{
+              borderRadius: 12,
+              borderColor: '#CBD5E1',
+              color: '#334E68',
+              fontWeight: 700,
+              backgroundColor: '#FFFFFF'
+            }}
+          >
             ← Back to Itinerary Timeline
           </Button>
         </div>
 
         {/* Day Controls & Layer Filters */}
         <div style={{
-          backgroundColor: '#1E293B',
-          borderRadius: 12,
-          padding: '16px 20px',
-          border: '1px solid #334155',
+          backgroundColor: '#FFFFFF',
+          borderRadius: 16,
+          padding: '16px 22px',
+          border: '1px solid rgba(8, 126, 139, 0.12)',
+          boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)',
           marginBottom: 24,
           display: 'flex',
           justifyContent: 'space-between',
@@ -199,33 +242,39 @@ export const InternalMapPage: React.FC<InternalMapPageProps> = ({ onBackToItiner
         }}>
           {/* Day Tabs */}
           <div style={{ display: 'flex', gap: 8 }}>
-            {[1, 2, 3, 4, 5].map(d => (
-              <button
-                key={d}
-                onClick={() => setActiveDay(d)}
-                style={{
-                  padding: '8px 16px',
-                  borderRadius: 6,
-                  backgroundColor: activeDay === d ? '#0284C7' : '#0F172A',
-                  color: activeDay === d ? '#FFF' : '#CBD5E1',
-                  border: `1px solid ${activeDay === d ? '#38BDF8' : '#334155'}`,
-                  fontWeight: 600,
-                  fontSize: 13,
-                  cursor: 'pointer'
-                }}
-              >
-                Day {d} Route
-              </button>
-            ))}
+            {[1, 2, 3, 4, 5].map(d => {
+              const isSelected = activeDay === d;
+              return (
+                <button
+                  key={d}
+                  onClick={() => setActiveDay(d)}
+                  style={{
+                    padding: '8px 18px',
+                    borderRadius: 10,
+                    backgroundColor: isSelected ? '#087E8B' : '#F8F4EE',
+                    color: isSelected ? '#FFFFFF' : '#334E68',
+                    border: `1.5px solid ${isSelected ? '#087E8B' : '#E2E8F0'}`,
+                    fontWeight: 700,
+                    fontSize: 13,
+                    cursor: 'pointer',
+                    boxShadow: isSelected ? '0 3px 10px rgba(8, 126, 139, 0.25)' : 'none',
+                    transition: 'all 0.15s ease'
+                  }}
+                >
+                  Day {d} Route
+                </button>
+              );
+            })}
           </div>
 
           {/* Layer Toggles */}
-          <div style={{ display: 'flex', gap: 12, fontSize: 13 }}>
+          <div style={{ display: 'flex', gap: 16, fontSize: 13, color: '#334E68', fontWeight: 600 }}>
             <label style={{ display: 'flex', alignItems: 'center', gap: 6, cursor: 'pointer' }}>
               <input
                 type="checkbox"
                 checked={showAttractions}
                 onChange={e => setShowAttractions(e.target.checked)}
+                style={{ accentColor: '#087E8B' }}
               />
               <span>Attractions</span>
             </label>
@@ -234,6 +283,7 @@ export const InternalMapPage: React.FC<InternalMapPageProps> = ({ onBackToItiner
                 type="checkbox"
                 checked={showHotels}
                 onChange={e => setShowHotels(e.target.checked)}
+                style={{ accentColor: '#087E8B' }}
               />
               <span>Hotels</span>
             </label>
@@ -242,6 +292,7 @@ export const InternalMapPage: React.FC<InternalMapPageProps> = ({ onBackToItiner
                 type="checkbox"
                 checked={showRestaurants}
                 onChange={e => setShowRestaurants(e.target.checked)}
+                style={{ accentColor: '#087E8B' }}
               />
               <span>Restaurants</span>
             </label>
@@ -252,11 +303,11 @@ export const InternalMapPage: React.FC<InternalMapPageProps> = ({ onBackToItiner
         <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr', gap: 24, alignItems: 'start' }}>
           {/* Interactive SVG Vector Map Viewer */}
           <div style={{
-            backgroundColor: '#0F172A',
-            borderRadius: 16,
+            backgroundColor: '#FFFFFF',
+            borderRadius: 20,
             overflow: 'hidden',
-            border: '1px solid #334155',
-            boxShadow: '0 20px 25px -5px rgba(0,0,0,0.5)'
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 12px 32px rgba(11, 57, 84, 0.06)'
           }}>
             <InternalMapViewer
               markers={filteredMarkers.map((m, idx) => ({
@@ -273,34 +324,42 @@ export const InternalMapPage: React.FC<InternalMapPageProps> = ({ onBackToItiner
 
           {/* Turn-by-Turn Directions Panel */}
           <div style={{
-            backgroundColor: '#1E293B',
-            borderRadius: 16,
+            backgroundColor: '#FFFFFF',
+            borderRadius: 20,
             padding: 24,
-            border: '1px solid #334155'
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 8px 24px rgba(11, 57, 84, 0.05)'
           }}>
-            <h3 style={{ fontSize: 16, fontWeight: 700, margin: '0 0 4px', color: '#F1F5F9' }}>
+            <h3 style={{
+              fontSize: 17,
+              fontWeight: 800,
+              margin: '0 0 4px',
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               Route Schedule & Milestones
             </h3>
-            <div style={{ fontSize: 12, color: '#38BDF8', fontWeight: 600, marginBottom: 16 }}>
+            <div style={{ fontSize: 13, color: '#087E8B', fontWeight: 700, marginBottom: 16 }}>
               {currentRoute.title}
             </div>
 
+            {/* Transit Metrics Bar */}
             <div style={{
               display: 'flex',
-              gap: 12,
-              padding: 12,
-              backgroundColor: '#0F172A',
-              borderRadius: 8,
-              border: '1px solid #334155',
+              gap: 16,
+              padding: 14,
+              backgroundColor: '#F8F4EE',
+              borderRadius: 14,
+              border: '1px solid #E2E8F0',
               marginBottom: 20
             }}>
               <div>
-                <div style={{ fontSize: 11, color: '#94A3B8' }}>TOTAL TRANSIT</div>
-                <div style={{ fontSize: 16, fontWeight: 700, color: '#10B981' }}>{currentRoute.distanceKm} km</div>
+                <div style={{ fontSize: 11, color: '#627D98', fontWeight: 700, textTransform: 'uppercase' }}>TOTAL TRANSIT</div>
+                <div style={{ fontSize: 18, fontWeight: 800, color: '#087E8B' }}>{currentRoute.distanceKm} km</div>
               </div>
-              <div style={{ borderLeft: '1px solid #334155', paddingLeft: 12 }}>
-                <div style={{ fontSize: 11, color: '#94A3B8' }}>DRIVE TIME</div>
-                <div style={{ fontSize: 16, fontWeight: 700, color: '#F59E0B' }}>{currentRoute.timeMinutes} mins</div>
+              <div style={{ borderLeft: '1px solid #CBD5E1', paddingLeft: 16 }}>
+                <div style={{ fontSize: 11, color: '#627D98', fontWeight: 700, textTransform: 'uppercase' }}>EST. DRIVE TIME</div>
+                <div style={{ fontSize: 18, fontWeight: 800, color: '#E76F51' }}>{currentRoute.timeMinutes} mins</div>
               </div>
             </div>
 
@@ -308,36 +367,46 @@ export const InternalMapPage: React.FC<InternalMapPageProps> = ({ onBackToItiner
               {currentRoute.stops.map((stop, index) => (
                 <div key={stop} style={{ display: 'flex', gap: 12, alignItems: 'flex-start' }}>
                   <div style={{
-                    width: 24,
-                    height: 24,
+                    width: 26,
+                    height: 26,
                     borderRadius: '50%',
-                    backgroundColor: index === 0 ? '#10B981' : (index === currentRoute.stops.length - 1 ? '#EF4444' : '#0284C7'),
+                    backgroundColor: index === 0 ? '#10B981' : (index === currentRoute.stops.length - 1 ? '#E76F51' : '#087E8B'),
                     color: '#FFF',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    fontSize: 11,
-                    fontWeight: 700,
+                    fontSize: 12,
+                    fontWeight: 800,
                     flexShrink: 0
                   }}>
                     {index + 1}
                   </div>
                   <div>
-                    <div style={{ fontSize: 14, fontWeight: 600, color: '#F8FAFC' }}>
+                    <div style={{ fontSize: 14, fontWeight: 700, color: '#102A43' }}>
                       {stop}
                     </div>
-                    <div style={{ fontSize: 11, color: '#94A3B8' }}>
-                      {index === 0 && 'Starting waypoint'}
-                      {index > 0 && index < currentRoute.stops.length - 1 && 'Intermediary itinerary stop (2-Opt optimized)'}
-                      {index === currentRoute.stops.length - 1 && 'Daily destination / return point'}
+                    <div style={{ fontSize: 12, color: '#627D98', marginTop: 2 }}>
+                      {index === 0 && 'Starting waypoint & departure hub'}
+                      {index > 0 && index < currentRoute.stops.length - 1 && 'Itinerary waypoint (2-Opt TSP optimized)'}
+                      {index === currentRoute.stops.length - 1 && 'Daily destination & evening stay'}
                     </div>
                   </div>
                 </div>
               ))}
             </div>
 
-            <div style={{ marginTop: 24, paddingTop: 16, borderTop: '1px solid #334155' }}>
-              <Button variant="primary" style={{ width: '100%' }} onClick={onBackToItinerary}>
+            <div style={{ marginTop: 24, paddingTop: 18, borderTop: '1px solid #E2E8F0' }}>
+              <Button
+                variant="primary"
+                style={{
+                  width: '100%',
+                  backgroundColor: '#087E8B',
+                  borderRadius: 12,
+                  fontWeight: 700,
+                  boxShadow: '0 4px 14px rgba(8, 126, 139, 0.25)'
+                }}
+                onClick={onBackToItinerary}
+              >
                 Back to Day Schedule
               </Button>
             </div>

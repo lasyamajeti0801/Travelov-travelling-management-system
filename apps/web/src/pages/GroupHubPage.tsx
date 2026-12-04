@@ -112,20 +112,52 @@ export const GroupHubPage: React.FC = () => {
   };
 
   return (
-    <div style={{ backgroundColor: '#0B1120', minHeight: '100vh', padding: '36px 24px', color: '#F8FAFC' }}>
+    <div style={{
+      backgroundColor: '#FFF9F2',
+      minHeight: '100vh',
+      padding: '36px 24px 80px',
+      color: '#102A43',
+      backgroundImage: 'radial-gradient(ellipse at top left, rgba(8, 126, 139, 0.04), transparent 60%), radial-gradient(ellipse at bottom right, rgba(231, 111, 81, 0.05), transparent 60%)'
+    }}>
       <div style={{ maxWidth: 1300, margin: '0 auto' }}>
         {/* Header */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 28 }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 28, flexWrap: 'wrap', gap: 16 }}>
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 4 }}>
-              <Badge variant="primary">Group Collaboration</Badge>
-              <span style={{ fontSize: 13, color: '#94A3B8' }}>4 Active Travelers • Trip: Goa Getaway</span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 4, flexWrap: 'wrap' }}>
+              <span style={{
+                backgroundColor: 'rgba(8, 126, 139, 0.1)',
+                color: '#087E8B',
+                padding: '4px 10px',
+                borderRadius: 9999,
+                fontSize: 12,
+                fontWeight: 700
+              }}>
+                ✓ Group Collaboration Hub
+              </span>
+              <span style={{ fontSize: 13, color: '#627D98', fontWeight: 500 }}>
+                4 Active Travelers • Trip: Goa Coastal Getaway
+              </span>
             </div>
-            <h1 style={{ fontSize: 28, fontWeight: 800, margin: 0, color: '#FFFFFF' }}>
+            <h1 style={{
+              fontSize: 28,
+              fontWeight: 800,
+              margin: 0,
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               Group Hub & Trip Stream
             </h1>
           </div>
-          <Button variant="primary" onClick={() => setShowNewPollModal(true)}>
+          <Button
+            variant="primary"
+            onClick={() => setShowNewPollModal(true)}
+            style={{
+              backgroundColor: '#087E8B',
+              borderRadius: 12,
+              fontWeight: 700,
+              boxShadow: '0 4px 14px rgba(8, 126, 139, 0.25)'
+            }}
+          >
             + Create Group Poll
           </Button>
         </div>
@@ -134,7 +166,13 @@ export const GroupHubPage: React.FC = () => {
         <div style={{ display: 'grid', gridTemplateColumns: '1.4fr 1fr', gap: 28, alignItems: 'start' }}>
           {/* Left: Decision Polls */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-            <h3 style={{ fontSize: 18, fontWeight: 700, margin: 0, color: '#F1F5F9' }}>
+            <h3 style={{
+              fontSize: 18,
+              fontWeight: 800,
+              margin: 0,
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               Active Decision Polls
             </h3>
 
@@ -144,25 +182,50 @@ export const GroupHubPage: React.FC = () => {
                 <div
                   key={poll.id}
                   style={{
-                    backgroundColor: '#1E293B',
-                    borderRadius: 14,
+                    backgroundColor: '#FFFFFF',
+                    borderRadius: 20,
                     padding: 24,
-                    border: '1px solid #334155'
+                    border: '1px solid rgba(8, 126, 139, 0.12)',
+                    boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)'
                   }}
                 >
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 12 }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 16 }}>
                     <div>
-                      <h4 style={{ fontSize: 16, fontWeight: 700, margin: '0 0 4px', color: '#FFFFFF' }}>
+                      <h4 style={{
+                        fontSize: 16,
+                        fontWeight: 800,
+                        margin: '0 0 4px',
+                        color: '#102A43',
+                        fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+                      }}>
                         {poll.title}
                       </h4>
-                      <div style={{ fontSize: 12, color: '#94A3B8' }}>
+                      <div style={{ fontSize: 12, color: '#627D98' }}>
                         Created by <strong>{poll.creator}</strong> • {totalVotes} total votes
                       </div>
                     </div>
                     {poll.isClosed ? (
-                      <Badge variant="success">✓ Closed (Winner Decided)</Badge>
+                      <span style={{
+                        backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                        color: '#059669',
+                        padding: '4px 10px',
+                        borderRadius: 8,
+                        fontSize: 11,
+                        fontWeight: 700
+                      }}>
+                        ✓ Winner Decided
+                      </span>
                     ) : (
-                      <Badge variant="primary">● Live Voting</Badge>
+                      <span style={{
+                        backgroundColor: 'rgba(8, 126, 139, 0.1)',
+                        color: '#087E8B',
+                        padding: '4px 10px',
+                        borderRadius: 8,
+                        fontSize: 11,
+                        fontWeight: 700
+                      }}>
+                        ● Live Voting
+                      </span>
                     )}
                   </div>
 
@@ -177,12 +240,13 @@ export const GroupHubPage: React.FC = () => {
                           onClick={() => !poll.isClosed && handleVote(poll.id, opt.id)}
                           style={{
                             position: 'relative',
-                            backgroundColor: '#0F172A',
-                            borderRadius: 8,
-                            padding: '12px 16px',
-                            border: `1px solid ${isMyVote ? '#38BDF8' : '#334155'}`,
+                            backgroundColor: '#F8F4EE',
+                            borderRadius: 12,
+                            padding: '14px 18px',
+                            border: `1.5px solid ${isMyVote ? '#087E8B' : '#E2E8F0'}`,
                             cursor: poll.isClosed ? 'default' : 'pointer',
-                            overflow: 'hidden'
+                            overflow: 'hidden',
+                            transition: 'all 0.15s ease'
                           }}
                         >
                           {/* Progress Fill */}
@@ -192,9 +256,9 @@ export const GroupHubPage: React.FC = () => {
                             top: 0,
                             bottom: 0,
                             width: `${pct}%`,
-                            backgroundColor: isMyVote ? 'rgba(2, 132, 199, 0.25)' : 'rgba(51, 65, 85, 0.25)',
+                            backgroundColor: isMyVote ? 'rgba(8, 126, 139, 0.15)' : 'rgba(226, 232, 240, 0.6)',
                             zIndex: 0,
-                            transition: 'width 0.3s ease-in-out'
+                            transition: 'width 0.4s ease-in-out'
                           }} />
 
                           <div style={{
@@ -204,10 +268,10 @@ export const GroupHubPage: React.FC = () => {
                             justifyContent: 'space-between',
                             alignItems: 'center'
                           }}>
-                            <span style={{ fontSize: 14, fontWeight: isMyVote ? 700 : 500, color: '#F8FAFC' }}>
+                            <span style={{ fontSize: 14, fontWeight: isMyVote ? 800 : 600, color: '#102A43' }}>
                               {isMyVote ? '✓ ' : ''}{opt.text}
                             </span>
-                            <span style={{ fontSize: 13, fontWeight: 700, color: '#38BDF8' }}>
+                            <span style={{ fontSize: 13, fontWeight: 800, color: '#087E8B' }}>
                               {opt.votes} ({pct}%)
                             </span>
                           </div>
@@ -222,16 +286,23 @@ export const GroupHubPage: React.FC = () => {
 
           {/* Right: Trip Chat Stream */}
           <div style={{
-            backgroundColor: '#1E293B',
-            borderRadius: 14,
-            padding: 20,
-            border: '1px solid #334155',
+            backgroundColor: '#FFFFFF',
+            borderRadius: 20,
+            padding: 22,
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 4px 16px rgba(11, 57, 84, 0.04)',
             display: 'flex',
             flexDirection: 'column',
             height: 600
           }}>
-            <h3 style={{ fontSize: 16, fontWeight: 700, margin: '0 0 12px', color: '#F1F5F9' }}>
-              💬 Trip Group Chat
+            <h3 style={{
+              fontSize: 16,
+              fontWeight: 800,
+              margin: '0 0 14px',
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
+              💬 Trip Group Stream
             </h3>
 
             {/* Message History */}
@@ -244,17 +315,18 @@ export const GroupHubPage: React.FC = () => {
                     maxWidth: '85%'
                   }}
                 >
-                  <div style={{ fontSize: 11, color: '#94A3B8', marginBottom: 2, textAlign: msg.isMe ? 'right' : 'left' }}>
+                  <div style={{ fontSize: 11, color: '#627D98', marginBottom: 2, textAlign: msg.isMe ? 'right' : 'left', fontWeight: 600 }}>
                     {msg.sender} • {msg.time}
                   </div>
                   <div style={{
                     padding: '10px 14px',
-                    borderRadius: 12,
-                    backgroundColor: msg.isMe ? '#0284C7' : '#0F172A',
-                    color: '#FFF',
+                    borderRadius: 14,
+                    backgroundColor: msg.isMe ? '#087E8B' : '#F8F4EE',
+                    color: msg.isMe ? '#FFFFFF' : '#102A43',
                     fontSize: 13,
                     lineHeight: 1.5,
-                    border: `1px solid ${msg.isMe ? '#0284C7' : '#334155'}`
+                    border: msg.isMe ? 'none' : '1px solid #E2E8F0',
+                    boxShadow: msg.isMe ? '0 2px 8px rgba(8, 126, 139, 0.2)' : 'none'
                   }}>
                     {msg.text}
                   </div>
@@ -272,14 +344,25 @@ export const GroupHubPage: React.FC = () => {
                 style={{
                   flex: 1,
                   padding: '10px 14px',
-                  borderRadius: 8,
-                  backgroundColor: '#0F172A',
-                  color: '#FFF',
-                  border: '1px solid #334155',
-                  fontSize: 13
+                  borderRadius: 10,
+                  backgroundColor: '#F8F4EE',
+                  color: '#102A43',
+                  border: '1px solid #CBD5E1',
+                  fontSize: 13,
+                  outline: 'none'
                 }}
               />
-              <Button variant="primary" size="sm" type="submit">
+              <Button
+                variant="primary"
+                size="sm"
+                type="submit"
+                style={{
+                  backgroundColor: '#087E8B',
+                  borderRadius: 10,
+                  fontWeight: 700,
+                  padding: '10px 18px'
+                }}
+              >
                 Send
               </Button>
             </form>
@@ -291,7 +374,7 @@ export const GroupHubPage: React.FC = () => {
           <div style={{
             position: 'fixed',
             inset: 0,
-            backgroundColor: 'rgba(0,0,0,0.7)',
+            backgroundColor: 'rgba(11, 57, 84, 0.4)',
             backdropFilter: 'blur(4px)',
             display: 'flex',
             alignItems: 'center',
@@ -299,41 +382,50 @@ export const GroupHubPage: React.FC = () => {
             zIndex: 1000
           }}>
             <div style={{
-              backgroundColor: '#1E293B',
-              borderRadius: 16,
-              padding: 28,
+              backgroundColor: '#FFFFFF',
+              borderRadius: 20,
+              padding: 32,
               width: '100%',
-              maxWidth: 460,
-              border: '1px solid #334155'
+              maxWidth: 480,
+              border: '1px solid rgba(8, 126, 139, 0.12)',
+              boxShadow: '0 20px 50px rgba(11, 57, 84, 0.16)'
             }}>
-              <h3 style={{ fontSize: 18, fontWeight: 700, margin: '0 0 16px', color: '#FFF' }}>
+              <h3 style={{
+                fontSize: 20,
+                fontWeight: 800,
+                margin: '0 0 16px',
+                color: '#102A43',
+                fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+              }}>
                 Create Group Decision Poll
               </h3>
               <form onSubmit={handleCreatePoll}>
                 <div style={{ marginBottom: 14 }}>
-                  <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#94A3B8', marginBottom: 6 }}>
+                  <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334E68', marginBottom: 6, textTransform: 'uppercase' }}>
                     POLL QUESTION
                   </label>
                   <input
                     type="text"
-                    placeholder="e.g. Scuba diving vs Sunset Yacht?"
+                    placeholder="e.g. Scuba diving vs Sunset Yacht cruise?"
                     value={newPollQuestion}
                     onChange={e => setNewPollQuestion(e.target.value)}
                     required
                     style={{
                       width: '100%',
-                      padding: 10,
-                      borderRadius: 6,
-                      backgroundColor: '#0F172A',
-                      color: '#FFF',
-                      border: '1px solid #334155',
-                      fontSize: 13
+                      padding: '10px 12px',
+                      borderRadius: 8,
+                      backgroundColor: '#F8F4EE',
+                      color: '#102A43',
+                      border: '1px solid #CBD5E1',
+                      fontSize: 14,
+                      outline: 'none',
+                      boxSizing: 'border-box'
                     }}
                   />
                 </div>
 
                 <div style={{ marginBottom: 14 }}>
-                  <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#94A3B8', marginBottom: 6 }}>
+                  <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334E68', marginBottom: 6, textTransform: 'uppercase' }}>
                     OPTION 1
                   </label>
                   <input
@@ -344,18 +436,20 @@ export const GroupHubPage: React.FC = () => {
                     required
                     style={{
                       width: '100%',
-                      padding: 10,
-                      borderRadius: 6,
-                      backgroundColor: '#0F172A',
-                      color: '#FFF',
-                      border: '1px solid #334155',
-                      fontSize: 13
+                      padding: '10px 12px',
+                      borderRadius: 8,
+                      backgroundColor: '#F8F4EE',
+                      color: '#102A43',
+                      border: '1px solid #CBD5E1',
+                      fontSize: 14,
+                      outline: 'none',
+                      boxSizing: 'border-box'
                     }}
                   />
                 </div>
 
-                <div style={{ marginBottom: 20 }}>
-                  <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#94A3B8', marginBottom: 6 }}>
+                <div style={{ marginBottom: 22 }}>
+                  <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334E68', marginBottom: 6, textTransform: 'uppercase' }}>
                     OPTION 2
                   </label>
                   <input
@@ -366,21 +460,41 @@ export const GroupHubPage: React.FC = () => {
                     required
                     style={{
                       width: '100%',
-                      padding: 10,
-                      borderRadius: 6,
-                      backgroundColor: '#0F172A',
-                      color: '#FFF',
-                      border: '1px solid #334155',
-                      fontSize: 13
+                      padding: '10px 12px',
+                      borderRadius: 8,
+                      backgroundColor: '#F8F4EE',
+                      color: '#102A43',
+                      border: '1px solid #CBD5E1',
+                      fontSize: 14,
+                      outline: 'none',
+                      boxSizing: 'border-box'
                     }}
                   />
                 </div>
 
                 <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 10 }}>
-                  <Button variant="outline" onClick={() => setShowNewPollModal(false)}>
+                  <Button
+                    variant="outline"
+                    onClick={() => setShowNewPollModal(false)}
+                    style={{
+                      borderRadius: 10,
+                      borderColor: '#CBD5E1',
+                      color: '#334E68',
+                      fontWeight: 600
+                    }}
+                  >
                     Cancel
                   </Button>
-                  <Button variant="primary" type="submit">
+                  <Button
+                    variant="primary"
+                    type="submit"
+                    style={{
+                      backgroundColor: '#087E8B',
+                      borderRadius: 10,
+                      fontWeight: 700,
+                      padding: '10px 20px'
+                    }}
+                  >
                     Publish Poll
                   </Button>
                 </div>

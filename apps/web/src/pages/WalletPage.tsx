@@ -51,15 +51,38 @@ export const WalletPage: React.FC<WalletPageProps> = ({
   };
 
   return (
-    <div style={{ backgroundColor: '#0B1120', minHeight: '100vh', padding: '36px 24px', color: '#F8FAFC' }}>
-      <div style={{ maxWidth: 1000, margin: '0 auto' }}>
+    <div style={{
+      backgroundColor: '#FFF9F2',
+      minHeight: '100vh',
+      padding: '36px 24px 80px',
+      color: '#102A43',
+      backgroundImage: 'radial-gradient(ellipse at top left, rgba(8, 126, 139, 0.04), transparent 60%), radial-gradient(ellipse at bottom right, rgba(231, 111, 81, 0.05), transparent 60%)'
+    }}>
+      <div style={{ maxWidth: 1040, margin: '0 auto' }}>
         {/* Header */}
         <div style={{ marginBottom: 32 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 6 }}>
-            <Badge variant="success">Travelov Credits</Badge>
-            <span style={{ fontSize: 13, color: '#94A3B8' }}>Zero Expiry • 100% Instant Simulated Checkout</span>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 6, flexWrap: 'wrap' }}>
+            <span style={{
+              backgroundColor: 'rgba(16, 185, 129, 0.1)',
+              color: '#059669',
+              padding: '4px 10px',
+              borderRadius: 9999,
+              fontSize: 12,
+              fontWeight: 700
+            }}>
+              ✓ Travelov Rewards & Credits
+            </span>
+            <span style={{ fontSize: 13, color: '#627D98', fontWeight: 500 }}>
+              Zero Expiry • 100% Instant 1-Click Checkout
+            </span>
           </div>
-          <h1 style={{ fontSize: 28, fontWeight: 800, margin: 0, color: '#FFFFFF' }}>
+          <h1 style={{
+            fontSize: 28,
+            fontWeight: 800,
+            margin: 0,
+            color: '#102A43',
+            fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+          }}>
             Travelov Wallet & Transaction Ledger
           </h1>
         </div>
@@ -68,48 +91,60 @@ export const WalletPage: React.FC<WalletPageProps> = ({
         <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 1.8fr', gap: 28, alignItems: 'start' }}>
           {/* Left: Balance Card */}
           <div style={{
-            backgroundColor: '#1E293B',
-            borderRadius: 16,
+            backgroundColor: '#FFFFFF',
+            borderRadius: 20,
             padding: 28,
-            border: '1px solid #334155',
-            boxShadow: '0 20px 25px -5px rgba(0,0,0,0.5)'
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 8px 24px rgba(11, 57, 84, 0.05)'
           }}>
-            <div style={{ fontSize: 13, color: '#94A3B8', fontWeight: 600 }}>AVAILABLE BALANCE</div>
-            <div style={{ fontSize: 40, fontWeight: 800, color: '#38BDF8', marginTop: 4, marginBottom: 16 }}>
+            <div style={{ fontSize: 12, color: '#627D98', fontWeight: 700, letterSpacing: 0.8, textTransform: 'uppercase' }}>
+              AVAILABLE BALANCE
+            </div>
+            <div style={{
+              fontSize: 44,
+              fontWeight: 800,
+              color: '#087E8B',
+              marginTop: 4,
+              marginBottom: 16,
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               ₹{currentBalance.toLocaleString('en-IN')}
             </div>
 
             <div style={{
               padding: 14,
-              backgroundColor: '#0F172A',
-              borderRadius: 8,
-              border: '1px solid #334155',
+              backgroundColor: '#F8F4EE',
+              borderRadius: 12,
+              border: '1px solid #E2E8F0',
               fontSize: 13,
-              color: '#CBD5E1',
-              marginBottom: 24
+              color: '#486581',
+              marginBottom: 24,
+              lineHeight: 1.5
             }}>
-              💡 Use credits for instant 1-click booking without entering card or UPI details.
+              💡 Use credits for instant 1-click booking without entering card or UPI credentials.
             </div>
 
             {/* Quick Top-up buttons */}
-            <div style={{ marginBottom: 16 }}>
-              <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#94A3B8', marginBottom: 8 }}>
+            <div style={{ marginBottom: 18 }}>
+              <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334E68', marginBottom: 8, textTransform: 'uppercase' }}>
                 QUICK TOP-UP AMOUNT
               </label>
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 8 }}>
                 {[500, 1000, 2500, 5000].map(amt => (
                   <button
                     key={amt}
+                    type="button"
                     onClick={() => handleAddFunds(amt)}
                     style={{
-                      padding: '8px 4px',
-                      borderRadius: 6,
-                      backgroundColor: '#0F172A',
-                      color: '#38BDF8',
-                      border: '1px solid #0284C7',
-                      fontSize: 12,
+                      padding: '10px 4px',
+                      borderRadius: 10,
+                      backgroundColor: '#F8F4EE',
+                      color: '#087E8B',
+                      border: '1.5px solid rgba(8, 126, 139, 0.25)',
+                      fontSize: 13,
                       fontWeight: 700,
-                      cursor: 'pointer'
+                      cursor: 'pointer',
+                      transition: 'all 0.15s ease'
                     }}
                   >
                     +₹{amt}
@@ -128,15 +163,28 @@ export const WalletPage: React.FC<WalletPageProps> = ({
                   onChange={e => setCustomAmount(e.target.value)}
                   style={{
                     flex: 1,
-                    padding: '8px 12px',
-                    borderRadius: 6,
-                    backgroundColor: '#0F172A',
-                    color: '#FFF',
-                    border: '1px solid #334155',
-                    fontSize: 13
+                    padding: '10px 14px',
+                    borderRadius: 10,
+                    backgroundColor: '#F8F4EE',
+                    color: '#102A43',
+                    border: '1px solid #CBD5E1',
+                    fontSize: 14,
+                    outline: 'none',
+                    fontWeight: 600
                   }}
                 />
-                <Button variant="primary" size="sm" type="submit">
+                <Button
+                  variant="primary"
+                  size="sm"
+                  type="submit"
+                  style={{
+                    backgroundColor: '#087E8B',
+                    borderRadius: 10,
+                    fontWeight: 700,
+                    padding: '10px 18px',
+                    boxShadow: '0 4px 12px rgba(8, 126, 139, 0.2)'
+                  }}
+                >
                   Add Funds
                 </Button>
               </div>
@@ -145,12 +193,19 @@ export const WalletPage: React.FC<WalletPageProps> = ({
 
           {/* Right: Ledger History */}
           <div style={{
-            backgroundColor: '#1E293B',
-            borderRadius: 16,
-            padding: 24,
-            border: '1px solid #334155'
+            backgroundColor: '#FFFFFF',
+            borderRadius: 20,
+            padding: 26,
+            border: '1px solid rgba(8, 126, 139, 0.12)',
+            boxShadow: '0 8px 24px rgba(11, 57, 84, 0.05)'
           }}>
-            <h3 style={{ fontSize: 16, fontWeight: 700, margin: '0 0 16px', color: '#F1F5F9' }}>
+            <h3 style={{
+              fontSize: 17,
+              fontWeight: 800,
+              margin: '0 0 16px',
+              color: '#102A43',
+              fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
+            }}>
               Transaction Audit Trail
             </h3>
 
@@ -159,27 +214,28 @@ export const WalletPage: React.FC<WalletPageProps> = ({
                 <div
                   key={item.id}
                   style={{
-                    padding: 14,
-                    backgroundColor: '#0F172A',
-                    borderRadius: 8,
-                    border: '1px solid #334155',
+                    padding: 16,
+                    backgroundColor: '#F8F4EE',
+                    borderRadius: 14,
+                    border: '1px solid #E2E8F0',
                     display: 'flex',
                     justifyContent: 'space-between',
                     alignItems: 'center'
                   }}
                 >
                   <div>
-                    <div style={{ fontSize: 14, fontWeight: 600, color: '#F8FAFC' }}>
+                    <div style={{ fontSize: 14, fontWeight: 700, color: '#102A43' }}>
                       {item.description}
                     </div>
-                    <div style={{ fontSize: 11, color: '#94A3B8', marginTop: 2 }}>
-                      {item.date} • Post Balance: ₹{item.balanceAfter.toLocaleString('en-IN')}
+                    <div style={{ fontSize: 12, color: '#627D98', marginTop: 3 }}>
+                      {item.date} • Balance: ₹{item.balanceAfter.toLocaleString('en-IN')}
                     </div>
                   </div>
                   <div style={{
-                    fontSize: 16,
+                    fontSize: 17,
                     fontWeight: 800,
-                    color: item.type === 'CREDIT' ? '#10B981' : '#F87171'
+                    color: item.type === 'CREDIT' ? '#059669' : '#DC2626',
+                    fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
                   }}>
                     {item.type === 'CREDIT' ? '+' : '-'}₹{item.amount.toLocaleString('en-IN')}
                   </div>
