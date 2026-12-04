@@ -1,0 +1,4919 @@
+{
+  "totalRoutes": 126,
+  "busRoutes": [
+    {
+      "routeId": "bus-route-1001",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Delhi",
+      "destinationCity": "Jaipur",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Delhi Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Delhi Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jaipur Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Jaipur Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1002",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Delhi",
+      "destinationCity": "Agra",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Delhi Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Delhi Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Agra Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Agra Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1003",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Delhi",
+      "destinationCity": "Amritsar",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Delhi Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Delhi Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Amritsar Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Amritsar Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1004",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Jaipur",
+      "destinationCity": "Delhi",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "19:00",
+      "boardingPoints": [
+        {
+          "pointName": "Jaipur Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Jaipur Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Delhi Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Delhi Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1005",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Jaipur",
+      "destinationCity": "Agra",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jaipur Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Jaipur Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Agra Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Agra Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1006",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Jaipur",
+      "destinationCity": "Amritsar",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jaipur Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Jaipur Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Amritsar Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Amritsar Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1007",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Jaipur",
+      "destinationCity": "Rishikesh",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1268,
+      "departureTime": "19:00",
+      "boardingPoints": [
+        {
+          "pointName": "Jaipur Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Jaipur Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Rishikesh Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Rishikesh Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1008",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Agra",
+      "destinationCity": "Delhi",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "20:00",
+      "boardingPoints": [
+        {
+          "pointName": "Agra Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Agra Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Delhi Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Delhi Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1009",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Agra",
+      "destinationCity": "Jaipur",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Agra Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Agra Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jaipur Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Jaipur Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1010",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Agra",
+      "destinationCity": "Amritsar",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 872,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Agra Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Agra Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Amritsar Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Amritsar Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1011",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Agra",
+      "destinationCity": "Rishikesh",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "20:00",
+      "boardingPoints": [
+        {
+          "pointName": "Agra Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Agra Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Rishikesh Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Rishikesh Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1012",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Agra",
+      "destinationCity": "Shimla",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Agra Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Agra Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Shimla Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Shimla Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1013",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Amritsar",
+      "destinationCity": "Delhi",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "21:00",
+      "boardingPoints": [
+        {
+          "pointName": "Amritsar Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Amritsar Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Delhi Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Delhi Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1014",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Amritsar",
+      "destinationCity": "Jaipur",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Amritsar Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Amritsar Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jaipur Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Jaipur Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1015",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Amritsar",
+      "destinationCity": "Agra",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 872,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Amritsar Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Amritsar Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Agra Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Agra Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1016",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Amritsar",
+      "destinationCity": "Rishikesh",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "21:00",
+      "boardingPoints": [
+        {
+          "pointName": "Amritsar Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Amritsar Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Rishikesh Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Rishikesh Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1017",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Amritsar",
+      "destinationCity": "Shimla",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Amritsar Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Amritsar Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Shimla Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Shimla Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1018",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Amritsar",
+      "destinationCity": "Manali",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Amritsar Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Amritsar Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Manali Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Manali Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1019",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Rishikesh",
+      "destinationCity": "Jaipur",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1268,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Rishikesh Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Rishikesh Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jaipur Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Jaipur Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1020",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Rishikesh",
+      "destinationCity": "Agra",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Rishikesh Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Rishikesh Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Agra Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Agra Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1021",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Rishikesh",
+      "destinationCity": "Amritsar",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Rishikesh Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Rishikesh Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Amritsar Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Amritsar Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1022",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Rishikesh",
+      "destinationCity": "Shimla",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Rishikesh Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Rishikesh Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Shimla Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Shimla Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1023",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Rishikesh",
+      "destinationCity": "Manali",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Rishikesh Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Rishikesh Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Manali Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Manali Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1024",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Rishikesh",
+      "destinationCity": "Mumbai",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Rishikesh Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Rishikesh Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mumbai Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Mumbai Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1025",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Shimla",
+      "destinationCity": "Agra",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Shimla Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Shimla Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Agra Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Agra Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1026",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Shimla",
+      "destinationCity": "Amritsar",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Shimla Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Shimla Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Amritsar Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Amritsar Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1027",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Shimla",
+      "destinationCity": "Rishikesh",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "18:00",
+      "boardingPoints": [
+        {
+          "pointName": "Shimla Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Shimla Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Rishikesh Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Rishikesh Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1028",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Shimla",
+      "destinationCity": "Manali",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Shimla Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Shimla Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Manali Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Manali Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1029",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Shimla",
+      "destinationCity": "Mumbai",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1070,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Shimla Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Shimla Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mumbai Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Mumbai Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1030",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Shimla",
+      "destinationCity": "Goa",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "18:00",
+      "boardingPoints": [
+        {
+          "pointName": "Shimla Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Shimla Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Goa Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Goa Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1031",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Manali",
+      "destinationCity": "Amritsar",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Manali Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Manali Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Amritsar Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Amritsar Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1032",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Manali",
+      "destinationCity": "Rishikesh",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "19:00",
+      "boardingPoints": [
+        {
+          "pointName": "Manali Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Manali Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Rishikesh Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Rishikesh Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1033",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Manali",
+      "destinationCity": "Shimla",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Manali Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Manali Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Shimla Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Shimla Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1034",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Manali",
+      "destinationCity": "Mumbai",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Manali Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Manali Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mumbai Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Mumbai Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1035",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Manali",
+      "destinationCity": "Goa",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "19:00",
+      "boardingPoints": [
+        {
+          "pointName": "Manali Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Manali Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Goa Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Goa Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1036",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Manali",
+      "destinationCity": "Pune",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Manali Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Manali Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Pune Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Pune Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1037",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Mumbai",
+      "destinationCity": "Rishikesh",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "20:00",
+      "boardingPoints": [
+        {
+          "pointName": "Mumbai Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Mumbai Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Rishikesh Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Rishikesh Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1038",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Mumbai",
+      "destinationCity": "Shimla",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1070,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Mumbai Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Mumbai Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Shimla Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Shimla Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1039",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Mumbai",
+      "destinationCity": "Manali",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Mumbai Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Mumbai Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Manali Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Manali Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1040",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Mumbai",
+      "destinationCity": "Goa",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "20:00",
+      "boardingPoints": [
+        {
+          "pointName": "Mumbai Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Mumbai Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Goa Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Goa Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1041",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Mumbai",
+      "destinationCity": "Pune",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Mumbai Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Mumbai Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Pune Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Pune Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1042",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Mumbai",
+      "destinationCity": "Udaipur",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Mumbai Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Mumbai Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Udaipur Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Udaipur Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1043",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Goa",
+      "destinationCity": "Shimla",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Goa Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Goa Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Shimla Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Shimla Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1044",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Goa",
+      "destinationCity": "Manali",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Goa Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Goa Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Manali Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Manali Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1045",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Goa",
+      "destinationCity": "Mumbai",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Goa Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Goa Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mumbai Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Mumbai Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1046",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Goa",
+      "destinationCity": "Pune",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Goa Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Goa Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Pune Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Pune Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1047",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Goa",
+      "destinationCity": "Udaipur",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Goa Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Goa Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Udaipur Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Udaipur Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1048",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Goa",
+      "destinationCity": "Jodhpur",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1268,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Goa Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Goa Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jodhpur Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Jodhpur Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1049",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Pune",
+      "destinationCity": "Manali",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Pune Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Pune Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Manali Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Manali Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1050",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Pune",
+      "destinationCity": "Mumbai",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Pune Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Pune Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mumbai Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Mumbai Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1051",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Pune",
+      "destinationCity": "Goa",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "22:00",
+      "boardingPoints": [
+        {
+          "pointName": "Pune Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Pune Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Goa Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Goa Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1052",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Pune",
+      "destinationCity": "Udaipur",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 872,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Pune Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Pune Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Udaipur Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Udaipur Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1053",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Pune",
+      "destinationCity": "Jodhpur",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Pune Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Pune Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jodhpur Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Jodhpur Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1054",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Pune",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "22:00",
+      "boardingPoints": [
+        {
+          "pointName": "Pune Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Pune Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jaisalmer Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Jaisalmer Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1055",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Udaipur",
+      "destinationCity": "Mumbai",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Udaipur Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Udaipur Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mumbai Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Mumbai Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1056",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Udaipur",
+      "destinationCity": "Goa",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "18:00",
+      "boardingPoints": [
+        {
+          "pointName": "Udaipur Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Udaipur Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Goa Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Goa Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1057",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Udaipur",
+      "destinationCity": "Pune",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 872,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Udaipur Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Udaipur Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Pune Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Pune Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1058",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Udaipur",
+      "destinationCity": "Jodhpur",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Udaipur Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Udaipur Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jodhpur Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Jodhpur Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1059",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Udaipur",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "18:00",
+      "boardingPoints": [
+        {
+          "pointName": "Udaipur Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Udaipur Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jaisalmer Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Jaisalmer Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1060",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Udaipur",
+      "destinationCity": "Bangalore",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Udaipur Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Udaipur Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Bangalore Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Bangalore Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1061",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Jodhpur",
+      "destinationCity": "Goa",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1268,
+      "departureTime": "19:00",
+      "boardingPoints": [
+        {
+          "pointName": "Jodhpur Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Jodhpur Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Goa Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Goa Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1062",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Jodhpur",
+      "destinationCity": "Pune",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jodhpur Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Jodhpur Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Pune Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Pune Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1063",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Jodhpur",
+      "destinationCity": "Udaipur",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jodhpur Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Jodhpur Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Udaipur Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Udaipur Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1064",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Jodhpur",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "19:00",
+      "boardingPoints": [
+        {
+          "pointName": "Jodhpur Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Jodhpur Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jaisalmer Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Jaisalmer Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1065",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Jodhpur",
+      "destinationCity": "Bangalore",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jodhpur Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Jodhpur Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Bangalore Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Bangalore Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1066",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Jodhpur",
+      "destinationCity": "Mysore",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jodhpur Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Jodhpur Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mysore Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Mysore Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1067",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Jaisalmer",
+      "destinationCity": "Pune",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jaisalmer Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Jaisalmer Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Pune Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Pune Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1068",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Jaisalmer",
+      "destinationCity": "Udaipur",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jaisalmer Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Jaisalmer Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Udaipur Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Udaipur Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1069",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Jaisalmer",
+      "destinationCity": "Jodhpur",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jaisalmer Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Jaisalmer Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jodhpur Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Jodhpur Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1070",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Jaisalmer",
+      "destinationCity": "Bangalore",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jaisalmer Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Jaisalmer Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Bangalore Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Bangalore Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1071",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Jaisalmer",
+      "destinationCity": "Mysore",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1070,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jaisalmer Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Jaisalmer Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mysore Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Mysore Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1072",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Jaisalmer",
+      "destinationCity": "Ooty",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Jaisalmer Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Jaisalmer Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Ooty Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Ooty Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1073",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Bangalore",
+      "destinationCity": "Udaipur",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Bangalore Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Bangalore Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Udaipur Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Udaipur Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1074",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Bangalore",
+      "destinationCity": "Jodhpur",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Bangalore Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Bangalore Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jodhpur Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Jodhpur Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1075",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Bangalore",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "21:00",
+      "boardingPoints": [
+        {
+          "pointName": "Bangalore Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Bangalore Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jaisalmer Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Jaisalmer Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1076",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Bangalore",
+      "destinationCity": "Mysore",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Bangalore Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Bangalore Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mysore Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Mysore Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1077",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Bangalore",
+      "destinationCity": "Ooty",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Bangalore Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Bangalore Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Ooty Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Ooty Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1078",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Bangalore",
+      "destinationCity": "Hampi",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "21:00",
+      "boardingPoints": [
+        {
+          "pointName": "Bangalore Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Bangalore Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hampi Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Hampi Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1079",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Mysore",
+      "destinationCity": "Jodhpur",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Mysore Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Mysore Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jodhpur Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Jodhpur Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1080",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Mysore",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1070,
+      "departureTime": "22:00",
+      "boardingPoints": [
+        {
+          "pointName": "Mysore Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Mysore Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jaisalmer Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Jaisalmer Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1081",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Mysore",
+      "destinationCity": "Bangalore",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Mysore Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Mysore Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Bangalore Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Bangalore Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1082",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Mysore",
+      "destinationCity": "Ooty",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Mysore Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Mysore Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Ooty Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Ooty Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1083",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Mysore",
+      "destinationCity": "Hampi",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "22:00",
+      "boardingPoints": [
+        {
+          "pointName": "Mysore Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Mysore Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hampi Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Hampi Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1084",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Mysore",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Mysore Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Mysore Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hyderabad Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Hyderabad Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1085",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Ooty",
+      "destinationCity": "Jaisalmer",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "18:00",
+      "boardingPoints": [
+        {
+          "pointName": "Ooty Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Ooty Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Jaisalmer Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Jaisalmer Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1086",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Ooty",
+      "destinationCity": "Bangalore",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Ooty Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Ooty Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Bangalore Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Bangalore Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1087",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Ooty",
+      "destinationCity": "Mysore",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Ooty Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Ooty Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mysore Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Mysore Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1088",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Ooty",
+      "destinationCity": "Hampi",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "18:00",
+      "boardingPoints": [
+        {
+          "pointName": "Ooty Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Ooty Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hampi Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Hampi Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1089",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Ooty",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Ooty Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Ooty Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hyderabad Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Hyderabad Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1090",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Ooty",
+      "destinationCity": "Kochi",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1268,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Ooty Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Ooty Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Kochi Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Kochi Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1091",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Hampi",
+      "destinationCity": "Bangalore",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Hampi Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Hampi Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Bangalore Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Bangalore Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1092",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Hampi",
+      "destinationCity": "Mysore",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Hampi Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Hampi Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mysore Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Mysore Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1093",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Hampi",
+      "destinationCity": "Ooty",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Hampi Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Hampi Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Ooty Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Ooty Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1094",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Hampi",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 872,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Hampi Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Hampi Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hyderabad Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Hyderabad Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1095",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Hampi",
+      "destinationCity": "Kochi",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Hampi Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Hampi Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Kochi Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Kochi Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1096",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Hampi",
+      "destinationCity": "Alleppey",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Hampi Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Hampi Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Alleppey Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Alleppey Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1097",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Hyderabad",
+      "destinationCity": "Mysore",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Hyderabad Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Hyderabad Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Mysore Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Mysore Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1098",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Hyderabad",
+      "destinationCity": "Ooty",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Hyderabad Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Hyderabad Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Ooty Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Ooty Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1099",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Hyderabad",
+      "destinationCity": "Hampi",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 872,
+      "departureTime": "20:00",
+      "boardingPoints": [
+        {
+          "pointName": "Hyderabad Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Hyderabad Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hampi Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Hampi Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1100",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Hyderabad",
+      "destinationCity": "Kochi",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Hyderabad Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Hyderabad Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Kochi Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Kochi Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1101",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Hyderabad",
+      "destinationCity": "Alleppey",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Hyderabad Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Hyderabad Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Alleppey Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Alleppey Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1102",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Hyderabad",
+      "destinationCity": "Munnar",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "20:00",
+      "boardingPoints": [
+        {
+          "pointName": "Hyderabad Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Hyderabad Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Munnar Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Munnar Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1103",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Kochi",
+      "destinationCity": "Ooty",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1268,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Kochi Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Kochi Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Ooty Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Ooty Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1104",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Kochi",
+      "destinationCity": "Hampi",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "21:00",
+      "boardingPoints": [
+        {
+          "pointName": "Kochi Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Kochi Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hampi Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Hampi Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1105",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Kochi",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Kochi Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Kochi Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hyderabad Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Hyderabad Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1106",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Kochi",
+      "destinationCity": "Alleppey",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Kochi Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Kochi Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Alleppey Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Alleppey Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1107",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Kochi",
+      "destinationCity": "Munnar",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "21:00",
+      "boardingPoints": [
+        {
+          "pointName": "Kochi Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Kochi Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Munnar Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Munnar Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1108",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Kochi",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "21:30",
+      "boardingPoints": [
+        {
+          "pointName": "Kochi Central Intercity Bus Terminal",
+          "time": "21:00"
+        },
+        {
+          "pointName": "Kochi Suburban Bypass Toll Plaza",
+          "time": "21:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Pondicherry Ring Road Express Junction",
+          "time": "25:15"
+        },
+        {
+          "pointName": "Pondicherry Main Bus Terminus",
+          "time": "25:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1109",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Alleppey",
+      "destinationCity": "Hampi",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "22:00",
+      "boardingPoints": [
+        {
+          "pointName": "Alleppey Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Alleppey Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hampi Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Hampi Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1110",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Alleppey",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Alleppey Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Alleppey Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hyderabad Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Hyderabad Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1111",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Alleppey",
+      "destinationCity": "Kochi",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Alleppey Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Alleppey Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Kochi Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Kochi Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1112",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Alleppey",
+      "destinationCity": "Munnar",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "22:00",
+      "boardingPoints": [
+        {
+          "pointName": "Alleppey Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Alleppey Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Munnar Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Munnar Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1113",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Alleppey",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1070,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Alleppey Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Alleppey Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Pondicherry Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Pondicherry Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1114",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Alleppey",
+      "destinationCity": "Chennai",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "22:30",
+      "boardingPoints": [
+        {
+          "pointName": "Alleppey Central Intercity Bus Terminal",
+          "time": "22:00"
+        },
+        {
+          "pointName": "Alleppey Suburban Bypass Toll Plaza",
+          "time": "22:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Chennai Ring Road Express Junction",
+          "time": "26:15"
+        },
+        {
+          "pointName": "Chennai Main Bus Terminus",
+          "time": "26:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1115",
+      "operatorName": "TSRTC (Garuda Plus)",
+      "sourceCity": "Munnar",
+      "destinationCity": "Hyderabad",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Munnar Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Munnar Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Hyderabad Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Hyderabad Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1116",
+      "operatorName": "RSRTC (Super Luxury)",
+      "sourceCity": "Munnar",
+      "destinationCity": "Kochi",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Munnar Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Munnar Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Kochi Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Kochi Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1117",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Munnar",
+      "destinationCity": "Alleppey",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Munnar Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Munnar Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Alleppey Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Alleppey Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1118",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Munnar",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Munnar Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Munnar Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Pondicherry Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Pondicherry Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1119",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Munnar",
+      "destinationCity": "Chennai",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "18:30",
+      "boardingPoints": [
+        {
+          "pointName": "Munnar Central Intercity Bus Terminal",
+          "time": "18:00"
+        },
+        {
+          "pointName": "Munnar Suburban Bypass Toll Plaza",
+          "time": "18:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Chennai Ring Road Express Junction",
+          "time": "22:15"
+        },
+        {
+          "pointName": "Chennai Main Bus Terminus",
+          "time": "22:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1120",
+      "operatorName": "IntrCity SmartBus",
+      "sourceCity": "Pondicherry",
+      "destinationCity": "Kochi",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Pondicherry Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Pondicherry Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Kochi Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Kochi Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1121",
+      "operatorName": "Zingbus Electric",
+      "sourceCity": "Pondicherry",
+      "destinationCity": "Alleppey",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "ELECTRIC_AC_LUXURY",
+      "fareInr": 1070,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Pondicherry Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Pondicherry Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Alleppey Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Alleppey Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1122",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Pondicherry",
+      "destinationCity": "Munnar",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "19:00",
+      "boardingPoints": [
+        {
+          "pointName": "Pondicherry Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Pondicherry Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Munnar Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Munnar Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1123",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Pondicherry",
+      "destinationCity": "Chennai",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "19:30",
+      "boardingPoints": [
+        {
+          "pointName": "Pondicherry Central Intercity Bus Terminal",
+          "time": "19:00"
+        },
+        {
+          "pointName": "Pondicherry Suburban Bypass Toll Plaza",
+          "time": "19:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Chennai Ring Road Express Junction",
+          "time": "23:15"
+        },
+        {
+          "pointName": "Chennai Main Bus Terminus",
+          "time": "23:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1124",
+      "operatorName": "NueGo Green Coach",
+      "sourceCity": "Chennai",
+      "destinationCity": "Alleppey",
+      "distanceKm": 510,
+      "durationHours": 10.6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1268,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Chennai Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Chennai Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Alleppey Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Alleppey Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1125",
+      "operatorName": "KSRTC (Airavat Club Class)",
+      "sourceCity": "Chennai",
+      "destinationCity": "Munnar",
+      "distanceKm": 400,
+      "durationHours": 8.3,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 1070,
+      "departureTime": "20:00",
+      "boardingPoints": [
+        {
+          "pointName": "Chennai Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Chennai Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Munnar Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Munnar Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    },
+    {
+      "routeId": "bus-route-1126",
+      "operatorName": "MSRTC (Shivshahi AC)",
+      "sourceCity": "Chennai",
+      "destinationCity": "Pondicherry",
+      "distanceKm": 290,
+      "durationHours": 6,
+      "busType": "AC_SEMI_SLEEPER",
+      "fareInr": 872,
+      "departureTime": "20:30",
+      "boardingPoints": [
+        {
+          "pointName": "Chennai Central Intercity Bus Terminal",
+          "time": "20:00"
+        },
+        {
+          "pointName": "Chennai Suburban Bypass Toll Plaza",
+          "time": "20:30"
+        }
+      ],
+      "dropPoints": [
+        {
+          "pointName": "Pondicherry Ring Road Express Junction",
+          "time": "24:15"
+        },
+        {
+          "pointName": "Pondicherry Main Bus Terminus",
+          "time": "24:45"
+        }
+      ],
+      "amenities": [
+        "CHARGING_POINTS",
+        "WIFI",
+        "BOTTLED_WATER",
+        "BLANKET_AND_PILLOW",
+        "EMERGENCY_SOS_BUTTON",
+        "GPS_LIVE_TRACKING"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,822 @@
+{
+  "totalDishes": 43,
+  "cuisines": [
+    {
+      "dishId": "dish-1",
+      "dishName": "Goan Fish Curry",
+      "cuisineRegion": "Goan Coastal",
+      "primaryGrainStaple": "Rice and Fish Curry",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": false,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Goan Coastal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-2",
+      "dishName": "Prawn Balchao",
+      "cuisineRegion": "Goan Coastal",
+      "primaryGrainStaple": "Rice and Fish Curry",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": false,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Goan Coastal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-3",
+      "dishName": "Chicken Xacuti",
+      "cuisineRegion": "Goan Coastal",
+      "primaryGrainStaple": "Rice and Fish Curry",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": false,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Goan Coastal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-4",
+      "dishName": "Pork Vindaloo",
+      "cuisineRegion": "Goan Coastal",
+      "primaryGrainStaple": "Rice and Fish Curry",
+      "spiceLevel": "VERY_SPICY",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": false,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Goan Coastal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-5",
+      "dishName": "Bebinca",
+      "cuisineRegion": "Goan Coastal",
+      "primaryGrainStaple": "Rice and Fish Curry",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Goan Coastal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-6",
+      "dishName": "Kismur",
+      "cuisineRegion": "Goan Coastal",
+      "primaryGrainStaple": "Rice and Fish Curry",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Goan Coastal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-7",
+      "dishName": "Dal Baati Churma",
+      "cuisineRegion": "Rajasthani Royal",
+      "primaryGrainStaple": "Bajra, Wheat, Lentils",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Rajasthani Royal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-8",
+      "dishName": "Laal Maas",
+      "cuisineRegion": "Rajasthani Royal",
+      "primaryGrainStaple": "Bajra, Wheat, Lentils",
+      "spiceLevel": "VERY_SPICY",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": false,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Rajasthani Royal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-9",
+      "dishName": "Gatte Ki Sabzi",
+      "cuisineRegion": "Rajasthani Royal",
+      "primaryGrainStaple": "Bajra, Wheat, Lentils",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Rajasthani Royal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-10",
+      "dishName": "Ker Sangri",
+      "cuisineRegion": "Rajasthani Royal",
+      "primaryGrainStaple": "Bajra, Wheat, Lentils",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Rajasthani Royal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-11",
+      "dishName": "Pyaaz Kachori",
+      "cuisineRegion": "Rajasthani Royal",
+      "primaryGrainStaple": "Bajra, Wheat, Lentils",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Rajasthani Royal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-12",
+      "dishName": "Ghewar",
+      "cuisineRegion": "Rajasthani Royal",
+      "primaryGrainStaple": "Bajra, Wheat, Lentils",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Rajasthani Royal prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-13",
+      "dishName": "Rogan Josh",
+      "cuisineRegion": "Kashmiri Wazwan",
+      "primaryGrainStaple": "Rice and Mutton",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": false,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kashmiri Wazwan prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Kahwa with crushed almonds"
+    },
+    {
+      "dishId": "dish-14",
+      "dishName": "Gushtaba",
+      "cuisineRegion": "Kashmiri Wazwan",
+      "primaryGrainStaple": "Rice and Mutton",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": false,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kashmiri Wazwan prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Kahwa with crushed almonds"
+    },
+    {
+      "dishId": "dish-15",
+      "dishName": "Ristay",
+      "cuisineRegion": "Kashmiri Wazwan",
+      "primaryGrainStaple": "Rice and Mutton",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kashmiri Wazwan prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Kahwa with crushed almonds"
+    },
+    {
+      "dishId": "dish-16",
+      "dishName": "Yakhni",
+      "cuisineRegion": "Kashmiri Wazwan",
+      "primaryGrainStaple": "Rice and Mutton",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kashmiri Wazwan prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Kahwa with crushed almonds"
+    },
+    {
+      "dishId": "dish-17",
+      "dishName": "Dum Aloo Kashmiri",
+      "cuisineRegion": "Kashmiri Wazwan",
+      "primaryGrainStaple": "Rice and Mutton",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kashmiri Wazwan prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Kahwa with crushed almonds"
+    },
+    {
+      "dishId": "dish-18",
+      "dishName": "Kahwa Saffron Tea",
+      "cuisineRegion": "Kashmiri Wazwan",
+      "primaryGrainStaple": "Rice and Mutton",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kashmiri Wazwan prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Kahwa with crushed almonds"
+    },
+    {
+      "dishId": "dish-19",
+      "dishName": "Appam with Stew",
+      "cuisineRegion": "Kerala Malabari & Travancore",
+      "primaryGrainStaple": "Rice and Coconut",
+      "spiceLevel": "MILD_SWEET",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kerala Malabari & Travancore prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-20",
+      "dishName": "Malabar Parotta & Beef Fry",
+      "cuisineRegion": "Kerala Malabari & Travancore",
+      "primaryGrainStaple": "Rice and Coconut",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": false,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kerala Malabari & Travancore prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-21",
+      "dishName": "Karimeen Pollichathu",
+      "cuisineRegion": "Kerala Malabari & Travancore",
+      "primaryGrainStaple": "Rice and Coconut",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kerala Malabari & Travancore prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-22",
+      "dishName": "Avial",
+      "cuisineRegion": "Kerala Malabari & Travancore",
+      "primaryGrainStaple": "Rice and Coconut",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kerala Malabari & Travancore prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-23",
+      "dishName": "Palada Payasam",
+      "cuisineRegion": "Kerala Malabari & Travancore",
+      "primaryGrainStaple": "Rice and Coconut",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Kerala Malabari & Travancore prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-24",
+      "dishName": "Butter Chicken",
+      "cuisineRegion": "Punjabi Dhaba",
+      "primaryGrainStaple": "Wheat Roti and Dairy",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": false,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Punjabi Dhaba prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Chilled sweet lassi"
+    },
+    {
+      "dishId": "dish-25",
+      "dishName": "Amritsari Kulcha with Chole",
+      "cuisineRegion": "Punjabi Dhaba",
+      "primaryGrainStaple": "Wheat Roti and Dairy",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Punjabi Dhaba prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Chilled sweet lassi"
+    },
+    {
+      "dishId": "dish-26",
+      "dishName": "Sarson Ka Saag & Makki Ki Roti",
+      "cuisineRegion": "Punjabi Dhaba",
+      "primaryGrainStaple": "Wheat Roti and Dairy",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Punjabi Dhaba prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Chilled sweet lassi"
+    },
+    {
+      "dishId": "dish-27",
+      "dishName": "Dal Makhani",
+      "cuisineRegion": "Punjabi Dhaba",
+      "primaryGrainStaple": "Wheat Roti and Dairy",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Punjabi Dhaba prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Chilled sweet lassi"
+    },
+    {
+      "dishId": "dish-28",
+      "dishName": "Lassi",
+      "cuisineRegion": "Punjabi Dhaba",
+      "primaryGrainStaple": "Wheat Roti and Dairy",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Punjabi Dhaba prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Chilled sweet lassi"
+    },
+    {
+      "dishId": "dish-29",
+      "dishName": "Banarasi Tamatar Chaat",
+      "cuisineRegion": "Awadhi & Banarasi",
+      "primaryGrainStaple": "Rice, Wheat, Sweets",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Awadhi & Banarasi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-30",
+      "dishName": "Malaiyo",
+      "cuisineRegion": "Awadhi & Banarasi",
+      "primaryGrainStaple": "Rice, Wheat, Sweets",
+      "spiceLevel": "MILD_SWEET",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Awadhi & Banarasi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-31",
+      "dishName": "Lucknowi Dum Biryani",
+      "cuisineRegion": "Awadhi & Banarasi",
+      "primaryGrainStaple": "Rice, Wheat, Sweets",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Awadhi & Banarasi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-32",
+      "dishName": "Galouti Kebab",
+      "cuisineRegion": "Awadhi & Banarasi",
+      "primaryGrainStaple": "Rice, Wheat, Sweets",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Awadhi & Banarasi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-33",
+      "dishName": "Banarasi Paan",
+      "cuisineRegion": "Awadhi & Banarasi",
+      "primaryGrainStaple": "Rice, Wheat, Sweets",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Awadhi & Banarasi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-34",
+      "dishName": "Himachali Dham",
+      "cuisineRegion": "Himachali Pahadi",
+      "primaryGrainStaple": "Grains and Yogurt",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Himachali Pahadi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-35",
+      "dishName": "Siddu with Ghee",
+      "cuisineRegion": "Himachali Pahadi",
+      "primaryGrainStaple": "Grains and Yogurt",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Himachali Pahadi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-36",
+      "dishName": "Madra",
+      "cuisineRegion": "Himachali Pahadi",
+      "primaryGrainStaple": "Grains and Yogurt",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Himachali Pahadi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-37",
+      "dishName": "Chha Gosht",
+      "cuisineRegion": "Himachali Pahadi",
+      "primaryGrainStaple": "Grains and Yogurt",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Himachali Pahadi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-38",
+      "dishName": "Kullu Trout Fish",
+      "cuisineRegion": "Himachali Pahadi",
+      "primaryGrainStaple": "Grains and Yogurt",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": false,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of Himachali Pahadi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-39",
+      "dishName": "Mysore Masala Dosa",
+      "cuisineRegion": "South Karnataka & Udupi",
+      "primaryGrainStaple": "Rice and Lentils",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of South Karnataka & Udupi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-40",
+      "dishName": "Bisi Bele Bath",
+      "cuisineRegion": "South Karnataka & Udupi",
+      "primaryGrainStaple": "Rice and Lentils",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of South Karnataka & Udupi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-41",
+      "dishName": "Mysore Pak",
+      "cuisineRegion": "South Karnataka & Udupi",
+      "primaryGrainStaple": "Rice and Lentils",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of South Karnataka & Udupi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-42",
+      "dishName": "Udupi Sambar",
+      "cuisineRegion": "South Karnataka & Udupi",
+      "primaryGrainStaple": "Rice and Lentils",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of South Karnataka & Udupi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    },
+    {
+      "dishId": "dish-43",
+      "dishName": "Mangalore Ghee Roast",
+      "cuisineRegion": "South Karnataka & Udupi",
+      "primaryGrainStaple": "Rice and Lentils",
+      "spiceLevel": "MEDIUM_AROMATIC",
+      "preparationTimeMinutes": 45,
+      "isVegetarian": true,
+      "keyIngredients": [
+        "Garam Masala",
+        "Mustard Seeds",
+        "Curry Leaves",
+        "Turmeric",
+        "Clarified Butter (Ghee)",
+        "Ginger Garlic Paste"
+      ],
+      "culturalContext": "Traditional culinary hallmark of South Karnataka & Udupi prepared using century-old regional spice blends and cooking vessels.",
+      "recommendedAccompanyingBeverage": "Filter coffee or coconut water"
+    }
+  ]
+}
