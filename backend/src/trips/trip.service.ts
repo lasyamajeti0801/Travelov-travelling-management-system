@@ -2,8 +2,7 @@ import { Trip, TripStatus, TripMember, MemberTripRole, InvitationStatus } from '
 import { CreateTripSchema, UpdateTripSchema, InviteMemberSchema } from '@travelov/validation';
 import { db } from '@travelov/database';
 import { generateUuid, calculateDurationDays } from '@travelov/utilities';
-import { NotFoundException, ForbiddenException, BadRequestException } from '../common/http.exceptions';
-import { AuditLoggerService } from '../security/audit-logger.service';
+import { NotFoundException, ForbiddenException } from '../common/http.exceptions';
 
 export class TripService {
   static async createTrip(userId: string, body: unknown): Promise<Trip> {
@@ -106,7 +105,7 @@ export class TripService {
   }
 
   static async updateTrip(tripId: string, userId: string, body: unknown): Promise<Trip> {
-    const trip = await this.getTripById(tripId, userId);
+    await this.getTripById(tripId, userId);
 
     // Verify organizer permission
     const memberRes = await db.query<{ role: MemberTripRole }>(
@@ -171,7 +170,7 @@ export class TripService {
   }
 
   static async inviteMember(tripId: string, inviterUserId: string, body: unknown): Promise<{ inviteCode: string }> {
-    const trip = await this.getTripById(tripId, inviterUserId);
+    await this.getTripById(tripId, inviterUserId);
     const validated = InviteMemberSchema.parse(body);
 
     const inviteCode = generateUuid().replace(/-/g, '').slice(0, 8).toUpperCase();

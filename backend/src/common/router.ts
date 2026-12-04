@@ -2,10 +2,10 @@ import * as http from 'http';
 import * as url from 'url';
 import { AuthenticatedUser, ResponseBuilder } from './response-builder';
 import { HttpException } from './http.exceptions';
-import { TravelovLogger } from '@travelov/utilities';
 
 export interface ExtendedRequest extends http.IncomingMessage {
   path: string;
+  ip: string;
   query: Record<string, string>;
   params: Record<string, string>;
   body: Record<string, unknown>;
@@ -26,7 +26,6 @@ interface RouteDefinition {
 export class TravelovRouter {
   private routes: RouteDefinition[] = [];
   private globalMiddlewares: Middleware[] = [];
-  private logger = new TravelovLogger('TravelovRouter');
 
   use(middleware: Middleware): void {
     this.globalMiddlewares.push(middleware);
@@ -75,6 +74,7 @@ export class TravelovRouter {
 
     const req = rawReq as ExtendedRequest;
     req.path = pathname;
+    req.ip = (rawReq.headers['x-forwarded-for'] as string) || rawReq.socket.remoteAddress || '127.0.0.1';
     req.query = (parsedUrl.query as Record<string, string>) || {};
     req.params = {};
     req.body = {};
@@ -124,7 +124,9 @@ export class TravelovRouter {
       const runNext = async (): Promise<void> => {
         if (middlewareIdx < allMiddlewares.length) {
           const mw = allMiddlewares[middlewareIdx++];
-          await mw(req, rawRes, runNext);
+          if (mw) {
+            await mw(req, rawRes, runNext);
+          }
         } else {
           const result = await matchedRoute!.handler(req, rawRes);
           if (!rawRes.writableEnded) {

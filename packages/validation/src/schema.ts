@@ -43,13 +43,7 @@ export abstract class BaseSchema<T> {
 }
 
 export class StringSchema extends BaseSchema<string> {
-  private minLength?: number;
-  private maxLength?: number;
-  private pattern?: RegExp;
-  private isEmailType = false;
-
   min(length: number, message?: string): this {
-    this.minLength = length;
     return this.refine(
       val => val.length >= length,
       message || `String must be at least ${length} characters`
@@ -57,7 +51,6 @@ export class StringSchema extends BaseSchema<string> {
   }
 
   max(length: number, message?: string): this {
-    this.maxLength = length;
     return this.refine(
       val => val.length <= length,
       message || `String must not exceed ${length} characters`
@@ -65,13 +58,11 @@ export class StringSchema extends BaseSchema<string> {
   }
 
   email(message = 'Invalid email address'): this {
-    this.isEmailType = true;
     const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
     return this.refine(val => emailRegex.test(val), message);
   }
 
   regex(pattern: RegExp, message = 'Invalid format'): this {
-    this.pattern = pattern;
     return this.refine(val => pattern.test(val), message);
   }
 

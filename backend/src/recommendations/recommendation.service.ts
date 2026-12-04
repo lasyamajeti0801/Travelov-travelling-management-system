@@ -1,4 +1,4 @@
-import { Destination, Activity, ScoredDestination, ScoredActivity } from '@travelov/types';
+import { ScoredDestination, ScoredActivity } from '@travelov/types';
 import { DestinationService } from '../destinations/destination.service';
 import { ActivityService } from '../activities/activity.service';
 import { calculateAffinityScore } from '@travelov/algorithms';

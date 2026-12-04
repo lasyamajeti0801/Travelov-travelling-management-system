@@ -3,8 +3,7 @@ import {
   GeneratedPlanResult,
   BudgetBreakdown,
   DayPlan,
-  ItineraryItemCategory,
-  DayPeriod
+  ItineraryItemCategory
 } from '@travelov/types';
 import { PlanTripRequestSchema } from '@travelov/validation';
 import {
@@ -69,8 +68,10 @@ export class AiPlannerService {
     // 4. Score and Select Hotels
     const candidateHotels = await HotelService.searchHotels({ destinationId: destination.id });
     const maxNightlyPerRoom = Math.round(hotelTargetBudget / (durationDays * Math.ceil(travelerCount / 2)));
+    const eligibleHotels = candidateHotels.filter(h => h.minPricePerNight <= Math.max(maxNightlyPerRoom * 1.5, 3000));
+    const hotelPool = eligibleHotels.length > 0 ? eligibleHotels : candidateHotels;
 
-    const scoredHotels = candidateHotels.map(h => {
+    const scoredHotels = hotelPool.map(h => {
       const score = calculateAffinityScore(
         {
           category: h.propertyType,
