@@ -1,0 +1,1266 @@
+{
+  "circuit": "Rajasthan Royal Heritage Circuit",
+  "totalStays": 60,
+  "stays": [
+    {
+      "id": "raj-hotel-1",
+      "name": "Jaipur Royal Heritage Haveli & Palace 1",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 3200,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7873
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-2",
+      "name": "Udaipur Royal Heritage Haveli & Palace 2",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 5000,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 24.5954,
+        "lng": 73.6944
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-3",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 3",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 6800,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 24.6054,
+        "lng": 73.70439999999999
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-4",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 4",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 8600,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 24.6154,
+        "lng": 73.7144
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-5",
+      "name": "Jaipur Royal Heritage Haveli & Palace 5",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 10400,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 26.9524,
+        "lng": 75.82730000000001
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-6",
+      "name": "Udaipur Royal Heritage Haveli & Palace 6",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 12200,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 24.6354,
+        "lng": 73.7344
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-7",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 7",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 3200,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 24.6454,
+        "lng": 73.7444
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-8",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 8",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 5000,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 24.6554,
+        "lng": 73.75439999999999
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-9",
+      "name": "Jaipur Royal Heritage Haveli & Palace 9",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 6800,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 26.9924,
+        "lng": 75.8673
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-10",
+      "name": "Udaipur Royal Heritage Haveli & Palace 10",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 8600,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 24.6754,
+        "lng": 73.7744
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-11",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 11",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 10400,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.6844
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-12",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 12",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 12200,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 24.5954,
+        "lng": 73.6944
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-13",
+      "name": "Jaipur Royal Heritage Haveli & Palace 13",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 3200,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.8073
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-14",
+      "name": "Udaipur Royal Heritage Haveli & Palace 14",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 5000,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 24.6154,
+        "lng": 73.7144
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-15",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 15",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 6800,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 24.6254,
+        "lng": 73.7244
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-16",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 16",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 8600,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 24.6354,
+        "lng": 73.7344
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-17",
+      "name": "Jaipur Royal Heritage Haveli & Palace 17",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 10400,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 26.9724,
+        "lng": 75.8473
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-18",
+      "name": "Udaipur Royal Heritage Haveli & Palace 18",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 12200,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 24.6554,
+        "lng": 73.75439999999999
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-19",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 19",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 3200,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 24.665399999999998,
+        "lng": 73.7644
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-20",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 20",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 5000,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 24.6754,
+        "lng": 73.7744
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-21",
+      "name": "Jaipur Royal Heritage Haveli & Palace 21",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 6800,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7873
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-22",
+      "name": "Udaipur Royal Heritage Haveli & Palace 22",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 8600,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 24.5954,
+        "lng": 73.6944
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-23",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 23",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 10400,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 24.6054,
+        "lng": 73.70439999999999
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-24",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 24",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 12200,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 24.6154,
+        "lng": 73.7144
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-25",
+      "name": "Jaipur Royal Heritage Haveli & Palace 25",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 3200,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 26.9524,
+        "lng": 75.82730000000001
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-26",
+      "name": "Udaipur Royal Heritage Haveli & Palace 26",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 5000,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 24.6354,
+        "lng": 73.7344
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-27",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 27",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 6800,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 24.6454,
+        "lng": 73.7444
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-28",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 28",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 8600,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 24.6554,
+        "lng": 73.75439999999999
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-29",
+      "name": "Jaipur Royal Heritage Haveli & Palace 29",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 10400,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 26.9924,
+        "lng": 75.8673
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-30",
+      "name": "Udaipur Royal Heritage Haveli & Palace 30",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 12200,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 24.6754,
+        "lng": 73.7744
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-31",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 31",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 3200,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.6844
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-32",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 32",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 5000,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 24.5954,
+        "lng": 73.6944
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-33",
+      "name": "Jaipur Royal Heritage Haveli & Palace 33",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 6800,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.8073
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-34",
+      "name": "Udaipur Royal Heritage Haveli & Palace 34",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 8600,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 24.6154,
+        "lng": 73.7144
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-35",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 35",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 10400,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 24.6254,
+        "lng": 73.7244
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-36",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 36",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 12200,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 24.6354,
+        "lng": 73.7344
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-37",
+      "name": "Jaipur Royal Heritage Haveli & Palace 37",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 3200,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 26.9724,
+        "lng": 75.8473
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-38",
+      "name": "Udaipur Royal Heritage Haveli & Palace 38",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 5000,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 24.6554,
+        "lng": 73.75439999999999
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-39",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 39",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 6800,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 24.665399999999998,
+        "lng": 73.7644
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-40",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 40",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 8600,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 24.6754,
+        "lng": 73.7744
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-41",
+      "name": "Jaipur Royal Heritage Haveli & Palace 41",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 10400,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7873
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-42",
+      "name": "Udaipur Royal Heritage Haveli & Palace 42",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 12200,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 24.5954,
+        "lng": 73.6944
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-43",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 43",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 3200,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 24.6054,
+        "lng": 73.70439999999999
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-44",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 44",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 5000,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 24.6154,
+        "lng": 73.7144
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-45",
+      "name": "Jaipur Royal Heritage Haveli & Palace 45",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 6800,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 26.9524,
+        "lng": 75.82730000000001
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-46",
+      "name": "Udaipur Royal Heritage Haveli & Palace 46",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 8600,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 24.6354,
+        "lng": 73.7344
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-47",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 47",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 10400,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 24.6454,
+        "lng": 73.7444
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-48",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 48",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 12200,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 24.6554,
+        "lng": 73.75439999999999
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-49",
+      "name": "Jaipur Royal Heritage Haveli & Palace 49",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 3200,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 26.9924,
+        "lng": 75.8673
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-50",
+      "name": "Udaipur Royal Heritage Haveli & Palace 50",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 5000,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 24.6754,
+        "lng": 73.7744
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-51",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 51",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 6800,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.6844
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-52",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 52",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 8600,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 24.5954,
+        "lng": 73.6944
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-53",
+      "name": "Jaipur Royal Heritage Haveli & Palace 53",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 10400,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 26.9324,
+        "lng": 75.8073
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-54",
+      "name": "Udaipur Royal Heritage Haveli & Palace 54",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 12200,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 24.6154,
+        "lng": 73.7144
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-55",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 55",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 3200,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 24.6254,
+        "lng": 73.7244
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-56",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 56",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 5000,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 24.6354,
+        "lng": 73.7344
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-57",
+      "name": "Jaipur Royal Heritage Haveli & Palace 57",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 6800,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 26.9724,
+        "lng": 75.8473
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-58",
+      "name": "Udaipur Royal Heritage Haveli & Palace 58",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 8600,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 24.6554,
+        "lng": 73.75439999999999
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-59",
+      "name": "Jodhpur Royal Heritage Haveli & Palace 59",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "heritageGrade": "CLASSIC_HERITAGE",
+      "pricePerNightInr": 10400,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 24.665399999999998,
+        "lng": 73.7644
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    },
+    {
+      "id": "raj-hotel-60",
+      "name": "Jaisalmer Royal Heritage Haveli & Palace 60",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "heritageGrade": "GRAND_PALACE",
+      "pricePerNightInr": 12200,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 24.6754,
+        "lng": 73.7744
+      },
+      "amenities": [
+        "HERITAGE_COURTYARD",
+        "SWIMMING_POOL",
+        "ROOFTOP_DINING",
+        "SPA",
+        "FREE_WIFI",
+        "AIRPORT_TRANSFER"
+      ]
+    }
+  ]
+}
