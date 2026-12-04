@@ -1,0 +1,916 @@
+{
+  "destinationId": "dest-kerala",
+  "totalActivities": 35,
+  "activities": [
+    {
+      "id": "dest-kerala-act-1",
+      "title": "Kerala Adventure & Cultural Excursion 1",
+      "destinationId": "dest-kerala",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 65,
+      "coordinates": {
+        "lat": 10.8205,
+        "lng": 76.2411
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-2",
+      "title": "Kerala Adventure & Cultural Excursion 2",
+      "destinationId": "dest-kerala",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 79,
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2471
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-3",
+      "title": "Kerala Adventure & Cultural Excursion 3",
+      "destinationId": "dest-kerala",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 93,
+      "coordinates": {
+        "lat": 10.8325,
+        "lng": 76.2531
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-4",
+      "title": "Kerala Adventure & Cultural Excursion 4",
+      "destinationId": "dest-kerala",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 107,
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2591
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-5",
+      "title": "Kerala Adventure & Cultural Excursion 5",
+      "destinationId": "dest-kerala",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 121,
+      "coordinates": {
+        "lat": 10.8445,
+        "lng": 76.2651
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-6",
+      "title": "Kerala Adventure & Cultural Excursion 6",
+      "destinationId": "dest-kerala",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 3100,
+      "rating": 4.8,
+      "reviewCount": 135,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-7",
+      "title": "Kerala Adventure & Cultural Excursion 7",
+      "destinationId": "dest-kerala",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 149,
+      "coordinates": {
+        "lat": 10.8565,
+        "lng": 76.2771
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-8",
+      "title": "Kerala Adventure & Cultural Excursion 8",
+      "destinationId": "dest-kerala",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 163,
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2831
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-9",
+      "title": "Kerala Adventure & Cultural Excursion 9",
+      "destinationId": "dest-kerala",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 177,
+      "coordinates": {
+        "lat": 10.8685,
+        "lng": 76.2891
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-10",
+      "title": "Kerala Adventure & Cultural Excursion 10",
+      "destinationId": "dest-kerala",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 191,
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2951
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-11",
+      "title": "Kerala Adventure & Cultural Excursion 11",
+      "destinationId": "dest-kerala",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 205,
+      "coordinates": {
+        "lat": 10.8205,
+        "lng": 76.2411
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-12",
+      "title": "Kerala Adventure & Cultural Excursion 12",
+      "destinationId": "dest-kerala",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 3100,
+      "rating": 4.8,
+      "reviewCount": 219,
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2471
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-13",
+      "title": "Kerala Adventure & Cultural Excursion 13",
+      "destinationId": "dest-kerala",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 233,
+      "coordinates": {
+        "lat": 10.8325,
+        "lng": 76.2531
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-14",
+      "title": "Kerala Adventure & Cultural Excursion 14",
+      "destinationId": "dest-kerala",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 247,
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2591
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-15",
+      "title": "Kerala Adventure & Cultural Excursion 15",
+      "destinationId": "dest-kerala",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 261,
+      "coordinates": {
+        "lat": 10.8445,
+        "lng": 76.2651
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-16",
+      "title": "Kerala Adventure & Cultural Excursion 16",
+      "destinationId": "dest-kerala",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 275,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-17",
+      "title": "Kerala Adventure & Cultural Excursion 17",
+      "destinationId": "dest-kerala",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 289,
+      "coordinates": {
+        "lat": 10.8565,
+        "lng": 76.2771
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-18",
+      "title": "Kerala Adventure & Cultural Excursion 18",
+      "destinationId": "dest-kerala",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 3100,
+      "rating": 4.8,
+      "reviewCount": 303,
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2831
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-19",
+      "title": "Kerala Adventure & Cultural Excursion 19",
+      "destinationId": "dest-kerala",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 317,
+      "coordinates": {
+        "lat": 10.8685,
+        "lng": 76.2891
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-20",
+      "title": "Kerala Adventure & Cultural Excursion 20",
+      "destinationId": "dest-kerala",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 331,
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2951
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-21",
+      "title": "Kerala Adventure & Cultural Excursion 21",
+      "destinationId": "dest-kerala",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 345,
+      "coordinates": {
+        "lat": 10.8205,
+        "lng": 76.2411
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-22",
+      "title": "Kerala Adventure & Cultural Excursion 22",
+      "destinationId": "dest-kerala",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 359,
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2471
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-23",
+      "title": "Kerala Adventure & Cultural Excursion 23",
+      "destinationId": "dest-kerala",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 373,
+      "coordinates": {
+        "lat": 10.8325,
+        "lng": 76.2531
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-24",
+      "title": "Kerala Adventure & Cultural Excursion 24",
+      "destinationId": "dest-kerala",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 3100,
+      "rating": 4.8,
+      "reviewCount": 387,
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2591
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-25",
+      "title": "Kerala Adventure & Cultural Excursion 25",
+      "destinationId": "dest-kerala",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 401,
+      "coordinates": {
+        "lat": 10.8445,
+        "lng": 76.2651
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-26",
+      "title": "Kerala Adventure & Cultural Excursion 26",
+      "destinationId": "dest-kerala",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 415,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-27",
+      "title": "Kerala Adventure & Cultural Excursion 27",
+      "destinationId": "dest-kerala",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 429,
+      "coordinates": {
+        "lat": 10.8565,
+        "lng": 76.2771
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-28",
+      "title": "Kerala Adventure & Cultural Excursion 28",
+      "destinationId": "dest-kerala",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 443,
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2831
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-29",
+      "title": "Kerala Adventure & Cultural Excursion 29",
+      "destinationId": "dest-kerala",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 457,
+      "coordinates": {
+        "lat": 10.8685,
+        "lng": 76.2891
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-30",
+      "title": "Kerala Adventure & Cultural Excursion 30",
+      "destinationId": "dest-kerala",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 3100,
+      "rating": 4.8,
+      "reviewCount": 471,
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2951
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-31",
+      "title": "Kerala Adventure & Cultural Excursion 31",
+      "destinationId": "dest-kerala",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 485,
+      "coordinates": {
+        "lat": 10.8205,
+        "lng": 76.2411
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-32",
+      "title": "Kerala Adventure & Cultural Excursion 32",
+      "destinationId": "dest-kerala",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 499,
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2471
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-33",
+      "title": "Kerala Adventure & Cultural Excursion 33",
+      "destinationId": "dest-kerala",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 513,
+      "coordinates": {
+        "lat": 10.8325,
+        "lng": 76.2531
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-34",
+      "title": "Kerala Adventure & Cultural Excursion 34",
+      "destinationId": "dest-kerala",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 527,
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2591
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-kerala-act-35",
+      "title": "Kerala Adventure & Cultural Excursion 35",
+      "destinationId": "dest-kerala",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 541,
+      "coordinates": {
+        "lat": 10.8445,
+        "lng": 76.2651
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    }
+  ]
+}
