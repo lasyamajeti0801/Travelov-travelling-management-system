@@ -1,0 +1,26 @@
+{
+  "circuit": "Island & Southern Circuit",
+  "ferries": [
+    {
+      "route": "Port Blair to Havelock (Swaraj Dweep)",
+      "operator": "Makruzz",
+      "durationMin": 90,
+      "fareInr": 1450,
+      "frequencyDaily": 4
+    },
+    {
+      "route": "Havelock to Neil Island (Shaheed Dweep)",
+      "operator": "Green Ocean",
+      "durationMin": 60,
+      "fareInr": 1200,
+      "frequencyDaily": 3
+    },
+    {
+      "route": "Neil Island to Port Blair",
+      "operator": "Makruzz",
+      "durationMin": 75,
+      "fareInr": 1350,
+      "frequencyDaily": 3
+    }
+  ]
+}
