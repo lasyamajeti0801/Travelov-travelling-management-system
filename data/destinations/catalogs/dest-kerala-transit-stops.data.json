@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-kerala",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-kerala-stop-1",
+      "name": "Kerala Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2511
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-kerala-stop-2",
+      "name": "Kerala Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8355,
+        "lng": 76.2561
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-kerala-stop-3",
+      "name": "Kerala Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8405,
+        "lng": 76.2611
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-kerala-stop-4",
+      "name": "Kerala Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8455,
+        "lng": 76.2661
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-kerala-stop-5",
+      "name": "Kerala Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-kerala-stop-6",
+      "name": "Kerala Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8555,
+        "lng": 76.2761
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-kerala-stop-7",
+      "name": "Kerala Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8605,
+        "lng": 76.2811
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-kerala-stop-8",
+      "name": "Kerala Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8655,
+        "lng": 76.2861
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-kerala-stop-9",
+      "name": "Kerala Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2511
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-kerala-stop-10",
+      "name": "Kerala Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8355,
+        "lng": 76.2561
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-kerala-stop-11",
+      "name": "Kerala Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8405,
+        "lng": 76.2611
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-kerala-stop-12",
+      "name": "Kerala Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8455,
+        "lng": 76.2661
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-kerala-stop-13",
+      "name": "Kerala Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-kerala-stop-14",
+      "name": "Kerala Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8555,
+        "lng": 76.2761
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-kerala-stop-15",
+      "name": "Kerala Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8605,
+        "lng": 76.2811
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-kerala-stop-16",
+      "name": "Kerala Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8655,
+        "lng": 76.2861
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-kerala-stop-17",
+      "name": "Kerala Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2511
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-kerala-stop-18",
+      "name": "Kerala Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8355,
+        "lng": 76.2561
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-kerala-stop-19",
+      "name": "Kerala Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8405,
+        "lng": 76.2611
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-kerala-stop-20",
+      "name": "Kerala Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8455,
+        "lng": 76.2661
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-kerala-stop-21",
+      "name": "Kerala Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-kerala-stop-22",
+      "name": "Kerala Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8555,
+        "lng": 76.2761
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-kerala-stop-23",
+      "name": "Kerala Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8605,
+        "lng": 76.2811
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-kerala-stop-24",
+      "name": "Kerala Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8655,
+        "lng": 76.2861
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-kerala-stop-25",
+      "name": "Kerala Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2511
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-kerala-stop-26",
+      "name": "Kerala Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8355,
+        "lng": 76.2561
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-kerala-stop-27",
+      "name": "Kerala Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8405,
+        "lng": 76.2611
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-kerala-stop-28",
+      "name": "Kerala Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8455,
+        "lng": 76.2661
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-kerala-stop-29",
+      "name": "Kerala Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-kerala-stop-30",
+      "name": "Kerala Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-kerala",
+      "coordinates": {
+        "lat": 10.8555,
+        "lng": 76.2761
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}

@@ -1,0 +1,2280 @@
+{
+  "destinationId": "dest-kerala",
+  "totalTrailNodes": 120,
+  "totalTrailEdges": 119,
+  "trailNodes": [
+    {
+      "id": "dest-kerala-trail-node-1",
+      "name": "Kerala Trail Landmark 1",
+      "coordinates": {
+        "lat": 10.8225,
+        "lng": 76.2551
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-2",
+      "name": "Kerala Trail Landmark 2",
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2551
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-3",
+      "name": "Kerala Trail Landmark 3",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2551
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-4",
+      "name": "Kerala Trail Landmark 4",
+      "coordinates": {
+        "lat": 10.8345,
+        "lng": 76.2551
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-5",
+      "name": "Kerala Trail Landmark 5",
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2551
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-6",
+      "name": "Kerala Trail Landmark 6",
+      "coordinates": {
+        "lat": 10.8425,
+        "lng": 76.2551
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-7",
+      "name": "Kerala Trail Landmark 7",
+      "coordinates": {
+        "lat": 10.8465,
+        "lng": 76.2551
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-8",
+      "name": "Kerala Trail Landmark 8",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2551
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-9",
+      "name": "Kerala Trail Landmark 9",
+      "coordinates": {
+        "lat": 10.8545,
+        "lng": 76.2551
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-10",
+      "name": "Kerala Trail Landmark 10",
+      "coordinates": {
+        "lat": 10.8585,
+        "lng": 76.2551
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-11",
+      "name": "Kerala Trail Landmark 11",
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2551
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-12",
+      "name": "Kerala Trail Landmark 12",
+      "coordinates": {
+        "lat": 10.8665,
+        "lng": 76.2551
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-13",
+      "name": "Kerala Trail Landmark 13",
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2551
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-14",
+      "name": "Kerala Trail Landmark 14",
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2551
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-15",
+      "name": "Kerala Trail Landmark 15",
+      "coordinates": {
+        "lat": 10.8785,
+        "lng": 76.2551
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-16",
+      "name": "Kerala Trail Landmark 16",
+      "coordinates": {
+        "lat": 10.8225,
+        "lng": 76.2591
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-17",
+      "name": "Kerala Trail Landmark 17",
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2591
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-18",
+      "name": "Kerala Trail Landmark 18",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2591
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-19",
+      "name": "Kerala Trail Landmark 19",
+      "coordinates": {
+        "lat": 10.8345,
+        "lng": 76.2591
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-20",
+      "name": "Kerala Trail Landmark 20",
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2591
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-21",
+      "name": "Kerala Trail Landmark 21",
+      "coordinates": {
+        "lat": 10.8425,
+        "lng": 76.2591
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-22",
+      "name": "Kerala Trail Landmark 22",
+      "coordinates": {
+        "lat": 10.8465,
+        "lng": 76.2591
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-23",
+      "name": "Kerala Trail Landmark 23",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2591
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-24",
+      "name": "Kerala Trail Landmark 24",
+      "coordinates": {
+        "lat": 10.8545,
+        "lng": 76.2591
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-25",
+      "name": "Kerala Trail Landmark 25",
+      "coordinates": {
+        "lat": 10.8585,
+        "lng": 76.2591
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-26",
+      "name": "Kerala Trail Landmark 26",
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2591
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-27",
+      "name": "Kerala Trail Landmark 27",
+      "coordinates": {
+        "lat": 10.8665,
+        "lng": 76.2591
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-28",
+      "name": "Kerala Trail Landmark 28",
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2591
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-29",
+      "name": "Kerala Trail Landmark 29",
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2591
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-30",
+      "name": "Kerala Trail Landmark 30",
+      "coordinates": {
+        "lat": 10.8785,
+        "lng": 76.2591
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-31",
+      "name": "Kerala Trail Landmark 31",
+      "coordinates": {
+        "lat": 10.8225,
+        "lng": 76.2631
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-32",
+      "name": "Kerala Trail Landmark 32",
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2631
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-33",
+      "name": "Kerala Trail Landmark 33",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2631
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-34",
+      "name": "Kerala Trail Landmark 34",
+      "coordinates": {
+        "lat": 10.8345,
+        "lng": 76.2631
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-35",
+      "name": "Kerala Trail Landmark 35",
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2631
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-36",
+      "name": "Kerala Trail Landmark 36",
+      "coordinates": {
+        "lat": 10.8425,
+        "lng": 76.2631
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-37",
+      "name": "Kerala Trail Landmark 37",
+      "coordinates": {
+        "lat": 10.8465,
+        "lng": 76.2631
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-38",
+      "name": "Kerala Trail Landmark 38",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2631
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-39",
+      "name": "Kerala Trail Landmark 39",
+      "coordinates": {
+        "lat": 10.8545,
+        "lng": 76.2631
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-40",
+      "name": "Kerala Trail Landmark 40",
+      "coordinates": {
+        "lat": 10.8585,
+        "lng": 76.2631
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-41",
+      "name": "Kerala Trail Landmark 41",
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2631
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-42",
+      "name": "Kerala Trail Landmark 42",
+      "coordinates": {
+        "lat": 10.8665,
+        "lng": 76.2631
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-43",
+      "name": "Kerala Trail Landmark 43",
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2631
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-44",
+      "name": "Kerala Trail Landmark 44",
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2631
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-45",
+      "name": "Kerala Trail Landmark 45",
+      "coordinates": {
+        "lat": 10.8785,
+        "lng": 76.2631
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-46",
+      "name": "Kerala Trail Landmark 46",
+      "coordinates": {
+        "lat": 10.8225,
+        "lng": 76.2671
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-47",
+      "name": "Kerala Trail Landmark 47",
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2671
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-48",
+      "name": "Kerala Trail Landmark 48",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2671
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-49",
+      "name": "Kerala Trail Landmark 49",
+      "coordinates": {
+        "lat": 10.8345,
+        "lng": 76.2671
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-50",
+      "name": "Kerala Trail Landmark 50",
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2671
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-51",
+      "name": "Kerala Trail Landmark 51",
+      "coordinates": {
+        "lat": 10.8425,
+        "lng": 76.2671
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-52",
+      "name": "Kerala Trail Landmark 52",
+      "coordinates": {
+        "lat": 10.8465,
+        "lng": 76.2671
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-53",
+      "name": "Kerala Trail Landmark 53",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2671
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-54",
+      "name": "Kerala Trail Landmark 54",
+      "coordinates": {
+        "lat": 10.8545,
+        "lng": 76.2671
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-55",
+      "name": "Kerala Trail Landmark 55",
+      "coordinates": {
+        "lat": 10.8585,
+        "lng": 76.2671
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-56",
+      "name": "Kerala Trail Landmark 56",
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2671
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-57",
+      "name": "Kerala Trail Landmark 57",
+      "coordinates": {
+        "lat": 10.8665,
+        "lng": 76.2671
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-58",
+      "name": "Kerala Trail Landmark 58",
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2671
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-59",
+      "name": "Kerala Trail Landmark 59",
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2671
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-60",
+      "name": "Kerala Trail Landmark 60",
+      "coordinates": {
+        "lat": 10.8785,
+        "lng": 76.2671
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-61",
+      "name": "Kerala Trail Landmark 61",
+      "coordinates": {
+        "lat": 10.8225,
+        "lng": 76.2711
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-62",
+      "name": "Kerala Trail Landmark 62",
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2711
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-63",
+      "name": "Kerala Trail Landmark 63",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2711
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-64",
+      "name": "Kerala Trail Landmark 64",
+      "coordinates": {
+        "lat": 10.8345,
+        "lng": 76.2711
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-65",
+      "name": "Kerala Trail Landmark 65",
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2711
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-66",
+      "name": "Kerala Trail Landmark 66",
+      "coordinates": {
+        "lat": 10.8425,
+        "lng": 76.2711
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-67",
+      "name": "Kerala Trail Landmark 67",
+      "coordinates": {
+        "lat": 10.8465,
+        "lng": 76.2711
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-68",
+      "name": "Kerala Trail Landmark 68",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-69",
+      "name": "Kerala Trail Landmark 69",
+      "coordinates": {
+        "lat": 10.8545,
+        "lng": 76.2711
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-70",
+      "name": "Kerala Trail Landmark 70",
+      "coordinates": {
+        "lat": 10.8585,
+        "lng": 76.2711
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-71",
+      "name": "Kerala Trail Landmark 71",
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2711
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-72",
+      "name": "Kerala Trail Landmark 72",
+      "coordinates": {
+        "lat": 10.8665,
+        "lng": 76.2711
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-73",
+      "name": "Kerala Trail Landmark 73",
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2711
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-74",
+      "name": "Kerala Trail Landmark 74",
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2711
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-75",
+      "name": "Kerala Trail Landmark 75",
+      "coordinates": {
+        "lat": 10.8785,
+        "lng": 76.2711
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-76",
+      "name": "Kerala Trail Landmark 76",
+      "coordinates": {
+        "lat": 10.8225,
+        "lng": 76.2751
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-77",
+      "name": "Kerala Trail Landmark 77",
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2751
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-78",
+      "name": "Kerala Trail Landmark 78",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2751
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-79",
+      "name": "Kerala Trail Landmark 79",
+      "coordinates": {
+        "lat": 10.8345,
+        "lng": 76.2751
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-80",
+      "name": "Kerala Trail Landmark 80",
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2751
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-81",
+      "name": "Kerala Trail Landmark 81",
+      "coordinates": {
+        "lat": 10.8425,
+        "lng": 76.2751
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-82",
+      "name": "Kerala Trail Landmark 82",
+      "coordinates": {
+        "lat": 10.8465,
+        "lng": 76.2751
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-83",
+      "name": "Kerala Trail Landmark 83",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2751
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-84",
+      "name": "Kerala Trail Landmark 84",
+      "coordinates": {
+        "lat": 10.8545,
+        "lng": 76.2751
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-85",
+      "name": "Kerala Trail Landmark 85",
+      "coordinates": {
+        "lat": 10.8585,
+        "lng": 76.2751
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-86",
+      "name": "Kerala Trail Landmark 86",
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2751
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-87",
+      "name": "Kerala Trail Landmark 87",
+      "coordinates": {
+        "lat": 10.8665,
+        "lng": 76.2751
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-88",
+      "name": "Kerala Trail Landmark 88",
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2751
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-89",
+      "name": "Kerala Trail Landmark 89",
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2751
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-90",
+      "name": "Kerala Trail Landmark 90",
+      "coordinates": {
+        "lat": 10.8785,
+        "lng": 76.2751
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-91",
+      "name": "Kerala Trail Landmark 91",
+      "coordinates": {
+        "lat": 10.8225,
+        "lng": 76.2791
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-92",
+      "name": "Kerala Trail Landmark 92",
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2791
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-93",
+      "name": "Kerala Trail Landmark 93",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2791
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-94",
+      "name": "Kerala Trail Landmark 94",
+      "coordinates": {
+        "lat": 10.8345,
+        "lng": 76.2791
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-95",
+      "name": "Kerala Trail Landmark 95",
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2791
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-96",
+      "name": "Kerala Trail Landmark 96",
+      "coordinates": {
+        "lat": 10.8425,
+        "lng": 76.2791
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-97",
+      "name": "Kerala Trail Landmark 97",
+      "coordinates": {
+        "lat": 10.8465,
+        "lng": 76.2791
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-98",
+      "name": "Kerala Trail Landmark 98",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2791
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-99",
+      "name": "Kerala Trail Landmark 99",
+      "coordinates": {
+        "lat": 10.8545,
+        "lng": 76.2791
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-100",
+      "name": "Kerala Trail Landmark 100",
+      "coordinates": {
+        "lat": 10.8585,
+        "lng": 76.2791
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-101",
+      "name": "Kerala Trail Landmark 101",
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2791
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-102",
+      "name": "Kerala Trail Landmark 102",
+      "coordinates": {
+        "lat": 10.8665,
+        "lng": 76.2791
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-103",
+      "name": "Kerala Trail Landmark 103",
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2791
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-104",
+      "name": "Kerala Trail Landmark 104",
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2791
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-105",
+      "name": "Kerala Trail Landmark 105",
+      "coordinates": {
+        "lat": 10.8785,
+        "lng": 76.2791
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-106",
+      "name": "Kerala Trail Landmark 106",
+      "coordinates": {
+        "lat": 10.8225,
+        "lng": 76.2831
+      },
+      "elevationMeters": 80,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-107",
+      "name": "Kerala Trail Landmark 107",
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2831
+      },
+      "elevationMeters": 90,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-108",
+      "name": "Kerala Trail Landmark 108",
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2831
+      },
+      "elevationMeters": 100,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-109",
+      "name": "Kerala Trail Landmark 109",
+      "coordinates": {
+        "lat": 10.8345,
+        "lng": 76.2831
+      },
+      "elevationMeters": 110,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-110",
+      "name": "Kerala Trail Landmark 110",
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2831
+      },
+      "elevationMeters": 120,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-111",
+      "name": "Kerala Trail Landmark 111",
+      "coordinates": {
+        "lat": 10.8425,
+        "lng": 76.2831
+      },
+      "elevationMeters": 130,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-112",
+      "name": "Kerala Trail Landmark 112",
+      "coordinates": {
+        "lat": 10.8465,
+        "lng": 76.2831
+      },
+      "elevationMeters": 140,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-113",
+      "name": "Kerala Trail Landmark 113",
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2831
+      },
+      "elevationMeters": 150,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-114",
+      "name": "Kerala Trail Landmark 114",
+      "coordinates": {
+        "lat": 10.8545,
+        "lng": 76.2831
+      },
+      "elevationMeters": 160,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-115",
+      "name": "Kerala Trail Landmark 115",
+      "coordinates": {
+        "lat": 10.8585,
+        "lng": 76.2831
+      },
+      "elevationMeters": 170,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-116",
+      "name": "Kerala Trail Landmark 116",
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2831
+      },
+      "elevationMeters": 180,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-117",
+      "name": "Kerala Trail Landmark 117",
+      "coordinates": {
+        "lat": 10.8665,
+        "lng": 76.2831
+      },
+      "elevationMeters": 190,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-118",
+      "name": "Kerala Trail Landmark 118",
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2831
+      },
+      "elevationMeters": 200,
+      "shadeIndex": "MODERATE_OPEN"
+    },
+    {
+      "id": "dest-kerala-trail-node-119",
+      "name": "Kerala Trail Landmark 119",
+      "coordinates": {
+        "lat": 10.8745,
+        "lng": 76.2831
+      },
+      "elevationMeters": 210,
+      "shadeIndex": "HIGH_TREE_CANOPY"
+    },
+    {
+      "id": "dest-kerala-trail-node-120",
+      "name": "Kerala Trail Landmark 120",
+      "coordinates": {
+        "lat": 10.8785,
+        "lng": 76.2831
+      },
+      "elevationMeters": 220,
+      "shadeIndex": "MODERATE_OPEN"
+    }
+  ],
+  "trailEdges": [
+    {
+      "id": "dest-kerala-trail-edge-1",
+      "fromNode": "dest-kerala-trail-node-1",
+      "toNode": "dest-kerala-trail-node-2",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-2",
+      "fromNode": "dest-kerala-trail-node-2",
+      "toNode": "dest-kerala-trail-node-3",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-3",
+      "fromNode": "dest-kerala-trail-node-3",
+      "toNode": "dest-kerala-trail-node-4",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-4",
+      "fromNode": "dest-kerala-trail-node-4",
+      "toNode": "dest-kerala-trail-node-5",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-5",
+      "fromNode": "dest-kerala-trail-node-5",
+      "toNode": "dest-kerala-trail-node-6",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-6",
+      "fromNode": "dest-kerala-trail-node-6",
+      "toNode": "dest-kerala-trail-node-7",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-7",
+      "fromNode": "dest-kerala-trail-node-7",
+      "toNode": "dest-kerala-trail-node-8",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-8",
+      "fromNode": "dest-kerala-trail-node-8",
+      "toNode": "dest-kerala-trail-node-9",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-9",
+      "fromNode": "dest-kerala-trail-node-9",
+      "toNode": "dest-kerala-trail-node-10",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-10",
+      "fromNode": "dest-kerala-trail-node-10",
+      "toNode": "dest-kerala-trail-node-11",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-11",
+      "fromNode": "dest-kerala-trail-node-11",
+      "toNode": "dest-kerala-trail-node-12",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-12",
+      "fromNode": "dest-kerala-trail-node-12",
+      "toNode": "dest-kerala-trail-node-13",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-13",
+      "fromNode": "dest-kerala-trail-node-13",
+      "toNode": "dest-kerala-trail-node-14",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-14",
+      "fromNode": "dest-kerala-trail-node-14",
+      "toNode": "dest-kerala-trail-node-15",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-15",
+      "fromNode": "dest-kerala-trail-node-15",
+      "toNode": "dest-kerala-trail-node-16",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-16",
+      "fromNode": "dest-kerala-trail-node-16",
+      "toNode": "dest-kerala-trail-node-17",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-17",
+      "fromNode": "dest-kerala-trail-node-17",
+      "toNode": "dest-kerala-trail-node-18",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-18",
+      "fromNode": "dest-kerala-trail-node-18",
+      "toNode": "dest-kerala-trail-node-19",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-19",
+      "fromNode": "dest-kerala-trail-node-19",
+      "toNode": "dest-kerala-trail-node-20",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-20",
+      "fromNode": "dest-kerala-trail-node-20",
+      "toNode": "dest-kerala-trail-node-21",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-21",
+      "fromNode": "dest-kerala-trail-node-21",
+      "toNode": "dest-kerala-trail-node-22",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-22",
+      "fromNode": "dest-kerala-trail-node-22",
+      "toNode": "dest-kerala-trail-node-23",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-23",
+      "fromNode": "dest-kerala-trail-node-23",
+      "toNode": "dest-kerala-trail-node-24",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-24",
+      "fromNode": "dest-kerala-trail-node-24",
+      "toNode": "dest-kerala-trail-node-25",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-25",
+      "fromNode": "dest-kerala-trail-node-25",
+      "toNode": "dest-kerala-trail-node-26",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-26",
+      "fromNode": "dest-kerala-trail-node-26",
+      "toNode": "dest-kerala-trail-node-27",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-27",
+      "fromNode": "dest-kerala-trail-node-27",
+      "toNode": "dest-kerala-trail-node-28",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-28",
+      "fromNode": "dest-kerala-trail-node-28",
+      "toNode": "dest-kerala-trail-node-29",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-29",
+      "fromNode": "dest-kerala-trail-node-29",
+      "toNode": "dest-kerala-trail-node-30",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-30",
+      "fromNode": "dest-kerala-trail-node-30",
+      "toNode": "dest-kerala-trail-node-31",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-31",
+      "fromNode": "dest-kerala-trail-node-31",
+      "toNode": "dest-kerala-trail-node-32",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-32",
+      "fromNode": "dest-kerala-trail-node-32",
+      "toNode": "dest-kerala-trail-node-33",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-33",
+      "fromNode": "dest-kerala-trail-node-33",
+      "toNode": "dest-kerala-trail-node-34",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-34",
+      "fromNode": "dest-kerala-trail-node-34",
+      "toNode": "dest-kerala-trail-node-35",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-35",
+      "fromNode": "dest-kerala-trail-node-35",
+      "toNode": "dest-kerala-trail-node-36",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-36",
+      "fromNode": "dest-kerala-trail-node-36",
+      "toNode": "dest-kerala-trail-node-37",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-37",
+      "fromNode": "dest-kerala-trail-node-37",
+      "toNode": "dest-kerala-trail-node-38",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-38",
+      "fromNode": "dest-kerala-trail-node-38",
+      "toNode": "dest-kerala-trail-node-39",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-39",
+      "fromNode": "dest-kerala-trail-node-39",
+      "toNode": "dest-kerala-trail-node-40",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-40",
+      "fromNode": "dest-kerala-trail-node-40",
+      "toNode": "dest-kerala-trail-node-41",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-41",
+      "fromNode": "dest-kerala-trail-node-41",
+      "toNode": "dest-kerala-trail-node-42",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-42",
+      "fromNode": "dest-kerala-trail-node-42",
+      "toNode": "dest-kerala-trail-node-43",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-43",
+      "fromNode": "dest-kerala-trail-node-43",
+      "toNode": "dest-kerala-trail-node-44",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-44",
+      "fromNode": "dest-kerala-trail-node-44",
+      "toNode": "dest-kerala-trail-node-45",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-45",
+      "fromNode": "dest-kerala-trail-node-45",
+      "toNode": "dest-kerala-trail-node-46",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-46",
+      "fromNode": "dest-kerala-trail-node-46",
+      "toNode": "dest-kerala-trail-node-47",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-47",
+      "fromNode": "dest-kerala-trail-node-47",
+      "toNode": "dest-kerala-trail-node-48",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-48",
+      "fromNode": "dest-kerala-trail-node-48",
+      "toNode": "dest-kerala-trail-node-49",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-49",
+      "fromNode": "dest-kerala-trail-node-49",
+      "toNode": "dest-kerala-trail-node-50",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-50",
+      "fromNode": "dest-kerala-trail-node-50",
+      "toNode": "dest-kerala-trail-node-51",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-51",
+      "fromNode": "dest-kerala-trail-node-51",
+      "toNode": "dest-kerala-trail-node-52",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-52",
+      "fromNode": "dest-kerala-trail-node-52",
+      "toNode": "dest-kerala-trail-node-53",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-53",
+      "fromNode": "dest-kerala-trail-node-53",
+      "toNode": "dest-kerala-trail-node-54",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-54",
+      "fromNode": "dest-kerala-trail-node-54",
+      "toNode": "dest-kerala-trail-node-55",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-55",
+      "fromNode": "dest-kerala-trail-node-55",
+      "toNode": "dest-kerala-trail-node-56",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-56",
+      "fromNode": "dest-kerala-trail-node-56",
+      "toNode": "dest-kerala-trail-node-57",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-57",
+      "fromNode": "dest-kerala-trail-node-57",
+      "toNode": "dest-kerala-trail-node-58",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-58",
+      "fromNode": "dest-kerala-trail-node-58",
+      "toNode": "dest-kerala-trail-node-59",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-59",
+      "fromNode": "dest-kerala-trail-node-59",
+      "toNode": "dest-kerala-trail-node-60",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-60",
+      "fromNode": "dest-kerala-trail-node-60",
+      "toNode": "dest-kerala-trail-node-61",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-61",
+      "fromNode": "dest-kerala-trail-node-61",
+      "toNode": "dest-kerala-trail-node-62",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-62",
+      "fromNode": "dest-kerala-trail-node-62",
+      "toNode": "dest-kerala-trail-node-63",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-63",
+      "fromNode": "dest-kerala-trail-node-63",
+      "toNode": "dest-kerala-trail-node-64",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-64",
+      "fromNode": "dest-kerala-trail-node-64",
+      "toNode": "dest-kerala-trail-node-65",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-65",
+      "fromNode": "dest-kerala-trail-node-65",
+      "toNode": "dest-kerala-trail-node-66",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-66",
+      "fromNode": "dest-kerala-trail-node-66",
+      "toNode": "dest-kerala-trail-node-67",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-67",
+      "fromNode": "dest-kerala-trail-node-67",
+      "toNode": "dest-kerala-trail-node-68",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-68",
+      "fromNode": "dest-kerala-trail-node-68",
+      "toNode": "dest-kerala-trail-node-69",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-69",
+      "fromNode": "dest-kerala-trail-node-69",
+      "toNode": "dest-kerala-trail-node-70",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-70",
+      "fromNode": "dest-kerala-trail-node-70",
+      "toNode": "dest-kerala-trail-node-71",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-71",
+      "fromNode": "dest-kerala-trail-node-71",
+      "toNode": "dest-kerala-trail-node-72",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-72",
+      "fromNode": "dest-kerala-trail-node-72",
+      "toNode": "dest-kerala-trail-node-73",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-73",
+      "fromNode": "dest-kerala-trail-node-73",
+      "toNode": "dest-kerala-trail-node-74",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-74",
+      "fromNode": "dest-kerala-trail-node-74",
+      "toNode": "dest-kerala-trail-node-75",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-75",
+      "fromNode": "dest-kerala-trail-node-75",
+      "toNode": "dest-kerala-trail-node-76",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-76",
+      "fromNode": "dest-kerala-trail-node-76",
+      "toNode": "dest-kerala-trail-node-77",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-77",
+      "fromNode": "dest-kerala-trail-node-77",
+      "toNode": "dest-kerala-trail-node-78",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-78",
+      "fromNode": "dest-kerala-trail-node-78",
+      "toNode": "dest-kerala-trail-node-79",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-79",
+      "fromNode": "dest-kerala-trail-node-79",
+      "toNode": "dest-kerala-trail-node-80",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-80",
+      "fromNode": "dest-kerala-trail-node-80",
+      "toNode": "dest-kerala-trail-node-81",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-81",
+      "fromNode": "dest-kerala-trail-node-81",
+      "toNode": "dest-kerala-trail-node-82",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-82",
+      "fromNode": "dest-kerala-trail-node-82",
+      "toNode": "dest-kerala-trail-node-83",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-83",
+      "fromNode": "dest-kerala-trail-node-83",
+      "toNode": "dest-kerala-trail-node-84",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-84",
+      "fromNode": "dest-kerala-trail-node-84",
+      "toNode": "dest-kerala-trail-node-85",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-85",
+      "fromNode": "dest-kerala-trail-node-85",
+      "toNode": "dest-kerala-trail-node-86",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-86",
+      "fromNode": "dest-kerala-trail-node-86",
+      "toNode": "dest-kerala-trail-node-87",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-87",
+      "fromNode": "dest-kerala-trail-node-87",
+      "toNode": "dest-kerala-trail-node-88",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-88",
+      "fromNode": "dest-kerala-trail-node-88",
+      "toNode": "dest-kerala-trail-node-89",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-89",
+      "fromNode": "dest-kerala-trail-node-89",
+      "toNode": "dest-kerala-trail-node-90",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-90",
+      "fromNode": "dest-kerala-trail-node-90",
+      "toNode": "dest-kerala-trail-node-91",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-91",
+      "fromNode": "dest-kerala-trail-node-91",
+      "toNode": "dest-kerala-trail-node-92",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-92",
+      "fromNode": "dest-kerala-trail-node-92",
+      "toNode": "dest-kerala-trail-node-93",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-93",
+      "fromNode": "dest-kerala-trail-node-93",
+      "toNode": "dest-kerala-trail-node-94",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-94",
+      "fromNode": "dest-kerala-trail-node-94",
+      "toNode": "dest-kerala-trail-node-95",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-95",
+      "fromNode": "dest-kerala-trail-node-95",
+      "toNode": "dest-kerala-trail-node-96",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-96",
+      "fromNode": "dest-kerala-trail-node-96",
+      "toNode": "dest-kerala-trail-node-97",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-97",
+      "fromNode": "dest-kerala-trail-node-97",
+      "toNode": "dest-kerala-trail-node-98",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-98",
+      "fromNode": "dest-kerala-trail-node-98",
+      "toNode": "dest-kerala-trail-node-99",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-99",
+      "fromNode": "dest-kerala-trail-node-99",
+      "toNode": "dest-kerala-trail-node-100",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-100",
+      "fromNode": "dest-kerala-trail-node-100",
+      "toNode": "dest-kerala-trail-node-101",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-101",
+      "fromNode": "dest-kerala-trail-node-101",
+      "toNode": "dest-kerala-trail-node-102",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-102",
+      "fromNode": "dest-kerala-trail-node-102",
+      "toNode": "dest-kerala-trail-node-103",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-103",
+      "fromNode": "dest-kerala-trail-node-103",
+      "toNode": "dest-kerala-trail-node-104",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-104",
+      "fromNode": "dest-kerala-trail-node-104",
+      "toNode": "dest-kerala-trail-node-105",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-105",
+      "fromNode": "dest-kerala-trail-node-105",
+      "toNode": "dest-kerala-trail-node-106",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-106",
+      "fromNode": "dest-kerala-trail-node-106",
+      "toNode": "dest-kerala-trail-node-107",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-107",
+      "fromNode": "dest-kerala-trail-node-107",
+      "toNode": "dest-kerala-trail-node-108",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-108",
+      "fromNode": "dest-kerala-trail-node-108",
+      "toNode": "dest-kerala-trail-node-109",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-109",
+      "fromNode": "dest-kerala-trail-node-109",
+      "toNode": "dest-kerala-trail-node-110",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-110",
+      "fromNode": "dest-kerala-trail-node-110",
+      "toNode": "dest-kerala-trail-node-111",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-111",
+      "fromNode": "dest-kerala-trail-node-111",
+      "toNode": "dest-kerala-trail-node-112",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-112",
+      "fromNode": "dest-kerala-trail-node-112",
+      "toNode": "dest-kerala-trail-node-113",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-113",
+      "fromNode": "dest-kerala-trail-node-113",
+      "toNode": "dest-kerala-trail-node-114",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-114",
+      "fromNode": "dest-kerala-trail-node-114",
+      "toNode": "dest-kerala-trail-node-115",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-115",
+      "fromNode": "dest-kerala-trail-node-115",
+      "toNode": "dest-kerala-trail-node-116",
+      "distanceMeters": 570,
+      "walkingDurationMinutes": 8,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-116",
+      "fromNode": "dest-kerala-trail-node-116",
+      "toNode": "dest-kerala-trail-node-117",
+      "distanceMeters": 250,
+      "walkingDurationMinutes": 3,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-117",
+      "fromNode": "dest-kerala-trail-node-117",
+      "toNode": "dest-kerala-trail-node-118",
+      "distanceMeters": 330,
+      "walkingDurationMinutes": 4,
+      "surface": "COMPACT_EARTH",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-118",
+      "fromNode": "dest-kerala-trail-node-118",
+      "toNode": "dest-kerala-trail-node-119",
+      "distanceMeters": 410,
+      "walkingDurationMinutes": 5,
+      "surface": "COBBLESTONE",
+      "scenicRating": 5
+    },
+    {
+      "id": "dest-kerala-trail-edge-119",
+      "fromNode": "dest-kerala-trail-node-119",
+      "toNode": "dest-kerala-trail-node-120",
+      "distanceMeters": 490,
+      "walkingDurationMinutes": 7,
+      "surface": "PAVED_FLAGSTONE",
+      "scenicRating": 5
+    }
+  ]
+}
