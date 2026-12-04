@@ -1,0 +1,3759 @@
+{
+  "circuit": "Goa Coastal Circuit",
+  "totalHotels": 50,
+  "totalDining": 50,
+  "hotels": [
+    {
+      "id": "goa-hotel-1",
+      "name": "Taj Fort Aguada Resort & Spa",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "LUXURY",
+      "rating": 4.2,
+      "reviewCount": 120,
+      "pricePerNightInr": 2500,
+      "coordinates": {
+        "lat": 15.2,
+        "lng": 73.75
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 2500,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 4200,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 7500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-2",
+      "name": "W Goa Vagator",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.3,
+      "reviewCount": 138,
+      "pricePerNightInr": 4700,
+      "coordinates": {
+        "lat": 15.225,
+        "lng": 73.768
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 4700,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 7000,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 12000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-3",
+      "name": "The Leela Goa Cavelossim",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "BUDGET",
+      "rating": 4.4,
+      "reviewCount": 156,
+      "pricePerNightInr": 6900,
+      "coordinates": {
+        "lat": 15.25,
+        "lng": 73.786
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 6900,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 9800,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 16500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-4",
+      "name": "ITC Grand Goa Resort",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "LUXURY",
+      "rating": 4.5,
+      "reviewCount": 174,
+      "pricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 15.274999999999999,
+        "lng": 73.804
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 9100,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 12600,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 21000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-5",
+      "name": "Alila Diwa Majorda",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.6,
+      "reviewCount": 192,
+      "pricePerNightInr": 11300,
+      "coordinates": {
+        "lat": 15.299999999999999,
+        "lng": 73.822
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 11300,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 15400,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 25500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-6",
+      "name": "Grand Hyatt Goa Bambolim",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "BUDGET",
+      "rating": 4.7,
+      "reviewCount": 210,
+      "pricePerNightInr": 2500,
+      "coordinates": {
+        "lat": 15.325,
+        "lng": 73.84
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 2500,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 4200,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 7500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-7",
+      "name": "Ahilya by the Sea Nerul",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "LUXURY",
+      "rating": 4.8,
+      "reviewCount": 228,
+      "pricePerNightInr": 4700,
+      "coordinates": {
+        "lat": 15.35,
+        "lng": 73.858
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 4700,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 7000,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 12000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-8",
+      "name": "Vivanta Goa Panaji",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.9,
+      "reviewCount": 246,
+      "pricePerNightInr": 6900,
+      "coordinates": {
+        "lat": 15.375,
+        "lng": 73.876
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 6900,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 9800,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 16500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-9",
+      "name": "Novotel Goa Candolim",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "BUDGET",
+      "rating": 4.2,
+      "reviewCount": 264,
+      "pricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 15.399999999999999,
+        "lng": 73.894
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 9100,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 12600,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 21000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-10",
+      "name": "Santana Beach Resort Candolim",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "LUXURY",
+      "rating": 4.3,
+      "reviewCount": 282,
+      "pricePerNightInr": 11300,
+      "coordinates": {
+        "lat": 15.424999999999999,
+        "lng": 73.912
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 11300,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 15400,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 25500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-11",
+      "name": "Casa Severina Calangute",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.4,
+      "reviewCount": 300,
+      "pricePerNightInr": 2500,
+      "coordinates": {
+        "lat": 15.45,
+        "lng": 73.93
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 2500,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 4200,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 7500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-12",
+      "name": "Prainha Resort By The Sea Dona Paula",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "BUDGET",
+      "rating": 4.5,
+      "reviewCount": 318,
+      "pricePerNightInr": 4700,
+      "coordinates": {
+        "lat": 15.475,
+        "lng": 73.948
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 4700,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 7000,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 12000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-13",
+      "name": "Marbela Beach Resort Morjim",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "LUXURY",
+      "rating": 4.6,
+      "reviewCount": 336,
+      "pricePerNightInr": 6900,
+      "coordinates": {
+        "lat": 15.5,
+        "lng": 73.966
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 6900,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 9800,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 16500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-14",
+      "name": "Riva Beach Resort Mandrem",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.7,
+      "reviewCount": 354,
+      "pricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 15.524999999999999,
+        "lng": 73.984
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 9100,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 12600,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 21000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-15",
+      "name": "Heritage Village Resort Arossim",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "BUDGET",
+      "rating": 4.8,
+      "reviewCount": 372,
+      "pricePerNightInr": 11300,
+      "coordinates": {
+        "lat": 15.549999999999999,
+        "lng": 74.002
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 11300,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 15400,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 25500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-16",
+      "name": "Kenilworth Resort & Spa Utorda",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "LUXURY",
+      "rating": 4.9,
+      "reviewCount": 390,
+      "pricePerNightInr": 2500,
+      "coordinates": {
+        "lat": 15.575,
+        "lng": 73.75
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 2500,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 4200,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 7500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-17",
+      "name": "Caravela Beach Resort Varca",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.2,
+      "reviewCount": 408,
+      "pricePerNightInr": 4700,
+      "coordinates": {
+        "lat": 15.6,
+        "lng": 73.768
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 4700,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 7000,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 12000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-18",
+      "name": "The Lalit Golf & Spa Resort Rajbaga",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "BUDGET",
+      "rating": 4.3,
+      "reviewCount": 426,
+      "pricePerNightInr": 6900,
+      "coordinates": {
+        "lat": 15.625,
+        "lng": 73.786
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 6900,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 9800,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 16500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-19",
+      "name": "Sobit Sarovar Portico Palolem",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "LUXURY",
+      "rating": 4.4,
+      "reviewCount": 444,
+      "pricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 15.649999999999999,
+        "lng": 73.804
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 9100,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 12600,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 21000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-20",
+      "name": "Ciaras Palm Resort Agonda",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.5,
+      "reviewCount": 462,
+      "pricePerNightInr": 11300,
+      "coordinates": {
+        "lat": 15.674999999999999,
+        "lng": 73.822
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 11300,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 15400,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 25500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-21",
+      "name": "Goa Coastal Haven Stay 21",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "BUDGET",
+      "rating": 4.6,
+      "reviewCount": 480,
+      "pricePerNightInr": 2500,
+      "coordinates": {
+        "lat": 15.2,
+        "lng": 73.84
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 2500,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 4200,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 7500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-22",
+      "name": "Goa Coastal Haven Stay 22",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "LUXURY",
+      "rating": 4.7,
+      "reviewCount": 498,
+      "pricePerNightInr": 4700,
+      "coordinates": {
+        "lat": 15.225,
+        "lng": 73.858
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 4700,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 7000,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 12000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-23",
+      "name": "Goa Coastal Haven Stay 23",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.8,
+      "reviewCount": 516,
+      "pricePerNightInr": 6900,
+      "coordinates": {
+        "lat": 15.25,
+        "lng": 73.876
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 6900,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 9800,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 16500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-24",
+      "name": "Goa Coastal Haven Stay 24",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "BUDGET",
+      "rating": 4.9,
+      "reviewCount": 534,
+      "pricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 15.274999999999999,
+        "lng": 73.894
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 9100,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 12600,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 21000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-25",
+      "name": "Goa Coastal Haven Stay 25",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "LUXURY",
+      "rating": 4.2,
+      "reviewCount": 552,
+      "pricePerNightInr": 11300,
+      "coordinates": {
+        "lat": 15.299999999999999,
+        "lng": 73.912
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 11300,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 15400,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 25500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-26",
+      "name": "Goa Coastal Haven Stay 26",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.3,
+      "reviewCount": 570,
+      "pricePerNightInr": 2500,
+      "coordinates": {
+        "lat": 15.325,
+        "lng": 73.93
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 2500,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 4200,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 7500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-27",
+      "name": "Goa Coastal Haven Stay 27",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "BUDGET",
+      "rating": 4.4,
+      "reviewCount": 588,
+      "pricePerNightInr": 4700,
+      "coordinates": {
+        "lat": 15.35,
+        "lng": 73.948
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 4700,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 7000,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 12000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-28",
+      "name": "Goa Coastal Haven Stay 28",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "LUXURY",
+      "rating": 4.5,
+      "reviewCount": 606,
+      "pricePerNightInr": 6900,
+      "coordinates": {
+        "lat": 15.375,
+        "lng": 73.966
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 6900,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 9800,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 16500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-29",
+      "name": "Goa Coastal Haven Stay 29",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.6,
+      "reviewCount": 624,
+      "pricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 15.399999999999999,
+        "lng": 73.984
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 9100,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 12600,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 21000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-30",
+      "name": "Goa Coastal Haven Stay 30",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "BUDGET",
+      "rating": 4.7,
+      "reviewCount": 642,
+      "pricePerNightInr": 11300,
+      "coordinates": {
+        "lat": 15.424999999999999,
+        "lng": 74.002
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 11300,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 15400,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 25500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-31",
+      "name": "Goa Coastal Haven Stay 31",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "LUXURY",
+      "rating": 4.8,
+      "reviewCount": 660,
+      "pricePerNightInr": 2500,
+      "coordinates": {
+        "lat": 15.45,
+        "lng": 73.75
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 2500,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 4200,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 7500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-32",
+      "name": "Goa Coastal Haven Stay 32",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.9,
+      "reviewCount": 678,
+      "pricePerNightInr": 4700,
+      "coordinates": {
+        "lat": 15.475,
+        "lng": 73.768
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 4700,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 7000,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 12000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-33",
+      "name": "Goa Coastal Haven Stay 33",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "BUDGET",
+      "rating": 4.2,
+      "reviewCount": 696,
+      "pricePerNightInr": 6900,
+      "coordinates": {
+        "lat": 15.5,
+        "lng": 73.786
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 6900,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 9800,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 16500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-34",
+      "name": "Goa Coastal Haven Stay 34",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "LUXURY",
+      "rating": 4.3,
+      "reviewCount": 714,
+      "pricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 15.524999999999999,
+        "lng": 73.804
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 9100,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 12600,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 21000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-35",
+      "name": "Goa Coastal Haven Stay 35",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.4,
+      "reviewCount": 732,
+      "pricePerNightInr": 11300,
+      "coordinates": {
+        "lat": 15.549999999999999,
+        "lng": 73.822
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 11300,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 15400,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 25500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-36",
+      "name": "Goa Coastal Haven Stay 36",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "BUDGET",
+      "rating": 4.5,
+      "reviewCount": 750,
+      "pricePerNightInr": 2500,
+      "coordinates": {
+        "lat": 15.575,
+        "lng": 73.84
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 2500,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 4200,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 7500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-37",
+      "name": "Goa Coastal Haven Stay 37",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "LUXURY",
+      "rating": 4.6,
+      "reviewCount": 768,
+      "pricePerNightInr": 4700,
+      "coordinates": {
+        "lat": 15.6,
+        "lng": 73.858
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 4700,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 7000,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 12000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-38",
+      "name": "Goa Coastal Haven Stay 38",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.7,
+      "reviewCount": 786,
+      "pricePerNightInr": 6900,
+      "coordinates": {
+        "lat": 15.625,
+        "lng": 73.876
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 6900,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 9800,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 16500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-39",
+      "name": "Goa Coastal Haven Stay 39",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "BUDGET",
+      "rating": 4.8,
+      "reviewCount": 804,
+      "pricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 15.649999999999999,
+        "lng": 73.894
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 9100,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 12600,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 21000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-40",
+      "name": "Goa Coastal Haven Stay 40",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "LUXURY",
+      "rating": 4.9,
+      "reviewCount": 822,
+      "pricePerNightInr": 11300,
+      "coordinates": {
+        "lat": 15.674999999999999,
+        "lng": 73.912
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 11300,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 15400,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 25500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-41",
+      "name": "Goa Coastal Haven Stay 41",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.2,
+      "reviewCount": 840,
+      "pricePerNightInr": 2500,
+      "coordinates": {
+        "lat": 15.2,
+        "lng": 73.93
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 2500,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 4200,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 7500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-42",
+      "name": "Goa Coastal Haven Stay 42",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "BUDGET",
+      "rating": 4.3,
+      "reviewCount": 858,
+      "pricePerNightInr": 4700,
+      "coordinates": {
+        "lat": 15.225,
+        "lng": 73.948
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 4700,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 7000,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 12000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-43",
+      "name": "Goa Coastal Haven Stay 43",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "LUXURY",
+      "rating": 4.4,
+      "reviewCount": 876,
+      "pricePerNightInr": 6900,
+      "coordinates": {
+        "lat": 15.25,
+        "lng": 73.966
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 6900,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 9800,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 16500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-44",
+      "name": "Goa Coastal Haven Stay 44",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.5,
+      "reviewCount": 894,
+      "pricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 15.274999999999999,
+        "lng": 73.984
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 9100,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 12600,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 21000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-45",
+      "name": "Goa Coastal Haven Stay 45",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "BUDGET",
+      "rating": 4.6,
+      "reviewCount": 912,
+      "pricePerNightInr": 11300,
+      "coordinates": {
+        "lat": 15.299999999999999,
+        "lng": 74.002
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 11300,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 15400,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 25500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-46",
+      "name": "Goa Coastal Haven Stay 46",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "LUXURY",
+      "rating": 4.7,
+      "reviewCount": 930,
+      "pricePerNightInr": 2500,
+      "coordinates": {
+        "lat": 15.325,
+        "lng": 73.75
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 2500,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 4200,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 7500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-47",
+      "name": "Goa Coastal Haven Stay 47",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.8,
+      "reviewCount": 948,
+      "pricePerNightInr": 4700,
+      "coordinates": {
+        "lat": 15.35,
+        "lng": 73.768
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 4700,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 7000,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 12000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-48",
+      "name": "Goa Coastal Haven Stay 48",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "BUDGET",
+      "rating": 4.9,
+      "reviewCount": 966,
+      "pricePerNightInr": 6900,
+      "coordinates": {
+        "lat": 15.375,
+        "lng": 73.786
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 6900,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 9800,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 16500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-49",
+      "name": "Goa Coastal Haven Stay 49",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "North Goa",
+      "tier": "LUXURY",
+      "rating": 4.2,
+      "reviewCount": 984,
+      "pricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 15.399999999999999,
+        "lng": 73.804
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 9100,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 12600,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 21000,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    },
+    {
+      "id": "goa-hotel-50",
+      "name": "Goa Coastal Haven Stay 50",
+      "destinationId": "dest-goa",
+      "destinationName": "Goa",
+      "subRegion": "South Goa",
+      "tier": "MID_RANGE",
+      "rating": 4.3,
+      "reviewCount": 1002,
+      "pricePerNightInr": 11300,
+      "coordinates": {
+        "lat": 15.424999999999999,
+        "lng": 73.822
+      },
+      "amenities": [
+        "SWIMMING_POOL",
+        "FREE_WIFI",
+        "BEACH_ACCESS",
+        "AIR_CONDITIONING",
+        "RESTAURANT",
+        "BAR",
+        "SPA",
+        "AIRPORT_SHUTTLE"
+      ],
+      "roomTypes": [
+        {
+          "type": "Standard Deluxe",
+          "basePrice": 11300,
+          "capacity": 2,
+          "bedType": "Queen Bed"
+        },
+        {
+          "type": "Sea View Suite",
+          "basePrice": 15400,
+          "capacity": 3,
+          "bedType": "King Bed"
+        },
+        {
+          "type": "Family Villa",
+          "basePrice": 25500,
+          "capacity": 5,
+          "bedType": "2 King Beds"
+        }
+      ],
+      "cancellationPolicy": "FREE_CANCELLATION_24H"
+    }
+  ],
+  "dining": [
+    {
+      "id": "goa-dine-1",
+      "name": "Fishermans Wharf Panaji",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 600,
+      "rating": 4,
+      "coordinates": {
+        "lat": 15.22,
+        "lng": 73.76
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-2",
+      "name": "Gunpowder Assagao",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1000,
+      "rating": 4.1,
+      "coordinates": {
+        "lat": 15.242,
+        "lng": 73.775
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-3",
+      "name": "Thalassa Siolim",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1400,
+      "rating": 4.2,
+      "coordinates": {
+        "lat": 15.264000000000001,
+        "lng": 73.79
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-4",
+      "name": "Martin's Corner Betalbatim",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1800,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 15.286000000000001,
+        "lng": 73.805
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-5",
+      "name": "Vinayak Family Restaurant Assagao",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 2200,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 15.308,
+        "lng": 73.82000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-6",
+      "name": "Curlies Beach Shack Anjuna",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 600,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 15.33,
+        "lng": 73.83500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-7",
+      "name": "Britto's Baga Beach",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1000,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 15.352,
+        "lng": 73.85000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-8",
+      "name": "Souza Lobo Calangute",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1400,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 15.374,
+        "lng": 73.86500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-9",
+      "name": "Mum's Kitchen Miramar",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1800,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 15.396,
+        "lng": 73.88000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-10",
+      "name": "Pousada By The Beach Calangute",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 2200,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 15.418000000000001,
+        "lng": 73.89500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-11",
+      "name": "Zeebop by the Sea Utorda",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 600,
+      "rating": 4,
+      "coordinates": {
+        "lat": 15.440000000000001,
+        "lng": 73.91000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-12",
+      "name": "Dropadi Palolem Beach",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1000,
+      "rating": 4.1,
+      "coordinates": {
+        "lat": 15.462,
+        "lng": 73.92500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-13",
+      "name": "Goa Coastal Shack 13",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1400,
+      "rating": 4.2,
+      "coordinates": {
+        "lat": 15.484,
+        "lng": 73.94000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-14",
+      "name": "Goa Coastal Shack 14",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1800,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 15.506,
+        "lng": 73.955
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-15",
+      "name": "Goa Coastal Shack 15",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 2200,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 15.528,
+        "lng": 73.76
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-16",
+      "name": "Goa Coastal Shack 16",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 600,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 15.55,
+        "lng": 73.775
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-17",
+      "name": "Goa Coastal Shack 17",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1000,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 15.572000000000001,
+        "lng": 73.79
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-18",
+      "name": "Goa Coastal Shack 18",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1400,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 15.594000000000001,
+        "lng": 73.805
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-19",
+      "name": "Goa Coastal Shack 19",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1800,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 15.22,
+        "lng": 73.82000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-20",
+      "name": "Goa Coastal Shack 20",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 2200,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 15.242,
+        "lng": 73.83500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-21",
+      "name": "Goa Coastal Shack 21",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 600,
+      "rating": 4,
+      "coordinates": {
+        "lat": 15.264000000000001,
+        "lng": 73.85000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-22",
+      "name": "Goa Coastal Shack 22",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1000,
+      "rating": 4.1,
+      "coordinates": {
+        "lat": 15.286000000000001,
+        "lng": 73.86500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-23",
+      "name": "Goa Coastal Shack 23",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1400,
+      "rating": 4.2,
+      "coordinates": {
+        "lat": 15.308,
+        "lng": 73.88000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-24",
+      "name": "Goa Coastal Shack 24",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1800,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 15.33,
+        "lng": 73.89500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-25",
+      "name": "Goa Coastal Shack 25",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 2200,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 15.352,
+        "lng": 73.91000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-26",
+      "name": "Goa Coastal Shack 26",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 600,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 15.374,
+        "lng": 73.92500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-27",
+      "name": "Goa Coastal Shack 27",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1000,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 15.396,
+        "lng": 73.94000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-28",
+      "name": "Goa Coastal Shack 28",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1400,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 15.418000000000001,
+        "lng": 73.955
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-29",
+      "name": "Goa Coastal Shack 29",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1800,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 15.440000000000001,
+        "lng": 73.76
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-30",
+      "name": "Goa Coastal Shack 30",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 2200,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 15.462,
+        "lng": 73.775
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-31",
+      "name": "Goa Coastal Shack 31",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 600,
+      "rating": 4,
+      "coordinates": {
+        "lat": 15.484,
+        "lng": 73.79
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-32",
+      "name": "Goa Coastal Shack 32",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1000,
+      "rating": 4.1,
+      "coordinates": {
+        "lat": 15.506,
+        "lng": 73.805
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-33",
+      "name": "Goa Coastal Shack 33",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1400,
+      "rating": 4.2,
+      "coordinates": {
+        "lat": 15.528,
+        "lng": 73.82000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-34",
+      "name": "Goa Coastal Shack 34",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1800,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 15.55,
+        "lng": 73.83500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-35",
+      "name": "Goa Coastal Shack 35",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 2200,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 15.572000000000001,
+        "lng": 73.85000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-36",
+      "name": "Goa Coastal Shack 36",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 600,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 15.594000000000001,
+        "lng": 73.86500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-37",
+      "name": "Goa Coastal Shack 37",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1000,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 15.22,
+        "lng": 73.88000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-38",
+      "name": "Goa Coastal Shack 38",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1400,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 15.242,
+        "lng": 73.89500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-39",
+      "name": "Goa Coastal Shack 39",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1800,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 15.264000000000001,
+        "lng": 73.91000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-40",
+      "name": "Goa Coastal Shack 40",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 2200,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 15.286000000000001,
+        "lng": 73.92500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-41",
+      "name": "Goa Coastal Shack 41",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 600,
+      "rating": 4,
+      "coordinates": {
+        "lat": 15.308,
+        "lng": 73.94000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-42",
+      "name": "Goa Coastal Shack 42",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1000,
+      "rating": 4.1,
+      "coordinates": {
+        "lat": 15.33,
+        "lng": 73.955
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-43",
+      "name": "Goa Coastal Shack 43",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1400,
+      "rating": 4.2,
+      "coordinates": {
+        "lat": 15.352,
+        "lng": 73.76
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-44",
+      "name": "Goa Coastal Shack 44",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1800,
+      "rating": 4.3,
+      "coordinates": {
+        "lat": 15.374,
+        "lng": 73.775
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-45",
+      "name": "Goa Coastal Shack 45",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 2200,
+      "rating": 4.4,
+      "coordinates": {
+        "lat": 15.396,
+        "lng": 73.79
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-46",
+      "name": "Goa Coastal Shack 46",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 600,
+      "rating": 4.5,
+      "coordinates": {
+        "lat": 15.418000000000001,
+        "lng": 73.805
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-47",
+      "name": "Goa Coastal Shack 47",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1000,
+      "rating": 4.6,
+      "coordinates": {
+        "lat": 15.440000000000001,
+        "lng": 73.82000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-48",
+      "name": "Goa Coastal Shack 48",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1400,
+      "rating": 4.7,
+      "coordinates": {
+        "lat": 15.462,
+        "lng": 73.83500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-49",
+      "name": "Goa Coastal Shack 49",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 1800,
+      "rating": 4.8,
+      "coordinates": {
+        "lat": 15.484,
+        "lng": 73.85000000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    },
+    {
+      "id": "goa-dine-50",
+      "name": "Goa Coastal Shack 50",
+      "destinationName": "Goa",
+      "cuisine": [
+        "GOAN_SEAFOOD",
+        "PORTUGUESE",
+        "CONTINENTAL",
+        "NORTH_INDIAN"
+      ],
+      "costForTwoInr": 2200,
+      "rating": 4.9,
+      "coordinates": {
+        "lat": 15.506,
+        "lng": 73.86500000000001
+      },
+      "dietaryTags": [
+        "NON_VEG",
+        "SEAFOOD",
+        "VEGETARIAN_FRIENDLY",
+        "GLUTEN_FREE_OPTIONS"
+      ],
+      "signatureDishes": [
+        "Goan Fish Curry Rice",
+        "Pork Vindaloo",
+        "Prawn Balchao",
+        "Bebinca Cake"
+      ]
+    }
+  ]
+}
