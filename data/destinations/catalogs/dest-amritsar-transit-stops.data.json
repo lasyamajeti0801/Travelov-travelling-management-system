@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-amritsar",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-amritsar-stop-1",
+      "name": "Amritsar Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.614,
+        "lng": 74.8523
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-amritsar-stop-2",
+      "name": "Amritsar Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.619,
+        "lng": 74.8573
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-amritsar-stop-3",
+      "name": "Amritsar Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.624,
+        "lng": 74.8623
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-amritsar-stop-4",
+      "name": "Amritsar Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.629,
+        "lng": 74.8673
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-amritsar-stop-5",
+      "name": "Amritsar Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.634,
+        "lng": 74.8723
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-amritsar-stop-6",
+      "name": "Amritsar Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.639,
+        "lng": 74.8773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-amritsar-stop-7",
+      "name": "Amritsar Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.644,
+        "lng": 74.8823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-amritsar-stop-8",
+      "name": "Amritsar Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.649,
+        "lng": 74.8873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-amritsar-stop-9",
+      "name": "Amritsar Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.614,
+        "lng": 74.8523
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-amritsar-stop-10",
+      "name": "Amritsar Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.619,
+        "lng": 74.8573
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-amritsar-stop-11",
+      "name": "Amritsar Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.624,
+        "lng": 74.8623
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-amritsar-stop-12",
+      "name": "Amritsar Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.629,
+        "lng": 74.8673
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-amritsar-stop-13",
+      "name": "Amritsar Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.634,
+        "lng": 74.8723
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-amritsar-stop-14",
+      "name": "Amritsar Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.639,
+        "lng": 74.8773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-amritsar-stop-15",
+      "name": "Amritsar Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.644,
+        "lng": 74.8823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-amritsar-stop-16",
+      "name": "Amritsar Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.649,
+        "lng": 74.8873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-amritsar-stop-17",
+      "name": "Amritsar Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.614,
+        "lng": 74.8523
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-amritsar-stop-18",
+      "name": "Amritsar Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.619,
+        "lng": 74.8573
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-amritsar-stop-19",
+      "name": "Amritsar Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.624,
+        "lng": 74.8623
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-amritsar-stop-20",
+      "name": "Amritsar Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.629,
+        "lng": 74.8673
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-amritsar-stop-21",
+      "name": "Amritsar Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.634,
+        "lng": 74.8723
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-amritsar-stop-22",
+      "name": "Amritsar Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.639,
+        "lng": 74.8773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-amritsar-stop-23",
+      "name": "Amritsar Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.644,
+        "lng": 74.8823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-amritsar-stop-24",
+      "name": "Amritsar Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.649,
+        "lng": 74.8873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-amritsar-stop-25",
+      "name": "Amritsar Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.614,
+        "lng": 74.8523
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-amritsar-stop-26",
+      "name": "Amritsar Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.619,
+        "lng": 74.8573
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-amritsar-stop-27",
+      "name": "Amritsar Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.624,
+        "lng": 74.8623
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-amritsar-stop-28",
+      "name": "Amritsar Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.629,
+        "lng": 74.8673
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-amritsar-stop-29",
+      "name": "Amritsar Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.634,
+        "lng": 74.8723
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-amritsar-stop-30",
+      "name": "Amritsar Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-amritsar",
+      "coordinates": {
+        "lat": 31.639,
+        "lng": 74.8773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
