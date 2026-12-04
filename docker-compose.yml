@@ -1,0 +1,94 @@
+version: '3.8'
+
+services:
+  # ----------------------------------------------------------------------------
+  # PostgreSQL 16 Relational Database Engine (45+ Travelov Tables)
+  # ----------------------------------------------------------------------------
+  postgres:
+    image: postgres:16-alpine
+    container_name: travelov-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER:-travelov_admin}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-travelov_secure_password_2026}
+      POSTGRES_DB: ${DB_NAME:-travelov_db}
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./packages/database/src/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-travelov_admin} -d ${DB_NAME:-travelov_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ----------------------------------------------------------------------------
+  # Redis 7 In-Memory Cache & Ephemeral Key-Value Store
+  # ----------------------------------------------------------------------------
+  redis:
+    image: redis:7-alpine
+    container_name: travelov-redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes --requirepass ${REDIS_PASSWORD:-travelov_redis_secret_2026}
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD:-travelov_redis_secret_2026}", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ----------------------------------------------------------------------------
+  # Travelov Master Backend API Server & Gateway
+  # ----------------------------------------------------------------------------
+  backend:
+    build:
+      context: .
+      target: backend-runner
+    container_name: travelov-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      PORT: 4000
+      NODE_ENV: production
+      DATABASE_URL: postgres://${DB_USER:-travelov_admin}:${DB_PASSWORD:-travelov_secure_password_2026}@postgres:5432/${DB_NAME:-travelov_db}
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      REDIS_PASSWORD: ${REDIS_PASSWORD:-travelov_redis_secret_2026}
+      JWT_SECRET: ${JWT_SECRET:-travelov_jwt_super_secret_signing_key_production_2026}
+      JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:-travelov_refresh_token_secret_key_production_2026}
+      ALLOW_CORS_ORIGIN: "*"
+    ports:
+      - "4000:4000"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:4000/api/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  # ----------------------------------------------------------------------------
+  # Nginx Master Reverse Proxy & Gateway Router
+  # ----------------------------------------------------------------------------
+  nginx:
+    image: nginx:alpine
+    container_name: travelov-gateway
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+
+volumes:
+  postgres_data:
+    name: travelov_postgres_data
+  redis_data:
+    name: travelov_redis_data

@@ -17,7 +17,7 @@
     "dev:web": "npm run dev --workspace=apps/web",
     "dev:admin": "npm run dev --workspace=apps/admin",
     "dev:partner": "npm run dev --workspace=apps/partner",
-    "test": "node scripts/run-all-tests.js",
+    "test": "npx ts-node scripts/run-all-tests.js",
     "test:unit": "jest --testPathPattern=tests/unit",
     "test:integration": "jest --testPathPattern=tests/integration",
     "test:e2e": "jest --testPathPattern=tests/e2e",
