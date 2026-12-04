@@ -39,7 +39,7 @@ export class ResponseBuilder {
       error: {
         message,
         code,
-        ...(details && { details })
+        ...(details !== undefined ? { details } : {})
       },
       timestamp: new Date().toISOString()
     };

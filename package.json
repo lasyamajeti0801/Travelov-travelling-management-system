@@ -38,6 +38,10 @@
   "license": "UNLICENSED",
   "devDependencies": {
     "@types/node": "^20.11.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
     "typescript": "^5.3.3"
   }
 }

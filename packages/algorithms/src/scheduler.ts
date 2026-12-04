@@ -20,7 +20,7 @@ export interface DayScheduleSlot {
   endMinutes: number;
 }
 
-const DEFAULT_PERIOD_WINDOWS: Record<DayPeriod, { start: string; end: string }> = {
+export const DEFAULT_PERIOD_WINDOWS: Record<DayPeriod, { start: string; end: string }> = {
   [DayPeriod.MORNING]: { start: '08:30', end: '12:30' },
   [DayPeriod.AFTERNOON]: { start: '13:30', end: '17:00' },
   [DayPeriod.EVENING]: { start: '17:30', end: '20:30' },

@@ -1,8 +1,7 @@
-import { Itinerary, ItineraryItem, DayPlan, DayPeriod } from '@travelov/types';
-import { AddItineraryItemSchema, ReorderItineraryItemsSchema, LockItineraryItemSchema } from '@travelov/validation';
+import { Itinerary, ItineraryItem, DayPlan } from '@travelov/types';
+import { AddItineraryItemSchema } from '@travelov/validation';
 import { db } from '@travelov/database';
-import { generateUuid, calculateHaversineDistanceMeters, estimateTravelTimeMinutes } from '@travelov/utilities';
-import { NotFoundException } from '../common/http.exceptions';
+import { generateUuid } from '@travelov/utilities';
 import { TripService } from '../trips/trip.service';
 
 export class ItineraryService {

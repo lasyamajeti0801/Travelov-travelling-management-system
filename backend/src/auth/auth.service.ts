@@ -1,9 +1,9 @@
 import * as crypto from 'crypto';
-import { User, UserRole, AccountStatus, AuthResponse } from '@travelov/types';
+import { User, UserRole, AccountStatus, AuthResponse, AuthTokens } from '@travelov/types';
 import { RegisterUserSchema, LoginUserSchema } from '@travelov/validation';
 import { db, redis } from '@travelov/database';
 import { generateUuid, sha256 } from '@travelov/utilities';
-import { BadRequestException, UnauthorizedException, ConflictException } from '../common/http.exceptions';
+import { UnauthorizedException, ConflictException } from '../common/http.exceptions';
 import { JwtService } from '../security/jwt.service';
 import { AuditLoggerService } from '../security/audit-logger.service';
 

@@ -1,7 +1,6 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { Destination } from '@travelov/types';
-import { redis } from '@travelov/database';
 import { NotFoundException } from '../common/http.exceptions';
 
 export class DestinationService {
