@@ -5,3 +5,4 @@ export * from './itinerary.validation';
 export * from './booking.validation';
 export * from './expense.validation';
 export * from './ai.validation';
+export * from './social.validation';
