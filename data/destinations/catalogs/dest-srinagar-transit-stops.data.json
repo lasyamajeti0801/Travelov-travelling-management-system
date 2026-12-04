@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-srinagar",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-srinagar-stop-1",
+      "name": "Srinagar Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0637,
+        "lng": 74.7773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-srinagar-stop-2",
+      "name": "Srinagar Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0687,
+        "lng": 74.7823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-srinagar-stop-3",
+      "name": "Srinagar Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0737,
+        "lng": 74.7873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-srinagar-stop-4",
+      "name": "Srinagar Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0787,
+        "lng": 74.7923
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-srinagar-stop-5",
+      "name": "Srinagar Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0837,
+        "lng": 74.7973
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-srinagar-stop-6",
+      "name": "Srinagar Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0887,
+        "lng": 74.8023
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-srinagar-stop-7",
+      "name": "Srinagar Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0937,
+        "lng": 74.8073
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-srinagar-stop-8",
+      "name": "Srinagar Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0987,
+        "lng": 74.8123
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-srinagar-stop-9",
+      "name": "Srinagar Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0637,
+        "lng": 74.7773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-srinagar-stop-10",
+      "name": "Srinagar Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0687,
+        "lng": 74.7823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-srinagar-stop-11",
+      "name": "Srinagar Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0737,
+        "lng": 74.7873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-srinagar-stop-12",
+      "name": "Srinagar Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0787,
+        "lng": 74.7923
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-srinagar-stop-13",
+      "name": "Srinagar Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0837,
+        "lng": 74.7973
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-srinagar-stop-14",
+      "name": "Srinagar Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0887,
+        "lng": 74.8023
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-srinagar-stop-15",
+      "name": "Srinagar Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0937,
+        "lng": 74.8073
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-srinagar-stop-16",
+      "name": "Srinagar Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0987,
+        "lng": 74.8123
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-srinagar-stop-17",
+      "name": "Srinagar Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0637,
+        "lng": 74.7773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-srinagar-stop-18",
+      "name": "Srinagar Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0687,
+        "lng": 74.7823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-srinagar-stop-19",
+      "name": "Srinagar Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0737,
+        "lng": 74.7873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-srinagar-stop-20",
+      "name": "Srinagar Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0787,
+        "lng": 74.7923
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-srinagar-stop-21",
+      "name": "Srinagar Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0837,
+        "lng": 74.7973
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-srinagar-stop-22",
+      "name": "Srinagar Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0887,
+        "lng": 74.8023
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-srinagar-stop-23",
+      "name": "Srinagar Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0937,
+        "lng": 74.8073
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-srinagar-stop-24",
+      "name": "Srinagar Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0987,
+        "lng": 74.8123
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-srinagar-stop-25",
+      "name": "Srinagar Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0637,
+        "lng": 74.7773
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-srinagar-stop-26",
+      "name": "Srinagar Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0687,
+        "lng": 74.7823
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-srinagar-stop-27",
+      "name": "Srinagar Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0737,
+        "lng": 74.7873
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-srinagar-stop-28",
+      "name": "Srinagar Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0787,
+        "lng": 74.7923
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-srinagar-stop-29",
+      "name": "Srinagar Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0837,
+        "lng": 74.7973
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-srinagar-stop-30",
+      "name": "Srinagar Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-srinagar",
+      "coordinates": {
+        "lat": 34.0887,
+        "lng": 74.8023
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
