@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-ladakh",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-ladakh-stop-1",
+      "name": "Leh Ladakh Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1326,
+        "lng": 77.5571
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ladakh-stop-2",
+      "name": "Leh Ladakh Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1376,
+        "lng": 77.5621
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ladakh-stop-3",
+      "name": "Leh Ladakh Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1426,
+        "lng": 77.5671
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ladakh-stop-4",
+      "name": "Leh Ladakh Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1476,
+        "lng": 77.5721
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ladakh-stop-5",
+      "name": "Leh Ladakh Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1526,
+        "lng": 77.5771
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ladakh-stop-6",
+      "name": "Leh Ladakh Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1576,
+        "lng": 77.5821
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ladakh-stop-7",
+      "name": "Leh Ladakh Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1626,
+        "lng": 77.5871
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ladakh-stop-8",
+      "name": "Leh Ladakh Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1676,
+        "lng": 77.5921
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ladakh-stop-9",
+      "name": "Leh Ladakh Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1326,
+        "lng": 77.5571
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ladakh-stop-10",
+      "name": "Leh Ladakh Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1376,
+        "lng": 77.5621
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ladakh-stop-11",
+      "name": "Leh Ladakh Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1426,
+        "lng": 77.5671
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ladakh-stop-12",
+      "name": "Leh Ladakh Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1476,
+        "lng": 77.5721
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ladakh-stop-13",
+      "name": "Leh Ladakh Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1526,
+        "lng": 77.5771
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ladakh-stop-14",
+      "name": "Leh Ladakh Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1576,
+        "lng": 77.5821
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ladakh-stop-15",
+      "name": "Leh Ladakh Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1626,
+        "lng": 77.5871
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ladakh-stop-16",
+      "name": "Leh Ladakh Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1676,
+        "lng": 77.5921
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ladakh-stop-17",
+      "name": "Leh Ladakh Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1326,
+        "lng": 77.5571
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ladakh-stop-18",
+      "name": "Leh Ladakh Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1376,
+        "lng": 77.5621
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ladakh-stop-19",
+      "name": "Leh Ladakh Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1426,
+        "lng": 77.5671
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ladakh-stop-20",
+      "name": "Leh Ladakh Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1476,
+        "lng": 77.5721
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ladakh-stop-21",
+      "name": "Leh Ladakh Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1526,
+        "lng": 77.5771
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ladakh-stop-22",
+      "name": "Leh Ladakh Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1576,
+        "lng": 77.5821
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ladakh-stop-23",
+      "name": "Leh Ladakh Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1626,
+        "lng": 77.5871
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ladakh-stop-24",
+      "name": "Leh Ladakh Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1676,
+        "lng": 77.5921
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ladakh-stop-25",
+      "name": "Leh Ladakh Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1326,
+        "lng": 77.5571
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ladakh-stop-26",
+      "name": "Leh Ladakh Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1376,
+        "lng": 77.5621
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ladakh-stop-27",
+      "name": "Leh Ladakh Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1426,
+        "lng": 77.5671
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ladakh-stop-28",
+      "name": "Leh Ladakh Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1476,
+        "lng": 77.5721
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ladakh-stop-29",
+      "name": "Leh Ladakh Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1526,
+        "lng": 77.5771
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ladakh-stop-30",
+      "name": "Leh Ladakh Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ladakh",
+      "coordinates": {
+        "lat": 34.1576,
+        "lng": 77.5821
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
