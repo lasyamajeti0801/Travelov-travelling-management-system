@@ -1,0 +1,34 @@
+export enum NotificationType {
+  BOOKING_CONFIRMATION = 'BOOKING_CONFIRMATION',
+  BOOKING_CANCELLATION = 'BOOKING_CANCELLATION',
+  TRIP_INVITATION = 'TRIP_INVITATION',
+  TRIP_REMINDER = 'TRIP_REMINDER',
+  HOTEL_CHECKIN_REMINDER = 'HOTEL_CHECKIN_REMINDER',
+  TRANSIT_DEPARTURE_REMINDER = 'TRANSIT_DEPARTURE_REMINDER',
+  BUDGET_THRESHOLD_ALERT = 'BUDGET_THRESHOLD_ALERT',
+  ITINERARY_UPDATED = 'ITINERARY_UPDATED',
+  GROUP_POLL_CREATED = 'GROUP_POLL_CREATED',
+  NEW_CHAT_MESSAGE = 'NEW_CHAT_MESSAGE',
+  EXPENSE_ADDED = 'EXPENSE_ADDED',
+  PAYMENT_RECEIVED = 'PAYMENT_RECEIVED'
+}
+
+export enum NotificationChannel {
+  IN_APP = 'IN_APP',
+  SIMULATED_EMAIL = 'SIMULATED_EMAIL',
+  SIMULATED_SMS = 'SIMULATED_SMS',
+  SIMULATED_PUSH = 'SIMULATED_PUSH'
+}
+
+export interface Notification {
+  id: string;
+  userId: string;
+  type: NotificationType;
+  channel: NotificationChannel;
+  title: string;
+  message: string;
+  actionUrl?: string;
+  isRead: boolean;
+  metadata?: Record<string, unknown>;
+  createdAt: Date;
+}
