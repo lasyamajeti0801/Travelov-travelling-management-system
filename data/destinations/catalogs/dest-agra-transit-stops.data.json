@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-agra",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-agra-stop-1",
+      "name": "Agra Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1567,
+        "lng": 77.9881
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-agra-stop-2",
+      "name": "Agra Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1617,
+        "lng": 77.9931
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-agra-stop-3",
+      "name": "Agra Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1667,
+        "lng": 77.9981
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-agra-stop-4",
+      "name": "Agra Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1717,
+        "lng": 78.0031
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-agra-stop-5",
+      "name": "Agra Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1767,
+        "lng": 78.0081
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-agra-stop-6",
+      "name": "Agra Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1817,
+        "lng": 78.0131
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-agra-stop-7",
+      "name": "Agra Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1867,
+        "lng": 78.0181
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-agra-stop-8",
+      "name": "Agra Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1917,
+        "lng": 78.0231
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-agra-stop-9",
+      "name": "Agra Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1567,
+        "lng": 77.9881
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-agra-stop-10",
+      "name": "Agra Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1617,
+        "lng": 77.9931
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-agra-stop-11",
+      "name": "Agra Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1667,
+        "lng": 77.9981
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-agra-stop-12",
+      "name": "Agra Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1717,
+        "lng": 78.0031
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-agra-stop-13",
+      "name": "Agra Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1767,
+        "lng": 78.0081
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-agra-stop-14",
+      "name": "Agra Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1817,
+        "lng": 78.0131
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-agra-stop-15",
+      "name": "Agra Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1867,
+        "lng": 78.0181
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-agra-stop-16",
+      "name": "Agra Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1917,
+        "lng": 78.0231
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-agra-stop-17",
+      "name": "Agra Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1567,
+        "lng": 77.9881
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-agra-stop-18",
+      "name": "Agra Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1617,
+        "lng": 77.9931
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-agra-stop-19",
+      "name": "Agra Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1667,
+        "lng": 77.9981
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-agra-stop-20",
+      "name": "Agra Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1717,
+        "lng": 78.0031
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-agra-stop-21",
+      "name": "Agra Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1767,
+        "lng": 78.0081
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-agra-stop-22",
+      "name": "Agra Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1817,
+        "lng": 78.0131
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-agra-stop-23",
+      "name": "Agra Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1867,
+        "lng": 78.0181
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-agra-stop-24",
+      "name": "Agra Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1917,
+        "lng": 78.0231
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-agra-stop-25",
+      "name": "Agra Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1567,
+        "lng": 77.9881
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-agra-stop-26",
+      "name": "Agra Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1617,
+        "lng": 77.9931
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-agra-stop-27",
+      "name": "Agra Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1667,
+        "lng": 77.9981
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-agra-stop-28",
+      "name": "Agra Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1717,
+        "lng": 78.0031
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-agra-stop-29",
+      "name": "Agra Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1767,
+        "lng": 78.0081
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-agra-stop-30",
+      "name": "Agra Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-agra",
+      "coordinates": {
+        "lat": 27.1817,
+        "lng": 78.0131
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
