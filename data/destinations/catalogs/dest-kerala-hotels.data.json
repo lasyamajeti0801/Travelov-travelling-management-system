@@ -1,0 +1,2167 @@
+{
+  "destinationId": "dest-kerala",
+  "destinationName": "Kerala",
+  "totalHotels": 40,
+  "hotels": [
+    {
+      "id": "dest-kerala-hotel-1",
+      "name": "Royal Orchid Kerala 1",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.1,
+      "reviewCount": 95,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 10.8255,
+        "lng": 76.2461
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-2",
+      "name": "Grand Palace Kerala 2",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.2,
+      "reviewCount": 117,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2511
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-3",
+      "name": "Serene Palms Kerala 3",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.3,
+      "reviewCount": 139,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8355,
+        "lng": 76.2561
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-4",
+      "name": "Heritage Haveli Kerala 4",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.4,
+      "reviewCount": 161,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 10.8405,
+        "lng": 76.2611
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-5",
+      "name": "Lemon Tree Kerala 5",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.5,
+      "reviewCount": 183,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 10.8455,
+        "lng": 76.2661
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-6",
+      "name": "Radisson Blu Kerala 6",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.6,
+      "reviewCount": 205,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-7",
+      "name": "Vivanta Kerala 7",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.7,
+      "reviewCount": 227,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 10.8555,
+        "lng": 76.2761
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-8",
+      "name": "Ginger Kerala 8",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.8,
+      "reviewCount": 249,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 10.8605,
+        "lng": 76.2811
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-9",
+      "name": "Backpackers Den Kerala 9",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.1,
+      "reviewCount": 271,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8655,
+        "lng": 76.2861
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-10",
+      "name": "Luxury Vista Kerala 10",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.2,
+      "reviewCount": 293,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2911
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-11",
+      "name": "Royal Orchid Kerala 11",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.3,
+      "reviewCount": 315,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 10.8255,
+        "lng": 76.2461
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-12",
+      "name": "Grand Palace Kerala 12",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.4,
+      "reviewCount": 337,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2511
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-13",
+      "name": "Serene Palms Kerala 13",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.5,
+      "reviewCount": 359,
+      "basePricePerNightInr": 7900,
+      "coordinates": {
+        "lat": 10.8355,
+        "lng": 76.2561
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-14",
+      "name": "Heritage Haveli Kerala 14",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.6,
+      "reviewCount": 381,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 10.8405,
+        "lng": 76.2611
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-15",
+      "name": "Lemon Tree Kerala 15",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.7,
+      "reviewCount": 403,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8455,
+        "lng": 76.2661
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-16",
+      "name": "Radisson Blu Kerala 16",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.8,
+      "reviewCount": 425,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-17",
+      "name": "Vivanta Kerala 17",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.1,
+      "reviewCount": 447,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 10.8555,
+        "lng": 76.2761
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-18",
+      "name": "Ginger Kerala 18",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.2,
+      "reviewCount": 469,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8605,
+        "lng": 76.2811
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-19",
+      "name": "Backpackers Den Kerala 19",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.3,
+      "reviewCount": 491,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 10.8655,
+        "lng": 76.2861
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-20",
+      "name": "Luxury Vista Kerala 20",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.4,
+      "reviewCount": 513,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2911
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-21",
+      "name": "Royal Orchid Kerala 21",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.5,
+      "reviewCount": 535,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8255,
+        "lng": 76.2461
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-22",
+      "name": "Grand Palace Kerala 22",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.6,
+      "reviewCount": 557,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2511
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-23",
+      "name": "Serene Palms Kerala 23",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.7,
+      "reviewCount": 579,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 10.8355,
+        "lng": 76.2561
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-24",
+      "name": "Heritage Haveli Kerala 24",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.8,
+      "reviewCount": 601,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8405,
+        "lng": 76.2611
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-25",
+      "name": "Lemon Tree Kerala 25",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.1,
+      "reviewCount": 623,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 10.8455,
+        "lng": 76.2661
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-26",
+      "name": "Radisson Blu Kerala 26",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.2,
+      "reviewCount": 645,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-27",
+      "name": "Vivanta Kerala 27",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.3,
+      "reviewCount": 667,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8555,
+        "lng": 76.2761
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-28",
+      "name": "Ginger Kerala 28",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.4,
+      "reviewCount": 689,
+      "basePricePerNightInr": 7900,
+      "coordinates": {
+        "lat": 10.8605,
+        "lng": 76.2811
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-29",
+      "name": "Backpackers Den Kerala 29",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.5,
+      "reviewCount": 711,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 10.8655,
+        "lng": 76.2861
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-30",
+      "name": "Luxury Vista Kerala 30",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.6,
+      "reviewCount": 733,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2911
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-31",
+      "name": "Royal Orchid Kerala 31",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.7,
+      "reviewCount": 755,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 10.8255,
+        "lng": 76.2461
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-32",
+      "name": "Grand Palace Kerala 32",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.8,
+      "reviewCount": 777,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 10.8305,
+        "lng": 76.2511
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-33",
+      "name": "Serene Palms Kerala 33",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.1,
+      "reviewCount": 799,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8355,
+        "lng": 76.2561
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-34",
+      "name": "Heritage Haveli Kerala 34",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.2,
+      "reviewCount": 821,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 10.8405,
+        "lng": 76.2611
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-35",
+      "name": "Lemon Tree Kerala 35",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.3,
+      "reviewCount": 843,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 10.8455,
+        "lng": 76.2661
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-36",
+      "name": "Radisson Blu Kerala 36",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.4,
+      "reviewCount": 865,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-37",
+      "name": "Vivanta Kerala 37",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.5,
+      "reviewCount": 887,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 10.8555,
+        "lng": 76.2761
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-38",
+      "name": "Ginger Kerala 38",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.6,
+      "reviewCount": 909,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 10.8605,
+        "lng": 76.2811
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-39",
+      "name": "Backpackers Den Kerala 39",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.7,
+      "reviewCount": 931,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 10.8655,
+        "lng": 76.2861
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-kerala-hotel-40",
+      "name": "Luxury Vista Kerala 40",
+      "destinationId": "dest-kerala",
+      "destinationName": "Kerala",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.8,
+      "reviewCount": 953,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 10.8705,
+        "lng": 76.2911
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    }
+  ]
+}

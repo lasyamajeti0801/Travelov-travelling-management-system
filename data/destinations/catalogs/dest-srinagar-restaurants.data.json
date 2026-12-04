@@ -1,0 +1,2007 @@
+{
+  "destinationId": "dest-srinagar",
+  "destinationName": "Srinagar",
+  "totalRestaurants": 40,
+  "dining": [
+    {
+      "id": "dest-srinagar-dine-1",
+      "name": "Srinagar Traditional Kitchen 1",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 80,
+      "coordinates": {
+        "lat": 34.0597,
+        "lng": 74.7733
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-2",
+      "name": "Srinagar Traditional Kitchen 2",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 95,
+      "coordinates": {
+        "lat": 34.0657,
+        "lng": 74.7793
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-3",
+      "name": "Srinagar Traditional Kitchen 3",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 110,
+      "coordinates": {
+        "lat": 34.0717,
+        "lng": 74.7853
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-4",
+      "name": "Srinagar Traditional Kitchen 4",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 125,
+      "coordinates": {
+        "lat": 34.0777,
+        "lng": 74.7913
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-5",
+      "name": "Srinagar Traditional Kitchen 5",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.4,
+      "reviewCount": 140,
+      "coordinates": {
+        "lat": 34.0837,
+        "lng": 74.7973
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-6",
+      "name": "Srinagar Traditional Kitchen 6",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.5,
+      "reviewCount": 155,
+      "coordinates": {
+        "lat": 34.0897,
+        "lng": 74.8033
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-7",
+      "name": "Srinagar Traditional Kitchen 7",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.6,
+      "reviewCount": 170,
+      "coordinates": {
+        "lat": 34.0957,
+        "lng": 74.8093
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-8",
+      "name": "Srinagar Traditional Kitchen 8",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.7,
+      "reviewCount": 185,
+      "coordinates": {
+        "lat": 34.1017,
+        "lng": 74.8153
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-9",
+      "name": "Srinagar Traditional Kitchen 9",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.8,
+      "reviewCount": 200,
+      "coordinates": {
+        "lat": 34.0597,
+        "lng": 74.7733
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-10",
+      "name": "Srinagar Traditional Kitchen 10",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4,
+      "reviewCount": 215,
+      "coordinates": {
+        "lat": 34.0657,
+        "lng": 74.7793
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-11",
+      "name": "Srinagar Traditional Kitchen 11",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.1,
+      "reviewCount": 230,
+      "coordinates": {
+        "lat": 34.0717,
+        "lng": 74.7853
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-12",
+      "name": "Srinagar Traditional Kitchen 12",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.2,
+      "reviewCount": 245,
+      "coordinates": {
+        "lat": 34.0777,
+        "lng": 74.7913
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-13",
+      "name": "Srinagar Traditional Kitchen 13",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.3,
+      "reviewCount": 260,
+      "coordinates": {
+        "lat": 34.0837,
+        "lng": 74.7973
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-14",
+      "name": "Srinagar Traditional Kitchen 14",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.4,
+      "reviewCount": 275,
+      "coordinates": {
+        "lat": 34.0897,
+        "lng": 74.8033
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-15",
+      "name": "Srinagar Traditional Kitchen 15",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.5,
+      "reviewCount": 290,
+      "coordinates": {
+        "lat": 34.0957,
+        "lng": 74.8093
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-16",
+      "name": "Srinagar Traditional Kitchen 16",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.6,
+      "reviewCount": 305,
+      "coordinates": {
+        "lat": 34.1017,
+        "lng": 74.8153
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-17",
+      "name": "Srinagar Traditional Kitchen 17",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.7,
+      "reviewCount": 320,
+      "coordinates": {
+        "lat": 34.0597,
+        "lng": 74.7733
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-18",
+      "name": "Srinagar Traditional Kitchen 18",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.8,
+      "reviewCount": 335,
+      "coordinates": {
+        "lat": 34.0657,
+        "lng": 74.7793
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-19",
+      "name": "Srinagar Traditional Kitchen 19",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 350,
+      "coordinates": {
+        "lat": 34.0717,
+        "lng": 74.7853
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-20",
+      "name": "Srinagar Traditional Kitchen 20",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 365,
+      "coordinates": {
+        "lat": 34.0777,
+        "lng": 74.7913
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-21",
+      "name": "Srinagar Traditional Kitchen 21",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 380,
+      "coordinates": {
+        "lat": 34.0837,
+        "lng": 74.7973
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-22",
+      "name": "Srinagar Traditional Kitchen 22",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 395,
+      "coordinates": {
+        "lat": 34.0897,
+        "lng": 74.8033
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-23",
+      "name": "Srinagar Traditional Kitchen 23",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.4,
+      "reviewCount": 410,
+      "coordinates": {
+        "lat": 34.0957,
+        "lng": 74.8093
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-24",
+      "name": "Srinagar Traditional Kitchen 24",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.5,
+      "reviewCount": 425,
+      "coordinates": {
+        "lat": 34.1017,
+        "lng": 74.8153
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-25",
+      "name": "Srinagar Traditional Kitchen 25",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.6,
+      "reviewCount": 440,
+      "coordinates": {
+        "lat": 34.0597,
+        "lng": 74.7733
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-26",
+      "name": "Srinagar Traditional Kitchen 26",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.7,
+      "reviewCount": 455,
+      "coordinates": {
+        "lat": 34.0657,
+        "lng": 74.7793
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-27",
+      "name": "Srinagar Traditional Kitchen 27",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.8,
+      "reviewCount": 470,
+      "coordinates": {
+        "lat": 34.0717,
+        "lng": 74.7853
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-28",
+      "name": "Srinagar Traditional Kitchen 28",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4,
+      "reviewCount": 485,
+      "coordinates": {
+        "lat": 34.0777,
+        "lng": 74.7913
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-29",
+      "name": "Srinagar Traditional Kitchen 29",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.1,
+      "reviewCount": 500,
+      "coordinates": {
+        "lat": 34.0837,
+        "lng": 74.7973
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-30",
+      "name": "Srinagar Traditional Kitchen 30",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.2,
+      "reviewCount": 515,
+      "coordinates": {
+        "lat": 34.0897,
+        "lng": 74.8033
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-31",
+      "name": "Srinagar Traditional Kitchen 31",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.3,
+      "reviewCount": 530,
+      "coordinates": {
+        "lat": 34.0957,
+        "lng": 74.8093
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-32",
+      "name": "Srinagar Traditional Kitchen 32",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.4,
+      "reviewCount": 545,
+      "coordinates": {
+        "lat": 34.1017,
+        "lng": 74.8153
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-33",
+      "name": "Srinagar Traditional Kitchen 33",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.5,
+      "reviewCount": 560,
+      "coordinates": {
+        "lat": 34.0597,
+        "lng": 74.7733
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-34",
+      "name": "Srinagar Traditional Kitchen 34",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.6,
+      "reviewCount": 575,
+      "coordinates": {
+        "lat": 34.0657,
+        "lng": 74.7793
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-35",
+      "name": "Srinagar Traditional Kitchen 35",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.7,
+      "reviewCount": 590,
+      "coordinates": {
+        "lat": 34.0717,
+        "lng": 74.7853
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-36",
+      "name": "Srinagar Traditional Kitchen 36",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.8,
+      "reviewCount": 605,
+      "coordinates": {
+        "lat": 34.0777,
+        "lng": 74.7913
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-37",
+      "name": "Srinagar Traditional Kitchen 37",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 620,
+      "coordinates": {
+        "lat": 34.0837,
+        "lng": 74.7973
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-38",
+      "name": "Srinagar Traditional Kitchen 38",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 635,
+      "coordinates": {
+        "lat": 34.0897,
+        "lng": 74.8033
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-39",
+      "name": "Srinagar Traditional Kitchen 39",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 650,
+      "coordinates": {
+        "lat": 34.0957,
+        "lng": 74.8093
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-srinagar-dine-40",
+      "name": "Srinagar Traditional Kitchen 40",
+      "destinationId": "dest-srinagar",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 665,
+      "coordinates": {
+        "lat": 34.1017,
+        "lng": 74.8153
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    }
+  ]
+}

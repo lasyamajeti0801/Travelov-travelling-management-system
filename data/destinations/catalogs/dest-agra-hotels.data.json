@@ -1,0 +1,2167 @@
+{
+  "destinationId": "dest-agra",
+  "destinationName": "Agra",
+  "totalHotels": 40,
+  "hotels": [
+    {
+      "id": "dest-agra-hotel-1",
+      "name": "Royal Orchid Agra 1",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.1,
+      "reviewCount": 95,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 27.1517,
+        "lng": 77.9831
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-2",
+      "name": "Grand Palace Agra 2",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.2,
+      "reviewCount": 117,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 27.1567,
+        "lng": 77.9881
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-3",
+      "name": "Serene Palms Agra 3",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.3,
+      "reviewCount": 139,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1617,
+        "lng": 77.9931
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-4",
+      "name": "Heritage Haveli Agra 4",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.4,
+      "reviewCount": 161,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 27.1667,
+        "lng": 77.9981
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-5",
+      "name": "Lemon Tree Agra 5",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.5,
+      "reviewCount": 183,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 27.1717,
+        "lng": 78.0031
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-6",
+      "name": "Radisson Blu Agra 6",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.6,
+      "reviewCount": 205,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1767,
+        "lng": 78.0081
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-7",
+      "name": "Vivanta Agra 7",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.7,
+      "reviewCount": 227,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 27.1817,
+        "lng": 78.0131
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-8",
+      "name": "Ginger Agra 8",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.8,
+      "reviewCount": 249,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 27.1867,
+        "lng": 78.0181
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-9",
+      "name": "Backpackers Den Agra 9",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.1,
+      "reviewCount": 271,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1917,
+        "lng": 78.0231
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-10",
+      "name": "Luxury Vista Agra 10",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.2,
+      "reviewCount": 293,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 27.1967,
+        "lng": 78.0281
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-11",
+      "name": "Royal Orchid Agra 11",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.3,
+      "reviewCount": 315,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 27.1517,
+        "lng": 77.9831
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-12",
+      "name": "Grand Palace Agra 12",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.4,
+      "reviewCount": 337,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1567,
+        "lng": 77.9881
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-13",
+      "name": "Serene Palms Agra 13",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.5,
+      "reviewCount": 359,
+      "basePricePerNightInr": 7900,
+      "coordinates": {
+        "lat": 27.1617,
+        "lng": 77.9931
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-14",
+      "name": "Heritage Haveli Agra 14",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.6,
+      "reviewCount": 381,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 27.1667,
+        "lng": 77.9981
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-15",
+      "name": "Lemon Tree Agra 15",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.7,
+      "reviewCount": 403,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1717,
+        "lng": 78.0031
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-16",
+      "name": "Radisson Blu Agra 16",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.8,
+      "reviewCount": 425,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 27.1767,
+        "lng": 78.0081
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-17",
+      "name": "Vivanta Agra 17",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.1,
+      "reviewCount": 447,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 27.1817,
+        "lng": 78.0131
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-18",
+      "name": "Ginger Agra 18",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.2,
+      "reviewCount": 469,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1867,
+        "lng": 78.0181
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-19",
+      "name": "Backpackers Den Agra 19",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.3,
+      "reviewCount": 491,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 27.1917,
+        "lng": 78.0231
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-20",
+      "name": "Luxury Vista Agra 20",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.4,
+      "reviewCount": 513,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 27.1967,
+        "lng": 78.0281
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-21",
+      "name": "Royal Orchid Agra 21",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.5,
+      "reviewCount": 535,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1517,
+        "lng": 77.9831
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-22",
+      "name": "Grand Palace Agra 22",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.6,
+      "reviewCount": 557,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 27.1567,
+        "lng": 77.9881
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-23",
+      "name": "Serene Palms Agra 23",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.7,
+      "reviewCount": 579,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 27.1617,
+        "lng": 77.9931
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-24",
+      "name": "Heritage Haveli Agra 24",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.8,
+      "reviewCount": 601,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1667,
+        "lng": 77.9981
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-25",
+      "name": "Lemon Tree Agra 25",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.1,
+      "reviewCount": 623,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 27.1717,
+        "lng": 78.0031
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-26",
+      "name": "Radisson Blu Agra 26",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.2,
+      "reviewCount": 645,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 27.1767,
+        "lng": 78.0081
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-27",
+      "name": "Vivanta Agra 27",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.3,
+      "reviewCount": 667,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1817,
+        "lng": 78.0131
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-28",
+      "name": "Ginger Agra 28",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.4,
+      "reviewCount": 689,
+      "basePricePerNightInr": 7900,
+      "coordinates": {
+        "lat": 27.1867,
+        "lng": 78.0181
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-29",
+      "name": "Backpackers Den Agra 29",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.5,
+      "reviewCount": 711,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 27.1917,
+        "lng": 78.0231
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-30",
+      "name": "Luxury Vista Agra 30",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.6,
+      "reviewCount": 733,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1967,
+        "lng": 78.0281
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-31",
+      "name": "Royal Orchid Agra 31",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.7,
+      "reviewCount": 755,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 27.1517,
+        "lng": 77.9831
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-32",
+      "name": "Grand Palace Agra 32",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.8,
+      "reviewCount": 777,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 27.1567,
+        "lng": 77.9881
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-33",
+      "name": "Serene Palms Agra 33",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.1,
+      "reviewCount": 799,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1617,
+        "lng": 77.9931
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-34",
+      "name": "Heritage Haveli Agra 34",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.2,
+      "reviewCount": 821,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 27.1667,
+        "lng": 77.9981
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-35",
+      "name": "Lemon Tree Agra 35",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.3,
+      "reviewCount": 843,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 27.1717,
+        "lng": 78.0031
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-36",
+      "name": "Radisson Blu Agra 36",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.4,
+      "reviewCount": 865,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1767,
+        "lng": 78.0081
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-37",
+      "name": "Vivanta Agra 37",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.5,
+      "reviewCount": 887,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 27.1817,
+        "lng": 78.0131
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-38",
+      "name": "Ginger Agra 38",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.6,
+      "reviewCount": 909,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 27.1867,
+        "lng": 78.0181
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-39",
+      "name": "Backpackers Den Agra 39",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.7,
+      "reviewCount": 931,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 27.1917,
+        "lng": 78.0231
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-agra-hotel-40",
+      "name": "Luxury Vista Agra 40",
+      "destinationId": "dest-agra",
+      "destinationName": "Agra",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.8,
+      "reviewCount": 953,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 27.1967,
+        "lng": 78.0281
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    }
+  ]
+}

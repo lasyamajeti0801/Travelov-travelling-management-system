@@ -1,0 +1,2007 @@
+{
+  "destinationId": "dest-ladakh",
+  "destinationName": "Leh Ladakh",
+  "totalRestaurants": 40,
+  "dining": [
+    {
+      "id": "dest-ladakh-dine-1",
+      "name": "Leh Ladakh Traditional Kitchen 1",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 80,
+      "coordinates": {
+        "lat": 34.1286,
+        "lng": 77.5531
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-2",
+      "name": "Leh Ladakh Traditional Kitchen 2",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 95,
+      "coordinates": {
+        "lat": 34.1346,
+        "lng": 77.5591
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-3",
+      "name": "Leh Ladakh Traditional Kitchen 3",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 110,
+      "coordinates": {
+        "lat": 34.1406,
+        "lng": 77.5651
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-4",
+      "name": "Leh Ladakh Traditional Kitchen 4",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 125,
+      "coordinates": {
+        "lat": 34.1466,
+        "lng": 77.5711
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-5",
+      "name": "Leh Ladakh Traditional Kitchen 5",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.4,
+      "reviewCount": 140,
+      "coordinates": {
+        "lat": 34.1526,
+        "lng": 77.5771
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-6",
+      "name": "Leh Ladakh Traditional Kitchen 6",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.5,
+      "reviewCount": 155,
+      "coordinates": {
+        "lat": 34.1586,
+        "lng": 77.5831
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-7",
+      "name": "Leh Ladakh Traditional Kitchen 7",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.6,
+      "reviewCount": 170,
+      "coordinates": {
+        "lat": 34.1646,
+        "lng": 77.5891
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-8",
+      "name": "Leh Ladakh Traditional Kitchen 8",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.7,
+      "reviewCount": 185,
+      "coordinates": {
+        "lat": 34.1706,
+        "lng": 77.5951
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-9",
+      "name": "Leh Ladakh Traditional Kitchen 9",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.8,
+      "reviewCount": 200,
+      "coordinates": {
+        "lat": 34.1286,
+        "lng": 77.5531
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-10",
+      "name": "Leh Ladakh Traditional Kitchen 10",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4,
+      "reviewCount": 215,
+      "coordinates": {
+        "lat": 34.1346,
+        "lng": 77.5591
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-11",
+      "name": "Leh Ladakh Traditional Kitchen 11",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.1,
+      "reviewCount": 230,
+      "coordinates": {
+        "lat": 34.1406,
+        "lng": 77.5651
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-12",
+      "name": "Leh Ladakh Traditional Kitchen 12",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.2,
+      "reviewCount": 245,
+      "coordinates": {
+        "lat": 34.1466,
+        "lng": 77.5711
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-13",
+      "name": "Leh Ladakh Traditional Kitchen 13",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.3,
+      "reviewCount": 260,
+      "coordinates": {
+        "lat": 34.1526,
+        "lng": 77.5771
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-14",
+      "name": "Leh Ladakh Traditional Kitchen 14",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.4,
+      "reviewCount": 275,
+      "coordinates": {
+        "lat": 34.1586,
+        "lng": 77.5831
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-15",
+      "name": "Leh Ladakh Traditional Kitchen 15",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.5,
+      "reviewCount": 290,
+      "coordinates": {
+        "lat": 34.1646,
+        "lng": 77.5891
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-16",
+      "name": "Leh Ladakh Traditional Kitchen 16",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.6,
+      "reviewCount": 305,
+      "coordinates": {
+        "lat": 34.1706,
+        "lng": 77.5951
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-17",
+      "name": "Leh Ladakh Traditional Kitchen 17",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.7,
+      "reviewCount": 320,
+      "coordinates": {
+        "lat": 34.1286,
+        "lng": 77.5531
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-18",
+      "name": "Leh Ladakh Traditional Kitchen 18",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.8,
+      "reviewCount": 335,
+      "coordinates": {
+        "lat": 34.1346,
+        "lng": 77.5591
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-19",
+      "name": "Leh Ladakh Traditional Kitchen 19",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 350,
+      "coordinates": {
+        "lat": 34.1406,
+        "lng": 77.5651
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-20",
+      "name": "Leh Ladakh Traditional Kitchen 20",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 365,
+      "coordinates": {
+        "lat": 34.1466,
+        "lng": 77.5711
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-21",
+      "name": "Leh Ladakh Traditional Kitchen 21",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 380,
+      "coordinates": {
+        "lat": 34.1526,
+        "lng": 77.5771
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-22",
+      "name": "Leh Ladakh Traditional Kitchen 22",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 395,
+      "coordinates": {
+        "lat": 34.1586,
+        "lng": 77.5831
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-23",
+      "name": "Leh Ladakh Traditional Kitchen 23",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.4,
+      "reviewCount": 410,
+      "coordinates": {
+        "lat": 34.1646,
+        "lng": 77.5891
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-24",
+      "name": "Leh Ladakh Traditional Kitchen 24",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.5,
+      "reviewCount": 425,
+      "coordinates": {
+        "lat": 34.1706,
+        "lng": 77.5951
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-25",
+      "name": "Leh Ladakh Traditional Kitchen 25",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.6,
+      "reviewCount": 440,
+      "coordinates": {
+        "lat": 34.1286,
+        "lng": 77.5531
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-26",
+      "name": "Leh Ladakh Traditional Kitchen 26",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.7,
+      "reviewCount": 455,
+      "coordinates": {
+        "lat": 34.1346,
+        "lng": 77.5591
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-27",
+      "name": "Leh Ladakh Traditional Kitchen 27",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.8,
+      "reviewCount": 470,
+      "coordinates": {
+        "lat": 34.1406,
+        "lng": 77.5651
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-28",
+      "name": "Leh Ladakh Traditional Kitchen 28",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4,
+      "reviewCount": 485,
+      "coordinates": {
+        "lat": 34.1466,
+        "lng": 77.5711
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-29",
+      "name": "Leh Ladakh Traditional Kitchen 29",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.1,
+      "reviewCount": 500,
+      "coordinates": {
+        "lat": 34.1526,
+        "lng": 77.5771
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-30",
+      "name": "Leh Ladakh Traditional Kitchen 30",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.2,
+      "reviewCount": 515,
+      "coordinates": {
+        "lat": 34.1586,
+        "lng": 77.5831
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-31",
+      "name": "Leh Ladakh Traditional Kitchen 31",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.3,
+      "reviewCount": 530,
+      "coordinates": {
+        "lat": 34.1646,
+        "lng": 77.5891
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-32",
+      "name": "Leh Ladakh Traditional Kitchen 32",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.4,
+      "reviewCount": 545,
+      "coordinates": {
+        "lat": 34.1706,
+        "lng": 77.5951
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-33",
+      "name": "Leh Ladakh Traditional Kitchen 33",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.5,
+      "reviewCount": 560,
+      "coordinates": {
+        "lat": 34.1286,
+        "lng": 77.5531
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-34",
+      "name": "Leh Ladakh Traditional Kitchen 34",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.6,
+      "reviewCount": 575,
+      "coordinates": {
+        "lat": 34.1346,
+        "lng": 77.5591
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-35",
+      "name": "Leh Ladakh Traditional Kitchen 35",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.7,
+      "reviewCount": 590,
+      "coordinates": {
+        "lat": 34.1406,
+        "lng": 77.5651
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-36",
+      "name": "Leh Ladakh Traditional Kitchen 36",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.8,
+      "reviewCount": 605,
+      "coordinates": {
+        "lat": 34.1466,
+        "lng": 77.5711
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-37",
+      "name": "Leh Ladakh Traditional Kitchen 37",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 620,
+      "coordinates": {
+        "lat": 34.1526,
+        "lng": 77.5771
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-38",
+      "name": "Leh Ladakh Traditional Kitchen 38",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 635,
+      "coordinates": {
+        "lat": 34.1586,
+        "lng": 77.5831
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-39",
+      "name": "Leh Ladakh Traditional Kitchen 39",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 650,
+      "coordinates": {
+        "lat": 34.1646,
+        "lng": 77.5891
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-ladakh-dine-40",
+      "name": "Leh Ladakh Traditional Kitchen 40",
+      "destinationId": "dest-ladakh",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 665,
+      "coordinates": {
+        "lat": 34.1706,
+        "lng": 77.5951
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    }
+  ]
+}

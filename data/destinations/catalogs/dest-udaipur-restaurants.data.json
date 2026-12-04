@@ -1,0 +1,2007 @@
+{
+  "destinationId": "dest-udaipur",
+  "destinationName": "Udaipur",
+  "totalRestaurants": 40,
+  "dining": [
+    {
+      "id": "dest-udaipur-dine-1",
+      "name": "Udaipur Traditional Kitchen 1",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 80,
+      "coordinates": {
+        "lat": 24.5614,
+        "lng": 73.6885
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-2",
+      "name": "Udaipur Traditional Kitchen 2",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 95,
+      "coordinates": {
+        "lat": 24.5674,
+        "lng": 73.6945
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-3",
+      "name": "Udaipur Traditional Kitchen 3",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 110,
+      "coordinates": {
+        "lat": 24.5734,
+        "lng": 73.7005
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-4",
+      "name": "Udaipur Traditional Kitchen 4",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 125,
+      "coordinates": {
+        "lat": 24.5794,
+        "lng": 73.7065
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-5",
+      "name": "Udaipur Traditional Kitchen 5",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.4,
+      "reviewCount": 140,
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.7125
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-6",
+      "name": "Udaipur Traditional Kitchen 6",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.5,
+      "reviewCount": 155,
+      "coordinates": {
+        "lat": 24.5914,
+        "lng": 73.7185
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-7",
+      "name": "Udaipur Traditional Kitchen 7",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.6,
+      "reviewCount": 170,
+      "coordinates": {
+        "lat": 24.5974,
+        "lng": 73.7245
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-8",
+      "name": "Udaipur Traditional Kitchen 8",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.7,
+      "reviewCount": 185,
+      "coordinates": {
+        "lat": 24.6034,
+        "lng": 73.7305
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-9",
+      "name": "Udaipur Traditional Kitchen 9",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.8,
+      "reviewCount": 200,
+      "coordinates": {
+        "lat": 24.5614,
+        "lng": 73.6885
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-10",
+      "name": "Udaipur Traditional Kitchen 10",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4,
+      "reviewCount": 215,
+      "coordinates": {
+        "lat": 24.5674,
+        "lng": 73.6945
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-11",
+      "name": "Udaipur Traditional Kitchen 11",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.1,
+      "reviewCount": 230,
+      "coordinates": {
+        "lat": 24.5734,
+        "lng": 73.7005
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-12",
+      "name": "Udaipur Traditional Kitchen 12",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.2,
+      "reviewCount": 245,
+      "coordinates": {
+        "lat": 24.5794,
+        "lng": 73.7065
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-13",
+      "name": "Udaipur Traditional Kitchen 13",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.3,
+      "reviewCount": 260,
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.7125
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-14",
+      "name": "Udaipur Traditional Kitchen 14",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.4,
+      "reviewCount": 275,
+      "coordinates": {
+        "lat": 24.5914,
+        "lng": 73.7185
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-15",
+      "name": "Udaipur Traditional Kitchen 15",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.5,
+      "reviewCount": 290,
+      "coordinates": {
+        "lat": 24.5974,
+        "lng": 73.7245
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-16",
+      "name": "Udaipur Traditional Kitchen 16",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.6,
+      "reviewCount": 305,
+      "coordinates": {
+        "lat": 24.6034,
+        "lng": 73.7305
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-17",
+      "name": "Udaipur Traditional Kitchen 17",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.7,
+      "reviewCount": 320,
+      "coordinates": {
+        "lat": 24.5614,
+        "lng": 73.6885
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-18",
+      "name": "Udaipur Traditional Kitchen 18",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.8,
+      "reviewCount": 335,
+      "coordinates": {
+        "lat": 24.5674,
+        "lng": 73.6945
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-19",
+      "name": "Udaipur Traditional Kitchen 19",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 350,
+      "coordinates": {
+        "lat": 24.5734,
+        "lng": 73.7005
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-20",
+      "name": "Udaipur Traditional Kitchen 20",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 365,
+      "coordinates": {
+        "lat": 24.5794,
+        "lng": 73.7065
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-21",
+      "name": "Udaipur Traditional Kitchen 21",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 380,
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.7125
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-22",
+      "name": "Udaipur Traditional Kitchen 22",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 395,
+      "coordinates": {
+        "lat": 24.5914,
+        "lng": 73.7185
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-23",
+      "name": "Udaipur Traditional Kitchen 23",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.4,
+      "reviewCount": 410,
+      "coordinates": {
+        "lat": 24.5974,
+        "lng": 73.7245
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-24",
+      "name": "Udaipur Traditional Kitchen 24",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.5,
+      "reviewCount": 425,
+      "coordinates": {
+        "lat": 24.6034,
+        "lng": 73.7305
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-25",
+      "name": "Udaipur Traditional Kitchen 25",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.6,
+      "reviewCount": 440,
+      "coordinates": {
+        "lat": 24.5614,
+        "lng": 73.6885
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-26",
+      "name": "Udaipur Traditional Kitchen 26",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.7,
+      "reviewCount": 455,
+      "coordinates": {
+        "lat": 24.5674,
+        "lng": 73.6945
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-27",
+      "name": "Udaipur Traditional Kitchen 27",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.8,
+      "reviewCount": 470,
+      "coordinates": {
+        "lat": 24.5734,
+        "lng": 73.7005
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-28",
+      "name": "Udaipur Traditional Kitchen 28",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4,
+      "reviewCount": 485,
+      "coordinates": {
+        "lat": 24.5794,
+        "lng": 73.7065
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-29",
+      "name": "Udaipur Traditional Kitchen 29",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.1,
+      "reviewCount": 500,
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.7125
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-30",
+      "name": "Udaipur Traditional Kitchen 30",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.2,
+      "reviewCount": 515,
+      "coordinates": {
+        "lat": 24.5914,
+        "lng": 73.7185
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-31",
+      "name": "Udaipur Traditional Kitchen 31",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.3,
+      "reviewCount": 530,
+      "coordinates": {
+        "lat": 24.5974,
+        "lng": 73.7245
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-32",
+      "name": "Udaipur Traditional Kitchen 32",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.4,
+      "reviewCount": 545,
+      "coordinates": {
+        "lat": 24.6034,
+        "lng": 73.7305
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-33",
+      "name": "Udaipur Traditional Kitchen 33",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.5,
+      "reviewCount": 560,
+      "coordinates": {
+        "lat": 24.5614,
+        "lng": 73.6885
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-34",
+      "name": "Udaipur Traditional Kitchen 34",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.6,
+      "reviewCount": 575,
+      "coordinates": {
+        "lat": 24.5674,
+        "lng": 73.6945
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-35",
+      "name": "Udaipur Traditional Kitchen 35",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.7,
+      "reviewCount": 590,
+      "coordinates": {
+        "lat": 24.5734,
+        "lng": 73.7005
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-36",
+      "name": "Udaipur Traditional Kitchen 36",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.8,
+      "reviewCount": 605,
+      "coordinates": {
+        "lat": 24.5794,
+        "lng": 73.7065
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-37",
+      "name": "Udaipur Traditional Kitchen 37",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 620,
+      "coordinates": {
+        "lat": 24.5854,
+        "lng": 73.7125
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-38",
+      "name": "Udaipur Traditional Kitchen 38",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 635,
+      "coordinates": {
+        "lat": 24.5914,
+        "lng": 73.7185
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-39",
+      "name": "Udaipur Traditional Kitchen 39",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 650,
+      "coordinates": {
+        "lat": 24.5974,
+        "lng": 73.7245
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-udaipur-dine-40",
+      "name": "Udaipur Traditional Kitchen 40",
+      "destinationId": "dest-udaipur",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 665,
+      "coordinates": {
+        "lat": 24.6034,
+        "lng": 73.7305
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    }
+  ]
+}

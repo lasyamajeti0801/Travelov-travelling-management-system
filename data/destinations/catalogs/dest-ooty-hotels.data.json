@@ -1,0 +1,2167 @@
+{
+  "destinationId": "dest-ooty",
+  "destinationName": "Ooty",
+  "totalHotels": 40,
+  "hotels": [
+    {
+      "id": "dest-ooty-hotel-1",
+      "name": "Royal Orchid Ooty 1",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.1,
+      "reviewCount": 95,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 11.3852,
+        "lng": 76.67
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-2",
+      "name": "Grand Palace Ooty 2",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.2,
+      "reviewCount": 117,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 11.3902,
+        "lng": 76.675
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-3",
+      "name": "Serene Palms Ooty 3",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.3,
+      "reviewCount": 139,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.3952,
+        "lng": 76.68
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-4",
+      "name": "Heritage Haveli Ooty 4",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.4,
+      "reviewCount": 161,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 11.4002,
+        "lng": 76.685
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-5",
+      "name": "Lemon Tree Ooty 5",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.5,
+      "reviewCount": 183,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 11.4052,
+        "lng": 76.69
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-6",
+      "name": "Radisson Blu Ooty 6",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.6,
+      "reviewCount": 205,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.695
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-7",
+      "name": "Vivanta Ooty 7",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.7,
+      "reviewCount": 227,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 11.4152,
+        "lng": 76.7
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-8",
+      "name": "Ginger Ooty 8",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.8,
+      "reviewCount": 249,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 11.4202,
+        "lng": 76.705
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-9",
+      "name": "Backpackers Den Ooty 9",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.1,
+      "reviewCount": 271,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.4252,
+        "lng": 76.71
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-10",
+      "name": "Luxury Vista Ooty 10",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.2,
+      "reviewCount": 293,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 11.4302,
+        "lng": 76.715
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-11",
+      "name": "Royal Orchid Ooty 11",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.3,
+      "reviewCount": 315,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 11.3852,
+        "lng": 76.67
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-12",
+      "name": "Grand Palace Ooty 12",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.4,
+      "reviewCount": 337,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.3902,
+        "lng": 76.675
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-13",
+      "name": "Serene Palms Ooty 13",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.5,
+      "reviewCount": 359,
+      "basePricePerNightInr": 7900,
+      "coordinates": {
+        "lat": 11.3952,
+        "lng": 76.68
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-14",
+      "name": "Heritage Haveli Ooty 14",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.6,
+      "reviewCount": 381,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 11.4002,
+        "lng": 76.685
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-15",
+      "name": "Lemon Tree Ooty 15",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.7,
+      "reviewCount": 403,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.4052,
+        "lng": 76.69
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-16",
+      "name": "Radisson Blu Ooty 16",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.8,
+      "reviewCount": 425,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.695
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-17",
+      "name": "Vivanta Ooty 17",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.1,
+      "reviewCount": 447,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 11.4152,
+        "lng": 76.7
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-18",
+      "name": "Ginger Ooty 18",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.2,
+      "reviewCount": 469,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.4202,
+        "lng": 76.705
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-19",
+      "name": "Backpackers Den Ooty 19",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.3,
+      "reviewCount": 491,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 11.4252,
+        "lng": 76.71
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-20",
+      "name": "Luxury Vista Ooty 20",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.4,
+      "reviewCount": 513,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 11.4302,
+        "lng": 76.715
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-21",
+      "name": "Royal Orchid Ooty 21",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.5,
+      "reviewCount": 535,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.3852,
+        "lng": 76.67
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-22",
+      "name": "Grand Palace Ooty 22",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.6,
+      "reviewCount": 557,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 11.3902,
+        "lng": 76.675
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-23",
+      "name": "Serene Palms Ooty 23",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.7,
+      "reviewCount": 579,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 11.3952,
+        "lng": 76.68
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-24",
+      "name": "Heritage Haveli Ooty 24",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.8,
+      "reviewCount": 601,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.4002,
+        "lng": 76.685
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-25",
+      "name": "Lemon Tree Ooty 25",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.1,
+      "reviewCount": 623,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 11.4052,
+        "lng": 76.69
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-26",
+      "name": "Radisson Blu Ooty 26",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.2,
+      "reviewCount": 645,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.695
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-27",
+      "name": "Vivanta Ooty 27",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.3,
+      "reviewCount": 667,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.4152,
+        "lng": 76.7
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-28",
+      "name": "Ginger Ooty 28",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.4,
+      "reviewCount": 689,
+      "basePricePerNightInr": 7900,
+      "coordinates": {
+        "lat": 11.4202,
+        "lng": 76.705
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-29",
+      "name": "Backpackers Den Ooty 29",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.5,
+      "reviewCount": 711,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 11.4252,
+        "lng": 76.71
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-30",
+      "name": "Luxury Vista Ooty 30",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.6,
+      "reviewCount": 733,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.4302,
+        "lng": 76.715
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-31",
+      "name": "Royal Orchid Ooty 31",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.7,
+      "reviewCount": 755,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 11.3852,
+        "lng": 76.67
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-32",
+      "name": "Grand Palace Ooty 32",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.8,
+      "reviewCount": 777,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 11.3902,
+        "lng": 76.675
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-33",
+      "name": "Serene Palms Ooty 33",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.1,
+      "reviewCount": 799,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.3952,
+        "lng": 76.68
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-34",
+      "name": "Heritage Haveli Ooty 34",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.2,
+      "reviewCount": 821,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 11.4002,
+        "lng": 76.685
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-35",
+      "name": "Lemon Tree Ooty 35",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.3,
+      "reviewCount": 843,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 11.4052,
+        "lng": 76.69
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-36",
+      "name": "Radisson Blu Ooty 36",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.4,
+      "reviewCount": 865,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.695
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-37",
+      "name": "Vivanta Ooty 37",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.5,
+      "reviewCount": 887,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 11.4152,
+        "lng": 76.7
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-38",
+      "name": "Ginger Ooty 38",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.6,
+      "reviewCount": 909,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 11.4202,
+        "lng": 76.705
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-39",
+      "name": "Backpackers Den Ooty 39",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.7,
+      "reviewCount": 931,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 11.4252,
+        "lng": 76.71
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-ooty-hotel-40",
+      "name": "Luxury Vista Ooty 40",
+      "destinationId": "dest-ooty",
+      "destinationName": "Ooty",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.8,
+      "reviewCount": 953,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 11.4302,
+        "lng": 76.715
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    }
+  ]
+}
