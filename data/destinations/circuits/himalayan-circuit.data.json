@@ -1,0 +1,961 @@
+{
+  "circuit": "Himalayan Mountain Circuit",
+  "mountainPasses": [
+    {
+      "name": "Khardung La",
+      "elevationMeters": 5359,
+      "route": "Leh to Nubra Valley",
+      "openMonths": [
+        "MAY",
+        "JUN",
+        "JUL",
+        "AUG",
+        "SEP",
+        "OCT"
+      ]
+    },
+    {
+      "name": "Rohtang Pass",
+      "elevationMeters": 3978,
+      "route": "Manali to Lahaul Valley",
+      "openMonths": [
+        "MAY",
+        "JUN",
+        "JUL",
+        "AUG",
+        "SEP",
+        "OCT",
+        "NOV"
+      ]
+    },
+    {
+      "name": "Chang La",
+      "elevationMeters": 5360,
+      "route": "Leh to Pangong Tso",
+      "openMonths": [
+        "MAY",
+        "JUN",
+        "JUL",
+        "AUG",
+        "SEP",
+        "OCT"
+      ]
+    },
+    {
+      "name": "Zoji La",
+      "elevationMeters": 3528,
+      "route": "Srinagar to Leh",
+      "openMonths": [
+        "MAY",
+        "JUN",
+        "JUL",
+        "AUG",
+        "SEP",
+        "OCT",
+        "NOV"
+      ]
+    }
+  ],
+  "stays": [
+    {
+      "id": "himalaya-stay-1",
+      "name": "Manali Mountain Chalet & Camp 1",
+      "destination": "Manali",
+      "elevationMeters": 2000,
+      "pricePerNightInr": 2200,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.2,
+        "lng": 77.1
+      }
+    },
+    {
+      "id": "himalaya-stay-2",
+      "name": "Leh Ladakh Mountain Chalet & Camp 2",
+      "destination": "Leh Ladakh",
+      "elevationMeters": 2150,
+      "pricePerNightInr": 3400,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.300000000000004,
+        "lng": 77.19999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-3",
+      "name": "Srinagar Mountain Chalet & Camp 3",
+      "destination": "Srinagar",
+      "elevationMeters": 2300,
+      "pricePerNightInr": 4600,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.400000000000006,
+        "lng": 77.3
+      }
+    },
+    {
+      "id": "himalaya-stay-4",
+      "name": "Shimla Mountain Chalet & Camp 4",
+      "destination": "Shimla",
+      "elevationMeters": 2450,
+      "pricePerNightInr": 5800,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.5,
+        "lng": 77.39999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-5",
+      "name": "Rishikesh Mountain Chalet & Camp 5",
+      "destination": "Rishikesh",
+      "elevationMeters": 2600,
+      "pricePerNightInr": 7000,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.6,
+        "lng": 77.5
+      }
+    },
+    {
+      "id": "himalaya-stay-6",
+      "name": "Manali Mountain Chalet & Camp 6",
+      "destination": "Manali",
+      "elevationMeters": 2750,
+      "pricePerNightInr": 2200,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.7,
+        "lng": 77.6
+      }
+    },
+    {
+      "id": "himalaya-stay-7",
+      "name": "Leh Ladakh Mountain Chalet & Camp 7",
+      "destination": "Leh Ladakh",
+      "elevationMeters": 2900,
+      "pricePerNightInr": 3400,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.800000000000004,
+        "lng": 77.69999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-8",
+      "name": "Srinagar Mountain Chalet & Camp 8",
+      "destination": "Srinagar",
+      "elevationMeters": 3050,
+      "pricePerNightInr": 4600,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.900000000000006,
+        "lng": 77.8
+      }
+    },
+    {
+      "id": "himalaya-stay-9",
+      "name": "Shimla Mountain Chalet & Camp 9",
+      "destination": "Shimla",
+      "elevationMeters": 3200,
+      "pricePerNightInr": 5800,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 33,
+        "lng": 77.89999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-10",
+      "name": "Rishikesh Mountain Chalet & Camp 10",
+      "destination": "Rishikesh",
+      "elevationMeters": 3350,
+      "pricePerNightInr": 7000,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 33.1,
+        "lng": 78
+      }
+    },
+    {
+      "id": "himalaya-stay-11",
+      "name": "Manali Mountain Chalet & Camp 11",
+      "destination": "Manali",
+      "elevationMeters": 3500,
+      "pricePerNightInr": 2200,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.2,
+        "lng": 77.1
+      }
+    },
+    {
+      "id": "himalaya-stay-12",
+      "name": "Leh Ladakh Mountain Chalet & Camp 12",
+      "destination": "Leh Ladakh",
+      "elevationMeters": 3650,
+      "pricePerNightInr": 3400,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.300000000000004,
+        "lng": 77.19999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-13",
+      "name": "Srinagar Mountain Chalet & Camp 13",
+      "destination": "Srinagar",
+      "elevationMeters": 3800,
+      "pricePerNightInr": 4600,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.400000000000006,
+        "lng": 77.3
+      }
+    },
+    {
+      "id": "himalaya-stay-14",
+      "name": "Shimla Mountain Chalet & Camp 14",
+      "destination": "Shimla",
+      "elevationMeters": 3950,
+      "pricePerNightInr": 5800,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.5,
+        "lng": 77.39999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-15",
+      "name": "Rishikesh Mountain Chalet & Camp 15",
+      "destination": "Rishikesh",
+      "elevationMeters": 4100,
+      "pricePerNightInr": 7000,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.6,
+        "lng": 77.5
+      }
+    },
+    {
+      "id": "himalaya-stay-16",
+      "name": "Manali Mountain Chalet & Camp 16",
+      "destination": "Manali",
+      "elevationMeters": 2000,
+      "pricePerNightInr": 2200,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.7,
+        "lng": 77.6
+      }
+    },
+    {
+      "id": "himalaya-stay-17",
+      "name": "Leh Ladakh Mountain Chalet & Camp 17",
+      "destination": "Leh Ladakh",
+      "elevationMeters": 2150,
+      "pricePerNightInr": 3400,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.800000000000004,
+        "lng": 77.69999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-18",
+      "name": "Srinagar Mountain Chalet & Camp 18",
+      "destination": "Srinagar",
+      "elevationMeters": 2300,
+      "pricePerNightInr": 4600,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.900000000000006,
+        "lng": 77.8
+      }
+    },
+    {
+      "id": "himalaya-stay-19",
+      "name": "Shimla Mountain Chalet & Camp 19",
+      "destination": "Shimla",
+      "elevationMeters": 2450,
+      "pricePerNightInr": 5800,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 33,
+        "lng": 77.89999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-20",
+      "name": "Rishikesh Mountain Chalet & Camp 20",
+      "destination": "Rishikesh",
+      "elevationMeters": 2600,
+      "pricePerNightInr": 7000,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 33.1,
+        "lng": 78
+      }
+    },
+    {
+      "id": "himalaya-stay-21",
+      "name": "Manali Mountain Chalet & Camp 21",
+      "destination": "Manali",
+      "elevationMeters": 2750,
+      "pricePerNightInr": 2200,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.2,
+        "lng": 77.1
+      }
+    },
+    {
+      "id": "himalaya-stay-22",
+      "name": "Leh Ladakh Mountain Chalet & Camp 22",
+      "destination": "Leh Ladakh",
+      "elevationMeters": 2900,
+      "pricePerNightInr": 3400,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.300000000000004,
+        "lng": 77.19999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-23",
+      "name": "Srinagar Mountain Chalet & Camp 23",
+      "destination": "Srinagar",
+      "elevationMeters": 3050,
+      "pricePerNightInr": 4600,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.400000000000006,
+        "lng": 77.3
+      }
+    },
+    {
+      "id": "himalaya-stay-24",
+      "name": "Shimla Mountain Chalet & Camp 24",
+      "destination": "Shimla",
+      "elevationMeters": 3200,
+      "pricePerNightInr": 5800,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.5,
+        "lng": 77.39999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-25",
+      "name": "Rishikesh Mountain Chalet & Camp 25",
+      "destination": "Rishikesh",
+      "elevationMeters": 3350,
+      "pricePerNightInr": 7000,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.6,
+        "lng": 77.5
+      }
+    },
+    {
+      "id": "himalaya-stay-26",
+      "name": "Manali Mountain Chalet & Camp 26",
+      "destination": "Manali",
+      "elevationMeters": 3500,
+      "pricePerNightInr": 2200,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.7,
+        "lng": 77.6
+      }
+    },
+    {
+      "id": "himalaya-stay-27",
+      "name": "Leh Ladakh Mountain Chalet & Camp 27",
+      "destination": "Leh Ladakh",
+      "elevationMeters": 3650,
+      "pricePerNightInr": 3400,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.800000000000004,
+        "lng": 77.69999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-28",
+      "name": "Srinagar Mountain Chalet & Camp 28",
+      "destination": "Srinagar",
+      "elevationMeters": 3800,
+      "pricePerNightInr": 4600,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.900000000000006,
+        "lng": 77.8
+      }
+    },
+    {
+      "id": "himalaya-stay-29",
+      "name": "Shimla Mountain Chalet & Camp 29",
+      "destination": "Shimla",
+      "elevationMeters": 3950,
+      "pricePerNightInr": 5800,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 33,
+        "lng": 77.89999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-30",
+      "name": "Rishikesh Mountain Chalet & Camp 30",
+      "destination": "Rishikesh",
+      "elevationMeters": 4100,
+      "pricePerNightInr": 7000,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 33.1,
+        "lng": 78
+      }
+    },
+    {
+      "id": "himalaya-stay-31",
+      "name": "Manali Mountain Chalet & Camp 31",
+      "destination": "Manali",
+      "elevationMeters": 2000,
+      "pricePerNightInr": 2200,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.2,
+        "lng": 77.1
+      }
+    },
+    {
+      "id": "himalaya-stay-32",
+      "name": "Leh Ladakh Mountain Chalet & Camp 32",
+      "destination": "Leh Ladakh",
+      "elevationMeters": 2150,
+      "pricePerNightInr": 3400,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.300000000000004,
+        "lng": 77.19999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-33",
+      "name": "Srinagar Mountain Chalet & Camp 33",
+      "destination": "Srinagar",
+      "elevationMeters": 2300,
+      "pricePerNightInr": 4600,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.400000000000006,
+        "lng": 77.3
+      }
+    },
+    {
+      "id": "himalaya-stay-34",
+      "name": "Shimla Mountain Chalet & Camp 34",
+      "destination": "Shimla",
+      "elevationMeters": 2450,
+      "pricePerNightInr": 5800,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.5,
+        "lng": 77.39999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-35",
+      "name": "Rishikesh Mountain Chalet & Camp 35",
+      "destination": "Rishikesh",
+      "elevationMeters": 2600,
+      "pricePerNightInr": 7000,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.6,
+        "lng": 77.5
+      }
+    },
+    {
+      "id": "himalaya-stay-36",
+      "name": "Manali Mountain Chalet & Camp 36",
+      "destination": "Manali",
+      "elevationMeters": 2750,
+      "pricePerNightInr": 2200,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.7,
+        "lng": 77.6
+      }
+    },
+    {
+      "id": "himalaya-stay-37",
+      "name": "Leh Ladakh Mountain Chalet & Camp 37",
+      "destination": "Leh Ladakh",
+      "elevationMeters": 2900,
+      "pricePerNightInr": 3400,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.800000000000004,
+        "lng": 77.69999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-38",
+      "name": "Srinagar Mountain Chalet & Camp 38",
+      "destination": "Srinagar",
+      "elevationMeters": 3050,
+      "pricePerNightInr": 4600,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.900000000000006,
+        "lng": 77.8
+      }
+    },
+    {
+      "id": "himalaya-stay-39",
+      "name": "Shimla Mountain Chalet & Camp 39",
+      "destination": "Shimla",
+      "elevationMeters": 3200,
+      "pricePerNightInr": 5800,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 33,
+        "lng": 77.89999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-40",
+      "name": "Rishikesh Mountain Chalet & Camp 40",
+      "destination": "Rishikesh",
+      "elevationMeters": 3350,
+      "pricePerNightInr": 7000,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 33.1,
+        "lng": 78
+      }
+    },
+    {
+      "id": "himalaya-stay-41",
+      "name": "Manali Mountain Chalet & Camp 41",
+      "destination": "Manali",
+      "elevationMeters": 3500,
+      "pricePerNightInr": 2200,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.2,
+        "lng": 77.1
+      }
+    },
+    {
+      "id": "himalaya-stay-42",
+      "name": "Leh Ladakh Mountain Chalet & Camp 42",
+      "destination": "Leh Ladakh",
+      "elevationMeters": 3650,
+      "pricePerNightInr": 3400,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.300000000000004,
+        "lng": 77.19999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-43",
+      "name": "Srinagar Mountain Chalet & Camp 43",
+      "destination": "Srinagar",
+      "elevationMeters": 3800,
+      "pricePerNightInr": 4600,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.400000000000006,
+        "lng": 77.3
+      }
+    },
+    {
+      "id": "himalaya-stay-44",
+      "name": "Shimla Mountain Chalet & Camp 44",
+      "destination": "Shimla",
+      "elevationMeters": 3950,
+      "pricePerNightInr": 5800,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.5,
+        "lng": 77.39999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-45",
+      "name": "Rishikesh Mountain Chalet & Camp 45",
+      "destination": "Rishikesh",
+      "elevationMeters": 4100,
+      "pricePerNightInr": 7000,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.6,
+        "lng": 77.5
+      }
+    },
+    {
+      "id": "himalaya-stay-46",
+      "name": "Manali Mountain Chalet & Camp 46",
+      "destination": "Manali",
+      "elevationMeters": 2000,
+      "pricePerNightInr": 2200,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.7,
+        "lng": 77.6
+      }
+    },
+    {
+      "id": "himalaya-stay-47",
+      "name": "Leh Ladakh Mountain Chalet & Camp 47",
+      "destination": "Leh Ladakh",
+      "elevationMeters": 2150,
+      "pricePerNightInr": 3400,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.800000000000004,
+        "lng": 77.69999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-48",
+      "name": "Srinagar Mountain Chalet & Camp 48",
+      "destination": "Srinagar",
+      "elevationMeters": 2300,
+      "pricePerNightInr": 4600,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 32.900000000000006,
+        "lng": 77.8
+      }
+    },
+    {
+      "id": "himalaya-stay-49",
+      "name": "Shimla Mountain Chalet & Camp 49",
+      "destination": "Shimla",
+      "elevationMeters": 2450,
+      "pricePerNightInr": 5800,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 33,
+        "lng": 77.89999999999999
+      }
+    },
+    {
+      "id": "himalaya-stay-50",
+      "name": "Rishikesh Mountain Chalet & Camp 50",
+      "destination": "Rishikesh",
+      "elevationMeters": 2600,
+      "pricePerNightInr": 7000,
+      "amenities": [
+        "CENTRAL_HEATING",
+        "HOT_WATER",
+        "MOUNTAIN_VIEW",
+        "FREE_WIFI",
+        "OXYGEN_CYLINDER_ON_DEMAND"
+      ],
+      "coordinates": {
+        "lat": 33.1,
+        "lng": 78
+      }
+    }
+  ]
+}
