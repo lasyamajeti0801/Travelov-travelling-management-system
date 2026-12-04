@@ -1,0 +1,107 @@
+{
+  "corridors": [
+    {
+      "highwayNumber": "NH44",
+      "name": "North-South Corridor (Kashmir to Kanyakumari)",
+      "lengthKm": 3806,
+      "keyCities": [
+        "Srinagar",
+        "Jammu",
+        "Amritsar",
+        "Delhi",
+        "Agra",
+        "Gwalior",
+        "Nagpur",
+        "Hyderabad",
+        "Bangalore",
+        "Salem",
+        "Madurai",
+        "Kanyakumari"
+      ],
+      "averageSpeedKmH": 78,
+      "tollPlazasCount": 42,
+      "terrain": "Mixed (Plains, Deccan Plateau, Ghats)"
+    },
+    {
+      "highwayNumber": "NH48",
+      "name": "Golden Quadrilateral Western Corridor (Delhi to Chennai)",
+      "lengthKm": 2807,
+      "keyCities": [
+        "Delhi",
+        "Jaipur",
+        "Udaipur",
+        "Ahmedabad",
+        "Vadodara",
+        "Mumbai",
+        "Pune",
+        "Belgaum",
+        "Bangalore",
+        "Chennai"
+      ],
+      "averageSpeedKmH": 82,
+      "tollPlazasCount": 34,
+      "terrain": "Expressway & 6-lane National Highway"
+    },
+    {
+      "highwayNumber": "NH66",
+      "name": "Konkan Coastal Highway (Panvel to Kanyakumari)",
+      "lengthKm": 1640,
+      "keyCities": [
+        "Mumbai",
+        "Alibaug",
+        "Chiplun",
+        "Goa (Panaji)",
+        "Karwar",
+        "Gokarna",
+        "Udupi",
+        "Mangalore",
+        "Kochi",
+        "Kovalam",
+        "Kanyakumari"
+      ],
+      "averageSpeedKmH": 58,
+      "tollPlazasCount": 18,
+      "terrain": "Scenic Coastal Ghats & Estuaries"
+    },
+    {
+      "highwayNumber": "NH19",
+      "name": "Grand Trunk Road Corridor (Delhi to Kolkata)",
+      "lengthKm": 1490,
+      "keyCities": [
+        "Delhi",
+        "Mathura",
+        "Agra",
+        "Kanpur",
+        "Allahabad",
+        "Varanasi",
+        "Gaya",
+        "Asansol",
+        "Kolkata"
+      ],
+      "averageSpeedKmH": 75,
+      "tollPlazasCount": 22,
+      "terrain": "Gangetic Plains"
+    },
+    {
+      "highwayNumber": "NH27",
+      "name": "East-West Corridor (Porbandar to Silchar)",
+      "lengthKm": 3507,
+      "keyCities": [
+        "Porbandar",
+        "Udaipur",
+        "Kota",
+        "Jhansi",
+        "Kanpur",
+        "Lucknow",
+        "Gorakhpur",
+        "Muzaffarpur",
+        "Siliguri",
+        "Guwahati"
+      ],
+      "averageSpeedKmH": 72,
+      "tollPlazasCount": 38,
+      "terrain": "Cross-Country Plains & River Basins"
+    }
+  ],
+  "totalCorridors": 5
+}
