@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-ooty",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-ooty-stop-1",
+      "name": "Ooty Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.3902,
+        "lng": 76.675
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ooty-stop-2",
+      "name": "Ooty Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.3952,
+        "lng": 76.68
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ooty-stop-3",
+      "name": "Ooty Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4002,
+        "lng": 76.685
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ooty-stop-4",
+      "name": "Ooty Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4052,
+        "lng": 76.69
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ooty-stop-5",
+      "name": "Ooty Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.695
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ooty-stop-6",
+      "name": "Ooty Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4152,
+        "lng": 76.7
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ooty-stop-7",
+      "name": "Ooty Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4202,
+        "lng": 76.705
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ooty-stop-8",
+      "name": "Ooty Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4252,
+        "lng": 76.71
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ooty-stop-9",
+      "name": "Ooty Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.3902,
+        "lng": 76.675
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ooty-stop-10",
+      "name": "Ooty Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.3952,
+        "lng": 76.68
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ooty-stop-11",
+      "name": "Ooty Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4002,
+        "lng": 76.685
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ooty-stop-12",
+      "name": "Ooty Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4052,
+        "lng": 76.69
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ooty-stop-13",
+      "name": "Ooty Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.695
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ooty-stop-14",
+      "name": "Ooty Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4152,
+        "lng": 76.7
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ooty-stop-15",
+      "name": "Ooty Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4202,
+        "lng": 76.705
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ooty-stop-16",
+      "name": "Ooty Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4252,
+        "lng": 76.71
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ooty-stop-17",
+      "name": "Ooty Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.3902,
+        "lng": 76.675
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ooty-stop-18",
+      "name": "Ooty Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.3952,
+        "lng": 76.68
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ooty-stop-19",
+      "name": "Ooty Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4002,
+        "lng": 76.685
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ooty-stop-20",
+      "name": "Ooty Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4052,
+        "lng": 76.69
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ooty-stop-21",
+      "name": "Ooty Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.695
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ooty-stop-22",
+      "name": "Ooty Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4152,
+        "lng": 76.7
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ooty-stop-23",
+      "name": "Ooty Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4202,
+        "lng": 76.705
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ooty-stop-24",
+      "name": "Ooty Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4252,
+        "lng": 76.71
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ooty-stop-25",
+      "name": "Ooty Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.3902,
+        "lng": 76.675
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ooty-stop-26",
+      "name": "Ooty Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.3952,
+        "lng": 76.68
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-ooty-stop-27",
+      "name": "Ooty Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4002,
+        "lng": 76.685
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-ooty-stop-28",
+      "name": "Ooty Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4052,
+        "lng": 76.69
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-ooty-stop-29",
+      "name": "Ooty Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.695
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-ooty-stop-30",
+      "name": "Ooty Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-ooty",
+      "coordinates": {
+        "lat": 11.4152,
+        "lng": 76.7
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
