@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-darjeeling",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-darjeeling-stop-1",
+      "name": "Darjeeling Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.021,
+        "lng": 88.2463
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-darjeeling-stop-2",
+      "name": "Darjeeling Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.026,
+        "lng": 88.2513
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-darjeeling-stop-3",
+      "name": "Darjeeling Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.031,
+        "lng": 88.2563
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-darjeeling-stop-4",
+      "name": "Darjeeling Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.036,
+        "lng": 88.2613
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-darjeeling-stop-5",
+      "name": "Darjeeling Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.041,
+        "lng": 88.2663
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-darjeeling-stop-6",
+      "name": "Darjeeling Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.046,
+        "lng": 88.2713
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-darjeeling-stop-7",
+      "name": "Darjeeling Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.051,
+        "lng": 88.2763
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-darjeeling-stop-8",
+      "name": "Darjeeling Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.056,
+        "lng": 88.2813
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-darjeeling-stop-9",
+      "name": "Darjeeling Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.021,
+        "lng": 88.2463
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-darjeeling-stop-10",
+      "name": "Darjeeling Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.026,
+        "lng": 88.2513
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-darjeeling-stop-11",
+      "name": "Darjeeling Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.031,
+        "lng": 88.2563
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-darjeeling-stop-12",
+      "name": "Darjeeling Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.036,
+        "lng": 88.2613
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-darjeeling-stop-13",
+      "name": "Darjeeling Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.041,
+        "lng": 88.2663
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-darjeeling-stop-14",
+      "name": "Darjeeling Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.046,
+        "lng": 88.2713
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-darjeeling-stop-15",
+      "name": "Darjeeling Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.051,
+        "lng": 88.2763
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-darjeeling-stop-16",
+      "name": "Darjeeling Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.056,
+        "lng": 88.2813
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-darjeeling-stop-17",
+      "name": "Darjeeling Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.021,
+        "lng": 88.2463
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-darjeeling-stop-18",
+      "name": "Darjeeling Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.026,
+        "lng": 88.2513
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-darjeeling-stop-19",
+      "name": "Darjeeling Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.031,
+        "lng": 88.2563
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-darjeeling-stop-20",
+      "name": "Darjeeling Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.036,
+        "lng": 88.2613
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-darjeeling-stop-21",
+      "name": "Darjeeling Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.041,
+        "lng": 88.2663
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-darjeeling-stop-22",
+      "name": "Darjeeling Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.046,
+        "lng": 88.2713
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-darjeeling-stop-23",
+      "name": "Darjeeling Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.051,
+        "lng": 88.2763
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-darjeeling-stop-24",
+      "name": "Darjeeling Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.056,
+        "lng": 88.2813
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-darjeeling-stop-25",
+      "name": "Darjeeling Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.021,
+        "lng": 88.2463
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-darjeeling-stop-26",
+      "name": "Darjeeling Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.026,
+        "lng": 88.2513
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-darjeeling-stop-27",
+      "name": "Darjeeling Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.031,
+        "lng": 88.2563
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-darjeeling-stop-28",
+      "name": "Darjeeling Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.036,
+        "lng": 88.2613
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-darjeeling-stop-29",
+      "name": "Darjeeling Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.041,
+        "lng": 88.2663
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-darjeeling-stop-30",
+      "name": "Darjeeling Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-darjeeling",
+      "coordinates": {
+        "lat": 27.046,
+        "lng": 88.2713
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
