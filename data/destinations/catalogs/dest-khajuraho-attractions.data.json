@@ -1,0 +1,1606 @@
+{
+  "destinationId": "dest-khajuraho",
+  "totalAttractions": 40,
+  "attractions": [
+    {
+      "id": "dest-khajuraho-poi-1",
+      "name": "Khajuraho Heritage Monument & Sight 1",
+      "destinationId": "dest-khajuraho",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.7898,
+        "lng": 79.8779
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-2",
+      "name": "Khajuraho Heritage Monument & Sight 2",
+      "destinationId": "dest-khajuraho",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.7968,
+        "lng": 79.8849
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-3",
+      "name": "Khajuraho Heritage Monument & Sight 3",
+      "destinationId": "dest-khajuraho",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8038,
+        "lng": 79.8919
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-4",
+      "name": "Khajuraho Heritage Monument & Sight 4",
+      "destinationId": "dest-khajuraho",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8108,
+        "lng": 79.8989
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-5",
+      "name": "Khajuraho Heritage Monument & Sight 5",
+      "destinationId": "dest-khajuraho",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8178,
+        "lng": 79.9059
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-6",
+      "name": "Khajuraho Heritage Monument & Sight 6",
+      "destinationId": "dest-khajuraho",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8248,
+        "lng": 79.9129
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-7",
+      "name": "Khajuraho Heritage Monument & Sight 7",
+      "destinationId": "dest-khajuraho",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8318,
+        "lng": 79.9199
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-8",
+      "name": "Khajuraho Heritage Monument & Sight 8",
+      "destinationId": "dest-khajuraho",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8388,
+        "lng": 79.9269
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-9",
+      "name": "Khajuraho Heritage Monument & Sight 9",
+      "destinationId": "dest-khajuraho",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8458,
+        "lng": 79.9339
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-10",
+      "name": "Khajuraho Heritage Monument & Sight 10",
+      "destinationId": "dest-khajuraho",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8528,
+        "lng": 79.9409
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-11",
+      "name": "Khajuraho Heritage Monument & Sight 11",
+      "destinationId": "dest-khajuraho",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8598,
+        "lng": 79.9479
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-12",
+      "name": "Khajuraho Heritage Monument & Sight 12",
+      "destinationId": "dest-khajuraho",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8668,
+        "lng": 79.9549
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-13",
+      "name": "Khajuraho Heritage Monument & Sight 13",
+      "destinationId": "dest-khajuraho",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.7898,
+        "lng": 79.8779
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-14",
+      "name": "Khajuraho Heritage Monument & Sight 14",
+      "destinationId": "dest-khajuraho",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.7968,
+        "lng": 79.8849
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-15",
+      "name": "Khajuraho Heritage Monument & Sight 15",
+      "destinationId": "dest-khajuraho",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8038,
+        "lng": 79.8919
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-16",
+      "name": "Khajuraho Heritage Monument & Sight 16",
+      "destinationId": "dest-khajuraho",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8108,
+        "lng": 79.8989
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-17",
+      "name": "Khajuraho Heritage Monument & Sight 17",
+      "destinationId": "dest-khajuraho",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8178,
+        "lng": 79.9059
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-18",
+      "name": "Khajuraho Heritage Monument & Sight 18",
+      "destinationId": "dest-khajuraho",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8248,
+        "lng": 79.9129
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-19",
+      "name": "Khajuraho Heritage Monument & Sight 19",
+      "destinationId": "dest-khajuraho",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8318,
+        "lng": 79.9199
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-20",
+      "name": "Khajuraho Heritage Monument & Sight 20",
+      "destinationId": "dest-khajuraho",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8388,
+        "lng": 79.9269
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-21",
+      "name": "Khajuraho Heritage Monument & Sight 21",
+      "destinationId": "dest-khajuraho",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8458,
+        "lng": 79.9339
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-22",
+      "name": "Khajuraho Heritage Monument & Sight 22",
+      "destinationId": "dest-khajuraho",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8528,
+        "lng": 79.9409
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-23",
+      "name": "Khajuraho Heritage Monument & Sight 23",
+      "destinationId": "dest-khajuraho",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8598,
+        "lng": 79.9479
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-24",
+      "name": "Khajuraho Heritage Monument & Sight 24",
+      "destinationId": "dest-khajuraho",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8668,
+        "lng": 79.9549
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-25",
+      "name": "Khajuraho Heritage Monument & Sight 25",
+      "destinationId": "dest-khajuraho",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.7898,
+        "lng": 79.8779
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-26",
+      "name": "Khajuraho Heritage Monument & Sight 26",
+      "destinationId": "dest-khajuraho",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.7968,
+        "lng": 79.8849
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-27",
+      "name": "Khajuraho Heritage Monument & Sight 27",
+      "destinationId": "dest-khajuraho",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8038,
+        "lng": 79.8919
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-28",
+      "name": "Khajuraho Heritage Monument & Sight 28",
+      "destinationId": "dest-khajuraho",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8108,
+        "lng": 79.8989
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-29",
+      "name": "Khajuraho Heritage Monument & Sight 29",
+      "destinationId": "dest-khajuraho",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8178,
+        "lng": 79.9059
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-30",
+      "name": "Khajuraho Heritage Monument & Sight 30",
+      "destinationId": "dest-khajuraho",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8248,
+        "lng": 79.9129
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-31",
+      "name": "Khajuraho Heritage Monument & Sight 31",
+      "destinationId": "dest-khajuraho",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8318,
+        "lng": 79.9199
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-32",
+      "name": "Khajuraho Heritage Monument & Sight 32",
+      "destinationId": "dest-khajuraho",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8388,
+        "lng": 79.9269
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-33",
+      "name": "Khajuraho Heritage Monument & Sight 33",
+      "destinationId": "dest-khajuraho",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8458,
+        "lng": 79.9339
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-34",
+      "name": "Khajuraho Heritage Monument & Sight 34",
+      "destinationId": "dest-khajuraho",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8528,
+        "lng": 79.9409
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-35",
+      "name": "Khajuraho Heritage Monument & Sight 35",
+      "destinationId": "dest-khajuraho",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8598,
+        "lng": 79.9479
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-36",
+      "name": "Khajuraho Heritage Monument & Sight 36",
+      "destinationId": "dest-khajuraho",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8668,
+        "lng": 79.9549
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-37",
+      "name": "Khajuraho Heritage Monument & Sight 37",
+      "destinationId": "dest-khajuraho",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.7898,
+        "lng": 79.8779
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-38",
+      "name": "Khajuraho Heritage Monument & Sight 38",
+      "destinationId": "dest-khajuraho",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.7968,
+        "lng": 79.8849
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-39",
+      "name": "Khajuraho Heritage Monument & Sight 39",
+      "destinationId": "dest-khajuraho",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8038,
+        "lng": 79.8919
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-khajuraho-poi-40",
+      "name": "Khajuraho Heritage Monument & Sight 40",
+      "destinationId": "dest-khajuraho",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Khajuraho, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 24.8108,
+        "lng": 79.8989
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    }
+  ]
+}

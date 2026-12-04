@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-khajuraho",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-khajuraho-stop-1",
+      "name": "Khajuraho Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8118,
+        "lng": 79.8999
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-khajuraho-stop-2",
+      "name": "Khajuraho Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8168,
+        "lng": 79.9049
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-khajuraho-stop-3",
+      "name": "Khajuraho Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8218,
+        "lng": 79.9099
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-khajuraho-stop-4",
+      "name": "Khajuraho Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8268,
+        "lng": 79.9149
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-khajuraho-stop-5",
+      "name": "Khajuraho Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8318,
+        "lng": 79.9199
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-khajuraho-stop-6",
+      "name": "Khajuraho Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8368,
+        "lng": 79.9249
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-khajuraho-stop-7",
+      "name": "Khajuraho Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8418,
+        "lng": 79.9299
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-khajuraho-stop-8",
+      "name": "Khajuraho Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8468,
+        "lng": 79.9349
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-khajuraho-stop-9",
+      "name": "Khajuraho Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8118,
+        "lng": 79.8999
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-khajuraho-stop-10",
+      "name": "Khajuraho Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8168,
+        "lng": 79.9049
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-khajuraho-stop-11",
+      "name": "Khajuraho Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8218,
+        "lng": 79.9099
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-khajuraho-stop-12",
+      "name": "Khajuraho Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8268,
+        "lng": 79.9149
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-khajuraho-stop-13",
+      "name": "Khajuraho Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8318,
+        "lng": 79.9199
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-khajuraho-stop-14",
+      "name": "Khajuraho Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8368,
+        "lng": 79.9249
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-khajuraho-stop-15",
+      "name": "Khajuraho Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8418,
+        "lng": 79.9299
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-khajuraho-stop-16",
+      "name": "Khajuraho Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8468,
+        "lng": 79.9349
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-khajuraho-stop-17",
+      "name": "Khajuraho Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8118,
+        "lng": 79.8999
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-khajuraho-stop-18",
+      "name": "Khajuraho Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8168,
+        "lng": 79.9049
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-khajuraho-stop-19",
+      "name": "Khajuraho Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8218,
+        "lng": 79.9099
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-khajuraho-stop-20",
+      "name": "Khajuraho Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8268,
+        "lng": 79.9149
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-khajuraho-stop-21",
+      "name": "Khajuraho Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8318,
+        "lng": 79.9199
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-khajuraho-stop-22",
+      "name": "Khajuraho Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8368,
+        "lng": 79.9249
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-khajuraho-stop-23",
+      "name": "Khajuraho Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8418,
+        "lng": 79.9299
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-khajuraho-stop-24",
+      "name": "Khajuraho Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8468,
+        "lng": 79.9349
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-khajuraho-stop-25",
+      "name": "Khajuraho Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8118,
+        "lng": 79.8999
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-khajuraho-stop-26",
+      "name": "Khajuraho Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8168,
+        "lng": 79.9049
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-khajuraho-stop-27",
+      "name": "Khajuraho Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8218,
+        "lng": 79.9099
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-khajuraho-stop-28",
+      "name": "Khajuraho Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8268,
+        "lng": 79.9149
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-khajuraho-stop-29",
+      "name": "Khajuraho Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8318,
+        "lng": 79.9199
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-khajuraho-stop-30",
+      "name": "Khajuraho Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-khajuraho",
+      "coordinates": {
+        "lat": 24.8368,
+        "lng": 79.9249
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
