@@ -1,0 +1,1606 @@
+{
+  "destinationId": "dest-jaisalmer",
+  "totalAttractions": 40,
+  "attractions": [
+    {
+      "id": "dest-jaisalmer-poi-1",
+      "name": "Jaisalmer Heritage Monument & Sight 1",
+      "destinationId": "dest-jaisalmer",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8737,
+        "lng": 70.8663
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-2",
+      "name": "Jaisalmer Heritage Monument & Sight 2",
+      "destinationId": "dest-jaisalmer",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8807,
+        "lng": 70.8733
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-3",
+      "name": "Jaisalmer Heritage Monument & Sight 3",
+      "destinationId": "dest-jaisalmer",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8877,
+        "lng": 70.8803
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-4",
+      "name": "Jaisalmer Heritage Monument & Sight 4",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8947,
+        "lng": 70.8873
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-5",
+      "name": "Jaisalmer Heritage Monument & Sight 5",
+      "destinationId": "dest-jaisalmer",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9017,
+        "lng": 70.8943
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-6",
+      "name": "Jaisalmer Heritage Monument & Sight 6",
+      "destinationId": "dest-jaisalmer",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9087,
+        "lng": 70.9013
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-7",
+      "name": "Jaisalmer Heritage Monument & Sight 7",
+      "destinationId": "dest-jaisalmer",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9157,
+        "lng": 70.9083
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-8",
+      "name": "Jaisalmer Heritage Monument & Sight 8",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9227,
+        "lng": 70.9153
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-9",
+      "name": "Jaisalmer Heritage Monument & Sight 9",
+      "destinationId": "dest-jaisalmer",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9297,
+        "lng": 70.9223
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-10",
+      "name": "Jaisalmer Heritage Monument & Sight 10",
+      "destinationId": "dest-jaisalmer",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9367,
+        "lng": 70.9293
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-11",
+      "name": "Jaisalmer Heritage Monument & Sight 11",
+      "destinationId": "dest-jaisalmer",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9437,
+        "lng": 70.9363
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-12",
+      "name": "Jaisalmer Heritage Monument & Sight 12",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9507,
+        "lng": 70.9433
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-13",
+      "name": "Jaisalmer Heritage Monument & Sight 13",
+      "destinationId": "dest-jaisalmer",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8737,
+        "lng": 70.8663
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-14",
+      "name": "Jaisalmer Heritage Monument & Sight 14",
+      "destinationId": "dest-jaisalmer",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8807,
+        "lng": 70.8733
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-15",
+      "name": "Jaisalmer Heritage Monument & Sight 15",
+      "destinationId": "dest-jaisalmer",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8877,
+        "lng": 70.8803
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-16",
+      "name": "Jaisalmer Heritage Monument & Sight 16",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8947,
+        "lng": 70.8873
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-17",
+      "name": "Jaisalmer Heritage Monument & Sight 17",
+      "destinationId": "dest-jaisalmer",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9017,
+        "lng": 70.8943
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-18",
+      "name": "Jaisalmer Heritage Monument & Sight 18",
+      "destinationId": "dest-jaisalmer",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9087,
+        "lng": 70.9013
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-19",
+      "name": "Jaisalmer Heritage Monument & Sight 19",
+      "destinationId": "dest-jaisalmer",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9157,
+        "lng": 70.9083
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-20",
+      "name": "Jaisalmer Heritage Monument & Sight 20",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9227,
+        "lng": 70.9153
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-21",
+      "name": "Jaisalmer Heritage Monument & Sight 21",
+      "destinationId": "dest-jaisalmer",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9297,
+        "lng": 70.9223
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-22",
+      "name": "Jaisalmer Heritage Monument & Sight 22",
+      "destinationId": "dest-jaisalmer",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9367,
+        "lng": 70.9293
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-23",
+      "name": "Jaisalmer Heritage Monument & Sight 23",
+      "destinationId": "dest-jaisalmer",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9437,
+        "lng": 70.9363
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-24",
+      "name": "Jaisalmer Heritage Monument & Sight 24",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9507,
+        "lng": 70.9433
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-25",
+      "name": "Jaisalmer Heritage Monument & Sight 25",
+      "destinationId": "dest-jaisalmer",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8737,
+        "lng": 70.8663
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-26",
+      "name": "Jaisalmer Heritage Monument & Sight 26",
+      "destinationId": "dest-jaisalmer",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8807,
+        "lng": 70.8733
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-27",
+      "name": "Jaisalmer Heritage Monument & Sight 27",
+      "destinationId": "dest-jaisalmer",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8877,
+        "lng": 70.8803
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-28",
+      "name": "Jaisalmer Heritage Monument & Sight 28",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8947,
+        "lng": 70.8873
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-29",
+      "name": "Jaisalmer Heritage Monument & Sight 29",
+      "destinationId": "dest-jaisalmer",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9017,
+        "lng": 70.8943
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-30",
+      "name": "Jaisalmer Heritage Monument & Sight 30",
+      "destinationId": "dest-jaisalmer",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9087,
+        "lng": 70.9013
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-31",
+      "name": "Jaisalmer Heritage Monument & Sight 31",
+      "destinationId": "dest-jaisalmer",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9157,
+        "lng": 70.9083
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-32",
+      "name": "Jaisalmer Heritage Monument & Sight 32",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9227,
+        "lng": 70.9153
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-33",
+      "name": "Jaisalmer Heritage Monument & Sight 33",
+      "destinationId": "dest-jaisalmer",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9297,
+        "lng": 70.9223
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-34",
+      "name": "Jaisalmer Heritage Monument & Sight 34",
+      "destinationId": "dest-jaisalmer",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9367,
+        "lng": 70.9293
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-35",
+      "name": "Jaisalmer Heritage Monument & Sight 35",
+      "destinationId": "dest-jaisalmer",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9437,
+        "lng": 70.9363
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-36",
+      "name": "Jaisalmer Heritage Monument & Sight 36",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.9507,
+        "lng": 70.9433
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-37",
+      "name": "Jaisalmer Heritage Monument & Sight 37",
+      "destinationId": "dest-jaisalmer",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8737,
+        "lng": 70.8663
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-38",
+      "name": "Jaisalmer Heritage Monument & Sight 38",
+      "destinationId": "dest-jaisalmer",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8807,
+        "lng": 70.8733
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-39",
+      "name": "Jaisalmer Heritage Monument & Sight 39",
+      "destinationId": "dest-jaisalmer",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8877,
+        "lng": 70.8803
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-jaisalmer-poi-40",
+      "name": "Jaisalmer Heritage Monument & Sight 40",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Jaisalmer, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 26.8947,
+        "lng": 70.8873
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    }
+  ]
+}
