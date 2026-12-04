@@ -1,0 +1,916 @@
+{
+  "destinationId": "dest-jaisalmer",
+  "totalActivities": 35,
+  "activities": [
+    {
+      "id": "dest-jaisalmer-act-1",
+      "title": "Jaisalmer Adventure & Cultural Excursion 1",
+      "destinationId": "dest-jaisalmer",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 65,
+      "coordinates": {
+        "lat": 26.8857,
+        "lng": 70.8783
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-2",
+      "title": "Jaisalmer Adventure & Cultural Excursion 2",
+      "destinationId": "dest-jaisalmer",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 79,
+      "coordinates": {
+        "lat": 26.8917,
+        "lng": 70.8843
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-3",
+      "title": "Jaisalmer Adventure & Cultural Excursion 3",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 93,
+      "coordinates": {
+        "lat": 26.8977,
+        "lng": 70.8903
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-4",
+      "title": "Jaisalmer Adventure & Cultural Excursion 4",
+      "destinationId": "dest-jaisalmer",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 107,
+      "coordinates": {
+        "lat": 26.9037,
+        "lng": 70.8963
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-5",
+      "title": "Jaisalmer Adventure & Cultural Excursion 5",
+      "destinationId": "dest-jaisalmer",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 121,
+      "coordinates": {
+        "lat": 26.9097,
+        "lng": 70.9023
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-6",
+      "title": "Jaisalmer Adventure & Cultural Excursion 6",
+      "destinationId": "dest-jaisalmer",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 3100,
+      "rating": 4.8,
+      "reviewCount": 135,
+      "coordinates": {
+        "lat": 26.9157,
+        "lng": 70.9083
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-7",
+      "title": "Jaisalmer Adventure & Cultural Excursion 7",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 149,
+      "coordinates": {
+        "lat": 26.9217,
+        "lng": 70.9143
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-8",
+      "title": "Jaisalmer Adventure & Cultural Excursion 8",
+      "destinationId": "dest-jaisalmer",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 163,
+      "coordinates": {
+        "lat": 26.9277,
+        "lng": 70.9203
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-9",
+      "title": "Jaisalmer Adventure & Cultural Excursion 9",
+      "destinationId": "dest-jaisalmer",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 177,
+      "coordinates": {
+        "lat": 26.9337,
+        "lng": 70.9263
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-10",
+      "title": "Jaisalmer Adventure & Cultural Excursion 10",
+      "destinationId": "dest-jaisalmer",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 191,
+      "coordinates": {
+        "lat": 26.9397,
+        "lng": 70.9323
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-11",
+      "title": "Jaisalmer Adventure & Cultural Excursion 11",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 205,
+      "coordinates": {
+        "lat": 26.8857,
+        "lng": 70.8783
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-12",
+      "title": "Jaisalmer Adventure & Cultural Excursion 12",
+      "destinationId": "dest-jaisalmer",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 3100,
+      "rating": 4.8,
+      "reviewCount": 219,
+      "coordinates": {
+        "lat": 26.8917,
+        "lng": 70.8843
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-13",
+      "title": "Jaisalmer Adventure & Cultural Excursion 13",
+      "destinationId": "dest-jaisalmer",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 233,
+      "coordinates": {
+        "lat": 26.8977,
+        "lng": 70.8903
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-14",
+      "title": "Jaisalmer Adventure & Cultural Excursion 14",
+      "destinationId": "dest-jaisalmer",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 247,
+      "coordinates": {
+        "lat": 26.9037,
+        "lng": 70.8963
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-15",
+      "title": "Jaisalmer Adventure & Cultural Excursion 15",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 261,
+      "coordinates": {
+        "lat": 26.9097,
+        "lng": 70.9023
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-16",
+      "title": "Jaisalmer Adventure & Cultural Excursion 16",
+      "destinationId": "dest-jaisalmer",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 275,
+      "coordinates": {
+        "lat": 26.9157,
+        "lng": 70.9083
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-17",
+      "title": "Jaisalmer Adventure & Cultural Excursion 17",
+      "destinationId": "dest-jaisalmer",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 289,
+      "coordinates": {
+        "lat": 26.9217,
+        "lng": 70.9143
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-18",
+      "title": "Jaisalmer Adventure & Cultural Excursion 18",
+      "destinationId": "dest-jaisalmer",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 3100,
+      "rating": 4.8,
+      "reviewCount": 303,
+      "coordinates": {
+        "lat": 26.9277,
+        "lng": 70.9203
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-19",
+      "title": "Jaisalmer Adventure & Cultural Excursion 19",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 317,
+      "coordinates": {
+        "lat": 26.9337,
+        "lng": 70.9263
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-20",
+      "title": "Jaisalmer Adventure & Cultural Excursion 20",
+      "destinationId": "dest-jaisalmer",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 331,
+      "coordinates": {
+        "lat": 26.9397,
+        "lng": 70.9323
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-21",
+      "title": "Jaisalmer Adventure & Cultural Excursion 21",
+      "destinationId": "dest-jaisalmer",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 345,
+      "coordinates": {
+        "lat": 26.8857,
+        "lng": 70.8783
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-22",
+      "title": "Jaisalmer Adventure & Cultural Excursion 22",
+      "destinationId": "dest-jaisalmer",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 359,
+      "coordinates": {
+        "lat": 26.8917,
+        "lng": 70.8843
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-23",
+      "title": "Jaisalmer Adventure & Cultural Excursion 23",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 373,
+      "coordinates": {
+        "lat": 26.8977,
+        "lng": 70.8903
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-24",
+      "title": "Jaisalmer Adventure & Cultural Excursion 24",
+      "destinationId": "dest-jaisalmer",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 3100,
+      "rating": 4.8,
+      "reviewCount": 387,
+      "coordinates": {
+        "lat": 26.9037,
+        "lng": 70.8963
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-25",
+      "title": "Jaisalmer Adventure & Cultural Excursion 25",
+      "destinationId": "dest-jaisalmer",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 401,
+      "coordinates": {
+        "lat": 26.9097,
+        "lng": 70.9023
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-26",
+      "title": "Jaisalmer Adventure & Cultural Excursion 26",
+      "destinationId": "dest-jaisalmer",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 415,
+      "coordinates": {
+        "lat": 26.9157,
+        "lng": 70.9083
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-27",
+      "title": "Jaisalmer Adventure & Cultural Excursion 27",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 429,
+      "coordinates": {
+        "lat": 26.9217,
+        "lng": 70.9143
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-28",
+      "title": "Jaisalmer Adventure & Cultural Excursion 28",
+      "destinationId": "dest-jaisalmer",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 443,
+      "coordinates": {
+        "lat": 26.9277,
+        "lng": 70.9203
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-29",
+      "title": "Jaisalmer Adventure & Cultural Excursion 29",
+      "destinationId": "dest-jaisalmer",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 457,
+      "coordinates": {
+        "lat": 26.9337,
+        "lng": 70.9263
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-30",
+      "title": "Jaisalmer Adventure & Cultural Excursion 30",
+      "destinationId": "dest-jaisalmer",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 3100,
+      "rating": 4.8,
+      "reviewCount": 471,
+      "coordinates": {
+        "lat": 26.9397,
+        "lng": 70.9323
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-31",
+      "title": "Jaisalmer Adventure & Cultural Excursion 31",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 850,
+      "rating": 4.3,
+      "reviewCount": 485,
+      "coordinates": {
+        "lat": 26.8857,
+        "lng": 70.8783
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-32",
+      "title": "Jaisalmer Adventure & Cultural Excursion 32",
+      "destinationId": "dest-jaisalmer",
+      "category": "HERITAGE_WALK",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 300,
+      "pricePerPersonInr": 1300,
+      "rating": 4.4,
+      "reviewCount": 499,
+      "coordinates": {
+        "lat": 26.8917,
+        "lng": 70.8843
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-33",
+      "title": "Jaisalmer Adventure & Cultural Excursion 33",
+      "destinationId": "dest-jaisalmer",
+      "category": "OUTDOOR_ADVENTURE",
+      "difficultyLevel": "CHALLENGING",
+      "durationMinutes": 120,
+      "pricePerPersonInr": 1750,
+      "rating": 4.5,
+      "reviewCount": 513,
+      "coordinates": {
+        "lat": 26.8977,
+        "lng": 70.8903
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-34",
+      "title": "Jaisalmer Adventure & Cultural Excursion 34",
+      "destinationId": "dest-jaisalmer",
+      "category": "WATER_EXPERIENCE",
+      "difficultyLevel": "EASY",
+      "durationMinutes": 180,
+      "pricePerPersonInr": 2200,
+      "rating": 4.6,
+      "reviewCount": 527,
+      "coordinates": {
+        "lat": 26.9037,
+        "lng": 70.8963
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    },
+    {
+      "id": "dest-jaisalmer-act-35",
+      "title": "Jaisalmer Adventure & Cultural Excursion 35",
+      "destinationId": "dest-jaisalmer",
+      "category": "CULINARY_WORKSHOP",
+      "difficultyLevel": "MODERATE",
+      "durationMinutes": 240,
+      "pricePerPersonInr": 2650,
+      "rating": 4.7,
+      "reviewCount": 541,
+      "coordinates": {
+        "lat": 26.9097,
+        "lng": 70.9023
+      },
+      "includedItems": [
+        "Certified English & Hindi speaking instructor / guide",
+        "All necessary safety gear, harnesses, and lifejackets",
+        "Hydration pack, bottled mineral water, and energy snacks",
+        "First-aid kit and emergency medical support"
+      ],
+      "ageRestrictions": {
+        "minimumAge": 8,
+        "maximumAge": 65
+      },
+      "cancellationPolicy": "FULL_REFUND_UP_TO_24_HOURS_PRIOR"
+    }
+  ]
+}

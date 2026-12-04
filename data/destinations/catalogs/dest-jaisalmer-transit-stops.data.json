@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-jaisalmer",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-jaisalmer-stop-1",
+      "name": "Jaisalmer Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.8957,
+        "lng": 70.8883
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaisalmer-stop-2",
+      "name": "Jaisalmer Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9007,
+        "lng": 70.8933
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaisalmer-stop-3",
+      "name": "Jaisalmer Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9057,
+        "lng": 70.8983
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaisalmer-stop-4",
+      "name": "Jaisalmer Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9107,
+        "lng": 70.9033
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaisalmer-stop-5",
+      "name": "Jaisalmer Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9157,
+        "lng": 70.9083
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaisalmer-stop-6",
+      "name": "Jaisalmer Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9207,
+        "lng": 70.9133
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaisalmer-stop-7",
+      "name": "Jaisalmer Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9257,
+        "lng": 70.9183
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaisalmer-stop-8",
+      "name": "Jaisalmer Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9307,
+        "lng": 70.9233
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaisalmer-stop-9",
+      "name": "Jaisalmer Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.8957,
+        "lng": 70.8883
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaisalmer-stop-10",
+      "name": "Jaisalmer Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9007,
+        "lng": 70.8933
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaisalmer-stop-11",
+      "name": "Jaisalmer Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9057,
+        "lng": 70.8983
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaisalmer-stop-12",
+      "name": "Jaisalmer Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9107,
+        "lng": 70.9033
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaisalmer-stop-13",
+      "name": "Jaisalmer Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9157,
+        "lng": 70.9083
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaisalmer-stop-14",
+      "name": "Jaisalmer Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9207,
+        "lng": 70.9133
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaisalmer-stop-15",
+      "name": "Jaisalmer Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9257,
+        "lng": 70.9183
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaisalmer-stop-16",
+      "name": "Jaisalmer Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9307,
+        "lng": 70.9233
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaisalmer-stop-17",
+      "name": "Jaisalmer Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.8957,
+        "lng": 70.8883
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaisalmer-stop-18",
+      "name": "Jaisalmer Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9007,
+        "lng": 70.8933
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaisalmer-stop-19",
+      "name": "Jaisalmer Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9057,
+        "lng": 70.8983
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaisalmer-stop-20",
+      "name": "Jaisalmer Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9107,
+        "lng": 70.9033
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaisalmer-stop-21",
+      "name": "Jaisalmer Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9157,
+        "lng": 70.9083
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaisalmer-stop-22",
+      "name": "Jaisalmer Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9207,
+        "lng": 70.9133
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaisalmer-stop-23",
+      "name": "Jaisalmer Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9257,
+        "lng": 70.9183
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaisalmer-stop-24",
+      "name": "Jaisalmer Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9307,
+        "lng": 70.9233
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaisalmer-stop-25",
+      "name": "Jaisalmer Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.8957,
+        "lng": 70.8883
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaisalmer-stop-26",
+      "name": "Jaisalmer Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9007,
+        "lng": 70.8933
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-jaisalmer-stop-27",
+      "name": "Jaisalmer Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9057,
+        "lng": 70.8983
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-jaisalmer-stop-28",
+      "name": "Jaisalmer Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9107,
+        "lng": 70.9033
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-jaisalmer-stop-29",
+      "name": "Jaisalmer Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9157,
+        "lng": 70.9083
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-jaisalmer-stop-30",
+      "name": "Jaisalmer Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-jaisalmer",
+      "coordinates": {
+        "lat": 26.9207,
+        "lng": 70.9133
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
