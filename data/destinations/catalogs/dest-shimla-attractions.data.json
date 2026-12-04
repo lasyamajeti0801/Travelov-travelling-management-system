@@ -1,0 +1,1606 @@
+{
+  "destinationId": "dest-shimla",
+  "totalAttractions": 40,
+  "attractions": [
+    {
+      "id": "dest-shimla-poi-1",
+      "name": "Shimla Heritage Monument & Sight 1",
+      "destinationId": "dest-shimla",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0628,
+        "lng": 77.1314
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-2",
+      "name": "Shimla Heritage Monument & Sight 2",
+      "destinationId": "dest-shimla",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0698,
+        "lng": 77.1384
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-3",
+      "name": "Shimla Heritage Monument & Sight 3",
+      "destinationId": "dest-shimla",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0768,
+        "lng": 77.1454
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-4",
+      "name": "Shimla Heritage Monument & Sight 4",
+      "destinationId": "dest-shimla",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0838,
+        "lng": 77.1524
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-5",
+      "name": "Shimla Heritage Monument & Sight 5",
+      "destinationId": "dest-shimla",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0908,
+        "lng": 77.1594
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-6",
+      "name": "Shimla Heritage Monument & Sight 6",
+      "destinationId": "dest-shimla",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0978,
+        "lng": 77.1664
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-7",
+      "name": "Shimla Heritage Monument & Sight 7",
+      "destinationId": "dest-shimla",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1048,
+        "lng": 77.1734
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-8",
+      "name": "Shimla Heritage Monument & Sight 8",
+      "destinationId": "dest-shimla",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1118,
+        "lng": 77.1804
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-9",
+      "name": "Shimla Heritage Monument & Sight 9",
+      "destinationId": "dest-shimla",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1188,
+        "lng": 77.1874
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-10",
+      "name": "Shimla Heritage Monument & Sight 10",
+      "destinationId": "dest-shimla",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1258,
+        "lng": 77.1944
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-11",
+      "name": "Shimla Heritage Monument & Sight 11",
+      "destinationId": "dest-shimla",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1328,
+        "lng": 77.2014
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-12",
+      "name": "Shimla Heritage Monument & Sight 12",
+      "destinationId": "dest-shimla",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1398,
+        "lng": 77.2084
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-13",
+      "name": "Shimla Heritage Monument & Sight 13",
+      "destinationId": "dest-shimla",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0628,
+        "lng": 77.1314
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-14",
+      "name": "Shimla Heritage Monument & Sight 14",
+      "destinationId": "dest-shimla",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0698,
+        "lng": 77.1384
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-15",
+      "name": "Shimla Heritage Monument & Sight 15",
+      "destinationId": "dest-shimla",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0768,
+        "lng": 77.1454
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-16",
+      "name": "Shimla Heritage Monument & Sight 16",
+      "destinationId": "dest-shimla",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0838,
+        "lng": 77.1524
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-17",
+      "name": "Shimla Heritage Monument & Sight 17",
+      "destinationId": "dest-shimla",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0908,
+        "lng": 77.1594
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-18",
+      "name": "Shimla Heritage Monument & Sight 18",
+      "destinationId": "dest-shimla",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0978,
+        "lng": 77.1664
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-19",
+      "name": "Shimla Heritage Monument & Sight 19",
+      "destinationId": "dest-shimla",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1048,
+        "lng": 77.1734
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-20",
+      "name": "Shimla Heritage Monument & Sight 20",
+      "destinationId": "dest-shimla",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1118,
+        "lng": 77.1804
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-21",
+      "name": "Shimla Heritage Monument & Sight 21",
+      "destinationId": "dest-shimla",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1188,
+        "lng": 77.1874
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-22",
+      "name": "Shimla Heritage Monument & Sight 22",
+      "destinationId": "dest-shimla",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1258,
+        "lng": 77.1944
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-23",
+      "name": "Shimla Heritage Monument & Sight 23",
+      "destinationId": "dest-shimla",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1328,
+        "lng": 77.2014
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-24",
+      "name": "Shimla Heritage Monument & Sight 24",
+      "destinationId": "dest-shimla",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1398,
+        "lng": 77.2084
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-25",
+      "name": "Shimla Heritage Monument & Sight 25",
+      "destinationId": "dest-shimla",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0628,
+        "lng": 77.1314
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-26",
+      "name": "Shimla Heritage Monument & Sight 26",
+      "destinationId": "dest-shimla",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0698,
+        "lng": 77.1384
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-27",
+      "name": "Shimla Heritage Monument & Sight 27",
+      "destinationId": "dest-shimla",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0768,
+        "lng": 77.1454
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-28",
+      "name": "Shimla Heritage Monument & Sight 28",
+      "destinationId": "dest-shimla",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0838,
+        "lng": 77.1524
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-29",
+      "name": "Shimla Heritage Monument & Sight 29",
+      "destinationId": "dest-shimla",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0908,
+        "lng": 77.1594
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-30",
+      "name": "Shimla Heritage Monument & Sight 30",
+      "destinationId": "dest-shimla",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0978,
+        "lng": 77.1664
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-31",
+      "name": "Shimla Heritage Monument & Sight 31",
+      "destinationId": "dest-shimla",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1048,
+        "lng": 77.1734
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-32",
+      "name": "Shimla Heritage Monument & Sight 32",
+      "destinationId": "dest-shimla",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1118,
+        "lng": 77.1804
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-33",
+      "name": "Shimla Heritage Monument & Sight 33",
+      "destinationId": "dest-shimla",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1188,
+        "lng": 77.1874
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-34",
+      "name": "Shimla Heritage Monument & Sight 34",
+      "destinationId": "dest-shimla",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1258,
+        "lng": 77.1944
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-35",
+      "name": "Shimla Heritage Monument & Sight 35",
+      "destinationId": "dest-shimla",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1328,
+        "lng": 77.2014
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-36",
+      "name": "Shimla Heritage Monument & Sight 36",
+      "destinationId": "dest-shimla",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.1398,
+        "lng": 77.2084
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-37",
+      "name": "Shimla Heritage Monument & Sight 37",
+      "destinationId": "dest-shimla",
+      "category": "HISTORICAL_FORT",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0628,
+        "lng": 77.1314
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-38",
+      "name": "Shimla Heritage Monument & Sight 38",
+      "destinationId": "dest-shimla",
+      "category": "SACRED_TEMPLE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0698,
+        "lng": 77.1384
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-39",
+      "name": "Shimla Heritage Monument & Sight 39",
+      "destinationId": "dest-shimla",
+      "category": "NATURAL_LANDSCAPE",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0768,
+        "lng": 77.1454
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "MORNING"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": false,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    },
+    {
+      "id": "dest-shimla-poi-40",
+      "name": "Shimla Heritage Monument & Sight 40",
+      "destinationId": "dest-shimla",
+      "category": "CULTURAL_MUSEUM",
+      "shortDescription": "Iconic heritage and scenic highlight in Shimla, attracting domestic and global travelers.",
+      "detailedHistory": "Built across significant historical dynasties, this landmark showcases indigenous architectural mastery, intricate stonework, and rich cultural traditions passed through generations.",
+      "coordinates": {
+        "lat": 31.0838,
+        "lng": 77.1524
+      },
+      "visitingHours": {
+        "opensAt": "08:30",
+        "closesAt": "17:30",
+        "lastEntryAt": "17:00",
+        "recommendedDurationMinutes": 90,
+        "bestTimeOfDay": "SUNSET"
+      },
+      "ticketing": {
+        "indianNationalInr": 50,
+        "foreignNationalInr": 600,
+        "studentsInr": 25,
+        "childrenBelow12Free": true,
+        "cameraFeeInr": 100,
+        "videoCameraFeeInr": 250
+      },
+      "facilities": {
+        "wheelchairAccessible": true,
+        "restroomsAvailable": true,
+        "drinkingWaterStations": true,
+        "audioGuideLanguages": [
+          "English",
+          "Hindi",
+          "Regional"
+        ],
+        "cloakRoom": true,
+        "guidedToursAvailable": true
+      },
+      "dressCodeGuidelines": "Modest attire covering shoulders and knees recommended for respectful entry."
+    }
+  ]
+}

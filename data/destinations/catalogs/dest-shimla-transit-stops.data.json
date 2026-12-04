@@ -1,0 +1,396 @@
+{
+  "destinationId": "dest-shimla",
+  "totalTransitStops": 30,
+  "transitStops": [
+    {
+      "id": "dest-shimla-stop-1",
+      "name": "Shimla Transit Junction 1",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0848,
+        "lng": 77.1534
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-shimla-stop-2",
+      "name": "Shimla Transit Junction 2",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0898,
+        "lng": 77.1584
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-shimla-stop-3",
+      "name": "Shimla Transit Junction 3",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0948,
+        "lng": 77.1634
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-shimla-stop-4",
+      "name": "Shimla Transit Junction 4",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0998,
+        "lng": 77.1684
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-shimla-stop-5",
+      "name": "Shimla Transit Junction 5",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1048,
+        "lng": 77.1734
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-shimla-stop-6",
+      "name": "Shimla Transit Junction 6",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1098,
+        "lng": 77.1784
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-shimla-stop-7",
+      "name": "Shimla Transit Junction 7",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1148,
+        "lng": 77.1834
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-shimla-stop-8",
+      "name": "Shimla Transit Junction 8",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1198,
+        "lng": 77.1884
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-shimla-stop-9",
+      "name": "Shimla Transit Junction 9",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0848,
+        "lng": 77.1534
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-shimla-stop-10",
+      "name": "Shimla Transit Junction 10",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0898,
+        "lng": 77.1584
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-shimla-stop-11",
+      "name": "Shimla Transit Junction 11",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0948,
+        "lng": 77.1634
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-shimla-stop-12",
+      "name": "Shimla Transit Junction 12",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0998,
+        "lng": 77.1684
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-shimla-stop-13",
+      "name": "Shimla Transit Junction 13",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1048,
+        "lng": 77.1734
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-shimla-stop-14",
+      "name": "Shimla Transit Junction 14",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1098,
+        "lng": 77.1784
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-shimla-stop-15",
+      "name": "Shimla Transit Junction 15",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1148,
+        "lng": 77.1834
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-shimla-stop-16",
+      "name": "Shimla Transit Junction 16",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1198,
+        "lng": 77.1884
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-shimla-stop-17",
+      "name": "Shimla Transit Junction 17",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0848,
+        "lng": 77.1534
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-shimla-stop-18",
+      "name": "Shimla Transit Junction 18",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0898,
+        "lng": 77.1584
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-shimla-stop-19",
+      "name": "Shimla Transit Junction 19",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0948,
+        "lng": 77.1634
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-shimla-stop-20",
+      "name": "Shimla Transit Junction 20",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0998,
+        "lng": 77.1684
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-shimla-stop-21",
+      "name": "Shimla Transit Junction 21",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1048,
+        "lng": 77.1734
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-shimla-stop-22",
+      "name": "Shimla Transit Junction 22",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1098,
+        "lng": 77.1784
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-shimla-stop-23",
+      "name": "Shimla Transit Junction 23",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1148,
+        "lng": 77.1834
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-shimla-stop-24",
+      "name": "Shimla Transit Junction 24",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1198,
+        "lng": 77.1884
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-shimla-stop-25",
+      "name": "Shimla Transit Junction 25",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0848,
+        "lng": 77.1534
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-shimla-stop-26",
+      "name": "Shimla Transit Junction 26",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0898,
+        "lng": 77.1584
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    },
+    {
+      "id": "dest-shimla-stop-27",
+      "name": "Shimla Transit Junction 27",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0948,
+        "lng": 77.1634
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 60
+    },
+    {
+      "id": "dest-shimla-stop-28",
+      "name": "Shimla Transit Junction 28",
+      "type": "PREPAID_AUTO_STAND",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.0998,
+        "lng": 77.1684
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 75
+    },
+    {
+      "id": "dest-shimla-stop-29",
+      "name": "Shimla Transit Junction 29",
+      "type": "REGIONAL_BUS_BAY",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1048,
+        "lng": 77.1734
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 30
+    },
+    {
+      "id": "dest-shimla-stop-30",
+      "name": "Shimla Transit Junction 30",
+      "type": "CAB_PICKUP_ZONE",
+      "destinationId": "dest-shimla",
+      "coordinates": {
+        "lat": 31.1098,
+        "lng": 77.1784
+      },
+      "operatingHours": "05:00 - 23:30",
+      "averageWaitMinutes": 5,
+      "estimatedBaseFareInr": 45
+    }
+  ]
+}
