@@ -1,0 +1,2007 @@
+{
+  "destinationId": "dest-kerala",
+  "destinationName": "Kerala",
+  "totalRestaurants": 40,
+  "dining": [
+    {
+      "id": "dest-kerala-dine-1",
+      "name": "Kerala Traditional Kitchen 1",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 80,
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2471
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-2",
+      "name": "Kerala Traditional Kitchen 2",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 95,
+      "coordinates": {
+        "lat": 10.8325,
+        "lng": 76.2531
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-3",
+      "name": "Kerala Traditional Kitchen 3",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 110,
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2591
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-4",
+      "name": "Kerala Traditional Kitchen 4",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 125,
+      "coordinates": {
+        "lat": 10.8445,
+        "lng": 76.2651
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-5",
+      "name": "Kerala Traditional Kitchen 5",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.4,
+      "reviewCount": 140,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-6",
+      "name": "Kerala Traditional Kitchen 6",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.5,
+      "reviewCount": 155,
+      "coordinates": {
+        "lat": 10.8565,
+        "lng": 76.2771
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-7",
+      "name": "Kerala Traditional Kitchen 7",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.6,
+      "reviewCount": 170,
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2831
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-8",
+      "name": "Kerala Traditional Kitchen 8",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.7,
+      "reviewCount": 185,
+      "coordinates": {
+        "lat": 10.8685,
+        "lng": 76.2891
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-9",
+      "name": "Kerala Traditional Kitchen 9",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.8,
+      "reviewCount": 200,
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2471
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-10",
+      "name": "Kerala Traditional Kitchen 10",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4,
+      "reviewCount": 215,
+      "coordinates": {
+        "lat": 10.8325,
+        "lng": 76.2531
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-11",
+      "name": "Kerala Traditional Kitchen 11",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.1,
+      "reviewCount": 230,
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2591
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-12",
+      "name": "Kerala Traditional Kitchen 12",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.2,
+      "reviewCount": 245,
+      "coordinates": {
+        "lat": 10.8445,
+        "lng": 76.2651
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-13",
+      "name": "Kerala Traditional Kitchen 13",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.3,
+      "reviewCount": 260,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-14",
+      "name": "Kerala Traditional Kitchen 14",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.4,
+      "reviewCount": 275,
+      "coordinates": {
+        "lat": 10.8565,
+        "lng": 76.2771
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-15",
+      "name": "Kerala Traditional Kitchen 15",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.5,
+      "reviewCount": 290,
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2831
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-16",
+      "name": "Kerala Traditional Kitchen 16",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.6,
+      "reviewCount": 305,
+      "coordinates": {
+        "lat": 10.8685,
+        "lng": 76.2891
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-17",
+      "name": "Kerala Traditional Kitchen 17",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.7,
+      "reviewCount": 320,
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2471
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-18",
+      "name": "Kerala Traditional Kitchen 18",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.8,
+      "reviewCount": 335,
+      "coordinates": {
+        "lat": 10.8325,
+        "lng": 76.2531
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-19",
+      "name": "Kerala Traditional Kitchen 19",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 350,
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2591
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-20",
+      "name": "Kerala Traditional Kitchen 20",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 365,
+      "coordinates": {
+        "lat": 10.8445,
+        "lng": 76.2651
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-21",
+      "name": "Kerala Traditional Kitchen 21",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 380,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-22",
+      "name": "Kerala Traditional Kitchen 22",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 395,
+      "coordinates": {
+        "lat": 10.8565,
+        "lng": 76.2771
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-23",
+      "name": "Kerala Traditional Kitchen 23",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.4,
+      "reviewCount": 410,
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2831
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-24",
+      "name": "Kerala Traditional Kitchen 24",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.5,
+      "reviewCount": 425,
+      "coordinates": {
+        "lat": 10.8685,
+        "lng": 76.2891
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-25",
+      "name": "Kerala Traditional Kitchen 25",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.6,
+      "reviewCount": 440,
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2471
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-26",
+      "name": "Kerala Traditional Kitchen 26",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.7,
+      "reviewCount": 455,
+      "coordinates": {
+        "lat": 10.8325,
+        "lng": 76.2531
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-27",
+      "name": "Kerala Traditional Kitchen 27",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.8,
+      "reviewCount": 470,
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2591
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-28",
+      "name": "Kerala Traditional Kitchen 28",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4,
+      "reviewCount": 485,
+      "coordinates": {
+        "lat": 10.8445,
+        "lng": 76.2651
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-29",
+      "name": "Kerala Traditional Kitchen 29",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.1,
+      "reviewCount": 500,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-30",
+      "name": "Kerala Traditional Kitchen 30",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.2,
+      "reviewCount": 515,
+      "coordinates": {
+        "lat": 10.8565,
+        "lng": 76.2771
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-31",
+      "name": "Kerala Traditional Kitchen 31",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.3,
+      "reviewCount": 530,
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2831
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-32",
+      "name": "Kerala Traditional Kitchen 32",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.4,
+      "reviewCount": 545,
+      "coordinates": {
+        "lat": 10.8685,
+        "lng": 76.2891
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-33",
+      "name": "Kerala Traditional Kitchen 33",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.5,
+      "reviewCount": 560,
+      "coordinates": {
+        "lat": 10.8265,
+        "lng": 76.2471
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-34",
+      "name": "Kerala Traditional Kitchen 34",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.6,
+      "reviewCount": 575,
+      "coordinates": {
+        "lat": 10.8325,
+        "lng": 76.2531
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-35",
+      "name": "Kerala Traditional Kitchen 35",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.7,
+      "reviewCount": 590,
+      "coordinates": {
+        "lat": 10.8385,
+        "lng": 76.2591
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-36",
+      "name": "Kerala Traditional Kitchen 36",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.8,
+      "reviewCount": 605,
+      "coordinates": {
+        "lat": 10.8445,
+        "lng": 76.2651
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-37",
+      "name": "Kerala Traditional Kitchen 37",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 620,
+      "coordinates": {
+        "lat": 10.8505,
+        "lng": 76.2711
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-38",
+      "name": "Kerala Traditional Kitchen 38",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 635,
+      "coordinates": {
+        "lat": 10.8565,
+        "lng": 76.2771
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-39",
+      "name": "Kerala Traditional Kitchen 39",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 650,
+      "coordinates": {
+        "lat": 10.8625,
+        "lng": 76.2831
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-kerala-dine-40",
+      "name": "Kerala Traditional Kitchen 40",
+      "destinationId": "dest-kerala",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 665,
+      "coordinates": {
+        "lat": 10.8685,
+        "lng": 76.2891
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    }
+  ]
+}

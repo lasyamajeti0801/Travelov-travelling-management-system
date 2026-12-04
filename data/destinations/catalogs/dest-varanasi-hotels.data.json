@@ -1,0 +1,2167 @@
+{
+  "destinationId": "dest-varanasi",
+  "destinationName": "Varanasi",
+  "totalHotels": 40,
+  "hotels": [
+    {
+      "id": "dest-varanasi-hotel-1",
+      "name": "Royal Orchid Varanasi 1",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.1,
+      "reviewCount": 95,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 25.2926,
+        "lng": 82.9489
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-2",
+      "name": "Grand Palace Varanasi 2",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.2,
+      "reviewCount": 117,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 25.2976,
+        "lng": 82.9539
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-3",
+      "name": "Serene Palms Varanasi 3",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.3,
+      "reviewCount": 139,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3026,
+        "lng": 82.9589
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-4",
+      "name": "Heritage Haveli Varanasi 4",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.4,
+      "reviewCount": 161,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 25.3076,
+        "lng": 82.9639
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-5",
+      "name": "Lemon Tree Varanasi 5",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.5,
+      "reviewCount": 183,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 25.3126,
+        "lng": 82.9689
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-6",
+      "name": "Radisson Blu Varanasi 6",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.6,
+      "reviewCount": 205,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-7",
+      "name": "Vivanta Varanasi 7",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.7,
+      "reviewCount": 227,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 25.3226,
+        "lng": 82.9789
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-8",
+      "name": "Ginger Varanasi 8",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.8,
+      "reviewCount": 249,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 25.3276,
+        "lng": 82.9839
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-9",
+      "name": "Backpackers Den Varanasi 9",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.1,
+      "reviewCount": 271,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3326,
+        "lng": 82.9889
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-10",
+      "name": "Luxury Vista Varanasi 10",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.2,
+      "reviewCount": 293,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 25.3376,
+        "lng": 82.9939
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-11",
+      "name": "Royal Orchid Varanasi 11",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.3,
+      "reviewCount": 315,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 25.2926,
+        "lng": 82.9489
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-12",
+      "name": "Grand Palace Varanasi 12",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.4,
+      "reviewCount": 337,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.2976,
+        "lng": 82.9539
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-13",
+      "name": "Serene Palms Varanasi 13",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.5,
+      "reviewCount": 359,
+      "basePricePerNightInr": 7900,
+      "coordinates": {
+        "lat": 25.3026,
+        "lng": 82.9589
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-14",
+      "name": "Heritage Haveli Varanasi 14",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.6,
+      "reviewCount": 381,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 25.3076,
+        "lng": 82.9639
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-15",
+      "name": "Lemon Tree Varanasi 15",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.7,
+      "reviewCount": 403,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3126,
+        "lng": 82.9689
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-16",
+      "name": "Radisson Blu Varanasi 16",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.8,
+      "reviewCount": 425,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-17",
+      "name": "Vivanta Varanasi 17",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.1,
+      "reviewCount": 447,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 25.3226,
+        "lng": 82.9789
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-18",
+      "name": "Ginger Varanasi 18",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.2,
+      "reviewCount": 469,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3276,
+        "lng": 82.9839
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-19",
+      "name": "Backpackers Den Varanasi 19",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.3,
+      "reviewCount": 491,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 25.3326,
+        "lng": 82.9889
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-20",
+      "name": "Luxury Vista Varanasi 20",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.4,
+      "reviewCount": 513,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 25.3376,
+        "lng": 82.9939
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-21",
+      "name": "Royal Orchid Varanasi 21",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.5,
+      "reviewCount": 535,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.2926,
+        "lng": 82.9489
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-22",
+      "name": "Grand Palace Varanasi 22",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.6,
+      "reviewCount": 557,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 25.2976,
+        "lng": 82.9539
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-23",
+      "name": "Serene Palms Varanasi 23",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.7,
+      "reviewCount": 579,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 25.3026,
+        "lng": 82.9589
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-24",
+      "name": "Heritage Haveli Varanasi 24",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.8,
+      "reviewCount": 601,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3076,
+        "lng": 82.9639
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-25",
+      "name": "Lemon Tree Varanasi 25",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.1,
+      "reviewCount": 623,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 25.3126,
+        "lng": 82.9689
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-26",
+      "name": "Radisson Blu Varanasi 26",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.2,
+      "reviewCount": 645,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-27",
+      "name": "Vivanta Varanasi 27",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.3,
+      "reviewCount": 667,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3226,
+        "lng": 82.9789
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-28",
+      "name": "Ginger Varanasi 28",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.4,
+      "reviewCount": 689,
+      "basePricePerNightInr": 7900,
+      "coordinates": {
+        "lat": 25.3276,
+        "lng": 82.9839
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-29",
+      "name": "Backpackers Den Varanasi 29",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.5,
+      "reviewCount": 711,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 25.3326,
+        "lng": 82.9889
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-30",
+      "name": "Luxury Vista Varanasi 30",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.6,
+      "reviewCount": 733,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3376,
+        "lng": 82.9939
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-31",
+      "name": "Royal Orchid Varanasi 31",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.7,
+      "reviewCount": 755,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 25.2926,
+        "lng": 82.9489
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-32",
+      "name": "Grand Palace Varanasi 32",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.8,
+      "reviewCount": 777,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 25.2976,
+        "lng": 82.9539
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-33",
+      "name": "Serene Palms Varanasi 33",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.1,
+      "reviewCount": 799,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3026,
+        "lng": 82.9589
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-34",
+      "name": "Heritage Haveli Varanasi 34",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.2,
+      "reviewCount": 821,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 25.3076,
+        "lng": 82.9639
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-35",
+      "name": "Lemon Tree Varanasi 35",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.3,
+      "reviewCount": 843,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 25.3126,
+        "lng": 82.9689
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-36",
+      "name": "Radisson Blu Varanasi 36",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.4,
+      "reviewCount": 865,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-37",
+      "name": "Vivanta Varanasi 37",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.5,
+      "reviewCount": 887,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 25.3226,
+        "lng": 82.9789
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-38",
+      "name": "Ginger Varanasi 38",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.6,
+      "reviewCount": 909,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 25.3276,
+        "lng": 82.9839
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-39",
+      "name": "Backpackers Den Varanasi 39",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.7,
+      "reviewCount": 931,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 25.3326,
+        "lng": 82.9889
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-varanasi-hotel-40",
+      "name": "Luxury Vista Varanasi 40",
+      "destinationId": "dest-varanasi",
+      "destinationName": "Varanasi",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.8,
+      "reviewCount": 953,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 25.3376,
+        "lng": 82.9939
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    }
+  ]
+}

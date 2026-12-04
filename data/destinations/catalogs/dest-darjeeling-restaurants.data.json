@@ -1,0 +1,2007 @@
+{
+  "destinationId": "dest-darjeeling",
+  "destinationName": "Darjeeling",
+  "totalRestaurants": 40,
+  "dining": [
+    {
+      "id": "dest-darjeeling-dine-1",
+      "name": "Darjeeling Traditional Kitchen 1",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 80,
+      "coordinates": {
+        "lat": 27.017,
+        "lng": 88.2423
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-2",
+      "name": "Darjeeling Traditional Kitchen 2",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 95,
+      "coordinates": {
+        "lat": 27.023,
+        "lng": 88.2483
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-3",
+      "name": "Darjeeling Traditional Kitchen 3",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 110,
+      "coordinates": {
+        "lat": 27.029,
+        "lng": 88.2543
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-4",
+      "name": "Darjeeling Traditional Kitchen 4",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 125,
+      "coordinates": {
+        "lat": 27.035,
+        "lng": 88.2603
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-5",
+      "name": "Darjeeling Traditional Kitchen 5",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.4,
+      "reviewCount": 140,
+      "coordinates": {
+        "lat": 27.041,
+        "lng": 88.2663
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-6",
+      "name": "Darjeeling Traditional Kitchen 6",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.5,
+      "reviewCount": 155,
+      "coordinates": {
+        "lat": 27.047,
+        "lng": 88.2723
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-7",
+      "name": "Darjeeling Traditional Kitchen 7",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.6,
+      "reviewCount": 170,
+      "coordinates": {
+        "lat": 27.053,
+        "lng": 88.2783
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-8",
+      "name": "Darjeeling Traditional Kitchen 8",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.7,
+      "reviewCount": 185,
+      "coordinates": {
+        "lat": 27.059,
+        "lng": 88.2843
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-9",
+      "name": "Darjeeling Traditional Kitchen 9",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.8,
+      "reviewCount": 200,
+      "coordinates": {
+        "lat": 27.017,
+        "lng": 88.2423
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-10",
+      "name": "Darjeeling Traditional Kitchen 10",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4,
+      "reviewCount": 215,
+      "coordinates": {
+        "lat": 27.023,
+        "lng": 88.2483
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-11",
+      "name": "Darjeeling Traditional Kitchen 11",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.1,
+      "reviewCount": 230,
+      "coordinates": {
+        "lat": 27.029,
+        "lng": 88.2543
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-12",
+      "name": "Darjeeling Traditional Kitchen 12",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.2,
+      "reviewCount": 245,
+      "coordinates": {
+        "lat": 27.035,
+        "lng": 88.2603
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-13",
+      "name": "Darjeeling Traditional Kitchen 13",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.3,
+      "reviewCount": 260,
+      "coordinates": {
+        "lat": 27.041,
+        "lng": 88.2663
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-14",
+      "name": "Darjeeling Traditional Kitchen 14",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.4,
+      "reviewCount": 275,
+      "coordinates": {
+        "lat": 27.047,
+        "lng": 88.2723
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-15",
+      "name": "Darjeeling Traditional Kitchen 15",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.5,
+      "reviewCount": 290,
+      "coordinates": {
+        "lat": 27.053,
+        "lng": 88.2783
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-16",
+      "name": "Darjeeling Traditional Kitchen 16",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.6,
+      "reviewCount": 305,
+      "coordinates": {
+        "lat": 27.059,
+        "lng": 88.2843
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-17",
+      "name": "Darjeeling Traditional Kitchen 17",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.7,
+      "reviewCount": 320,
+      "coordinates": {
+        "lat": 27.017,
+        "lng": 88.2423
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-18",
+      "name": "Darjeeling Traditional Kitchen 18",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.8,
+      "reviewCount": 335,
+      "coordinates": {
+        "lat": 27.023,
+        "lng": 88.2483
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-19",
+      "name": "Darjeeling Traditional Kitchen 19",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 350,
+      "coordinates": {
+        "lat": 27.029,
+        "lng": 88.2543
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-20",
+      "name": "Darjeeling Traditional Kitchen 20",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 365,
+      "coordinates": {
+        "lat": 27.035,
+        "lng": 88.2603
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-21",
+      "name": "Darjeeling Traditional Kitchen 21",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 380,
+      "coordinates": {
+        "lat": 27.041,
+        "lng": 88.2663
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-22",
+      "name": "Darjeeling Traditional Kitchen 22",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 395,
+      "coordinates": {
+        "lat": 27.047,
+        "lng": 88.2723
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-23",
+      "name": "Darjeeling Traditional Kitchen 23",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.4,
+      "reviewCount": 410,
+      "coordinates": {
+        "lat": 27.053,
+        "lng": 88.2783
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-24",
+      "name": "Darjeeling Traditional Kitchen 24",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.5,
+      "reviewCount": 425,
+      "coordinates": {
+        "lat": 27.059,
+        "lng": 88.2843
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-25",
+      "name": "Darjeeling Traditional Kitchen 25",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.6,
+      "reviewCount": 440,
+      "coordinates": {
+        "lat": 27.017,
+        "lng": 88.2423
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-26",
+      "name": "Darjeeling Traditional Kitchen 26",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.7,
+      "reviewCount": 455,
+      "coordinates": {
+        "lat": 27.023,
+        "lng": 88.2483
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-27",
+      "name": "Darjeeling Traditional Kitchen 27",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.8,
+      "reviewCount": 470,
+      "coordinates": {
+        "lat": 27.029,
+        "lng": 88.2543
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-28",
+      "name": "Darjeeling Traditional Kitchen 28",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4,
+      "reviewCount": 485,
+      "coordinates": {
+        "lat": 27.035,
+        "lng": 88.2603
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-29",
+      "name": "Darjeeling Traditional Kitchen 29",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.1,
+      "reviewCount": 500,
+      "coordinates": {
+        "lat": 27.041,
+        "lng": 88.2663
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-30",
+      "name": "Darjeeling Traditional Kitchen 30",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.2,
+      "reviewCount": 515,
+      "coordinates": {
+        "lat": 27.047,
+        "lng": 88.2723
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-31",
+      "name": "Darjeeling Traditional Kitchen 31",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4.3,
+      "reviewCount": 530,
+      "coordinates": {
+        "lat": 27.053,
+        "lng": 88.2783
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-32",
+      "name": "Darjeeling Traditional Kitchen 32",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.4,
+      "reviewCount": 545,
+      "coordinates": {
+        "lat": 27.059,
+        "lng": 88.2843
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-33",
+      "name": "Darjeeling Traditional Kitchen 33",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.5,
+      "reviewCount": 560,
+      "coordinates": {
+        "lat": 27.017,
+        "lng": 88.2423
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-34",
+      "name": "Darjeeling Traditional Kitchen 34",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.6,
+      "reviewCount": 575,
+      "coordinates": {
+        "lat": 27.023,
+        "lng": 88.2483
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-35",
+      "name": "Darjeeling Traditional Kitchen 35",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1700,
+      "userRating": 4.7,
+      "reviewCount": 590,
+      "coordinates": {
+        "lat": 27.029,
+        "lng": 88.2543
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-36",
+      "name": "Darjeeling Traditional Kitchen 36",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 2000,
+      "userRating": 4.8,
+      "reviewCount": 605,
+      "coordinates": {
+        "lat": 27.035,
+        "lng": 88.2603
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-37",
+      "name": "Darjeeling Traditional Kitchen 37",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 500,
+      "userRating": 4,
+      "reviewCount": 620,
+      "coordinates": {
+        "lat": 27.041,
+        "lng": 88.2663
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-38",
+      "name": "Darjeeling Traditional Kitchen 38",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 800,
+      "userRating": 4.1,
+      "reviewCount": 635,
+      "coordinates": {
+        "lat": 27.047,
+        "lng": 88.2723
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-39",
+      "name": "Darjeeling Traditional Kitchen 39",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1100,
+      "userRating": 4.2,
+      "reviewCount": 650,
+      "coordinates": {
+        "lat": 27.053,
+        "lng": 88.2783
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    },
+    {
+      "id": "dest-darjeeling-dine-40",
+      "name": "Darjeeling Traditional Kitchen 40",
+      "destinationId": "dest-darjeeling",
+      "cuisineTypes": [
+        "REGIONAL_SPECIALTY",
+        "NORTH_INDIAN",
+        "SOUTH_INDIAN",
+        "CONTINENTAL",
+        "TANDOORI"
+      ],
+      "costForTwoInr": 1400,
+      "userRating": 4.3,
+      "reviewCount": 665,
+      "coordinates": {
+        "lat": 27.059,
+        "lng": 88.2843
+      },
+      "dietaryTags": [
+        "VEGETARIAN_FRIENDLY",
+        "PURE_VEG_AVAILABLE",
+        "HALAL_CERTIFIED",
+        "JAIN_OPTIONS_AVAILABLE"
+      ],
+      "popularDishes": [
+        {
+          "dishName": "Chef Special Thali",
+          "priceInr": 320,
+          "category": "MAIN_COURSE",
+          "isVeg": true
+        },
+        {
+          "dishName": "Clay Oven Tandoori Platter",
+          "priceInr": 450,
+          "category": "STARTER",
+          "isVeg": false
+        },
+        {
+          "dishName": "Artisanal Saffron Dessert",
+          "priceInr": 180,
+          "category": "DESSERT",
+          "isVeg": true
+        }
+      ],
+      "openingHours": {
+        "open": "08:00",
+        "close": "23:30",
+        "peakDiningWindow": "19:30 - 21:30"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2167 @@
+{
+  "destinationId": "dest-manali",
+  "destinationName": "Manali",
+  "totalHotels": 40,
+  "hotels": [
+    {
+      "id": "dest-manali-hotel-1",
+      "name": "Royal Orchid Manali 1",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.1,
+      "reviewCount": 95,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 32.2146,
+        "lng": 77.1637
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-2",
+      "name": "Grand Palace Manali 2",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.2,
+      "reviewCount": 117,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 32.2196,
+        "lng": 77.1687
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-3",
+      "name": "Serene Palms Manali 3",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.3,
+      "reviewCount": 139,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2246,
+        "lng": 77.1737
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-4",
+      "name": "Heritage Haveli Manali 4",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.4,
+      "reviewCount": 161,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 32.2296,
+        "lng": 77.1787
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-5",
+      "name": "Lemon Tree Manali 5",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.5,
+      "reviewCount": 183,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 32.2346,
+        "lng": 77.1837
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-6",
+      "name": "Radisson Blu Manali 6",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.6,
+      "reviewCount": 205,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2396,
+        "lng": 77.1887
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-7",
+      "name": "Vivanta Manali 7",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.7,
+      "reviewCount": 227,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 32.2446,
+        "lng": 77.1937
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-8",
+      "name": "Ginger Manali 8",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.8,
+      "reviewCount": 249,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 32.2496,
+        "lng": 77.1987
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-9",
+      "name": "Backpackers Den Manali 9",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.1,
+      "reviewCount": 271,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2546,
+        "lng": 77.2037
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-10",
+      "name": "Luxury Vista Manali 10",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.2,
+      "reviewCount": 293,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 32.2596,
+        "lng": 77.2087
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-11",
+      "name": "Royal Orchid Manali 11",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.3,
+      "reviewCount": 315,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 32.2146,
+        "lng": 77.1637
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-12",
+      "name": "Grand Palace Manali 12",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.4,
+      "reviewCount": 337,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2196,
+        "lng": 77.1687
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-13",
+      "name": "Serene Palms Manali 13",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.5,
+      "reviewCount": 359,
+      "basePricePerNightInr": 7900,
+      "coordinates": {
+        "lat": 32.2246,
+        "lng": 77.1737
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-14",
+      "name": "Heritage Haveli Manali 14",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.6,
+      "reviewCount": 381,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 32.2296,
+        "lng": 77.1787
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-15",
+      "name": "Lemon Tree Manali 15",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.7,
+      "reviewCount": 403,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2346,
+        "lng": 77.1837
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-16",
+      "name": "Radisson Blu Manali 16",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.8,
+      "reviewCount": 425,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 32.2396,
+        "lng": 77.1887
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-17",
+      "name": "Vivanta Manali 17",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.1,
+      "reviewCount": 447,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 32.2446,
+        "lng": 77.1937
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-18",
+      "name": "Ginger Manali 18",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.2,
+      "reviewCount": 469,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2496,
+        "lng": 77.1987
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-19",
+      "name": "Backpackers Den Manali 19",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.3,
+      "reviewCount": 491,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 32.2546,
+        "lng": 77.2037
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-20",
+      "name": "Luxury Vista Manali 20",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.4,
+      "reviewCount": 513,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 32.2596,
+        "lng": 77.2087
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-21",
+      "name": "Royal Orchid Manali 21",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.5,
+      "reviewCount": 535,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2146,
+        "lng": 77.1637
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-22",
+      "name": "Grand Palace Manali 22",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.6,
+      "reviewCount": 557,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 32.2196,
+        "lng": 77.1687
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-23",
+      "name": "Serene Palms Manali 23",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.7,
+      "reviewCount": 579,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 32.2246,
+        "lng": 77.1737
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-24",
+      "name": "Heritage Haveli Manali 24",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.8,
+      "reviewCount": 601,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2296,
+        "lng": 77.1787
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-25",
+      "name": "Lemon Tree Manali 25",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.1,
+      "reviewCount": 623,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 32.2346,
+        "lng": 77.1837
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-26",
+      "name": "Radisson Blu Manali 26",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.2,
+      "reviewCount": 645,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 32.2396,
+        "lng": 77.1887
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-27",
+      "name": "Vivanta Manali 27",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.3,
+      "reviewCount": 667,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2446,
+        "lng": 77.1937
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-28",
+      "name": "Ginger Manali 28",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.4,
+      "reviewCount": 689,
+      "basePricePerNightInr": 7900,
+      "coordinates": {
+        "lat": 32.2496,
+        "lng": 77.1987
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-29",
+      "name": "Backpackers Den Manali 29",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.5,
+      "reviewCount": 711,
+      "basePricePerNightInr": 2800,
+      "coordinates": {
+        "lat": 32.2546,
+        "lng": 77.2037
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-30",
+      "name": "Luxury Vista Manali 30",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.6,
+      "reviewCount": 733,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2596,
+        "lng": 77.2087
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-31",
+      "name": "Royal Orchid Manali 31",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.7,
+      "reviewCount": 755,
+      "basePricePerNightInr": 5500,
+      "coordinates": {
+        "lat": 32.2146,
+        "lng": 77.1637
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-32",
+      "name": "Grand Palace Manali 32",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.8,
+      "reviewCount": 777,
+      "basePricePerNightInr": 4600,
+      "coordinates": {
+        "lat": 32.2196,
+        "lng": 77.1687
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-33",
+      "name": "Serene Palms Manali 33",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.1,
+      "reviewCount": 799,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2246,
+        "lng": 77.1737
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-34",
+      "name": "Heritage Haveli Manali 34",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.2,
+      "reviewCount": 821,
+      "basePricePerNightInr": 9100,
+      "coordinates": {
+        "lat": 32.2296,
+        "lng": 77.1787
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-35",
+      "name": "Lemon Tree Manali 35",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.3,
+      "reviewCount": 843,
+      "basePricePerNightInr": 4000,
+      "coordinates": {
+        "lat": 32.2346,
+        "lng": 77.1837
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-36",
+      "name": "Radisson Blu Manali 36",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.4,
+      "reviewCount": 865,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2396,
+        "lng": 77.1887
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 2800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 4500,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 6800,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-37",
+      "name": "Vivanta Manali 37",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.5,
+      "reviewCount": 887,
+      "basePricePerNightInr": 6700,
+      "coordinates": {
+        "lat": 32.2446,
+        "lng": 77.1937
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 5300,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 8000,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-38",
+      "name": "Ginger Manali 38",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "MID_RANGE",
+      "starRating": 4,
+      "userRating": 4.6,
+      "reviewCount": 909,
+      "basePricePerNightInr": 3400,
+      "coordinates": {
+        "lat": 32.2496,
+        "lng": 77.1987
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 3800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6100,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 9200,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-39",
+      "name": "Backpackers Den Manali 39",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "BUDGET",
+      "starRating": 3,
+      "userRating": 4.7,
+      "reviewCount": 931,
+      "basePricePerNightInr": 1800,
+      "coordinates": {
+        "lat": 32.2546,
+        "lng": 77.2037
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4300,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 6900,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 10400,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    },
+    {
+      "id": "dest-manali-hotel-40",
+      "name": "Luxury Vista Manali 40",
+      "destinationId": "dest-manali",
+      "destinationName": "Manali",
+      "tier": "LUXURY",
+      "starRating": 5,
+      "userRating": 4.8,
+      "reviewCount": 953,
+      "basePricePerNightInr": 10300,
+      "coordinates": {
+        "lat": 32.2596,
+        "lng": 77.2087
+      },
+      "amenities": [
+        "FREE_HIGH_SPEED_WIFI",
+        "SWIMMING_POOL",
+        "MULTI_CUISINE_RESTAURANT",
+        "AIR_CONDITIONING",
+        "24H_ROOM_SERVICE",
+        "FITNESS_CENTER",
+        "SPA_AND_WELLNESS",
+        "COMPLIMENTARY_BREAKFAST"
+      ],
+      "roomTypes": [
+        {
+          "typeName": "Deluxe City View Room",
+          "maxOccupancy": 2,
+          "bedType": "1 King Bed",
+          "priceInr": 4800,
+          "sizeSqFt": 320
+        },
+        {
+          "typeName": "Premium Suite with Balcony",
+          "maxOccupancy": 3,
+          "bedType": "1 King + 1 Sofa Bed",
+          "priceInr": 7700,
+          "sizeSqFt": 550
+        },
+        {
+          "typeName": "Family Executive Duplex",
+          "maxOccupancy": 4,
+          "bedType": "2 Queen Beds",
+          "priceInr": 11600,
+          "sizeSqFt": 750
+        }
+      ],
+      "policies": {
+        "checkIn": "14:00",
+        "checkOut": "11:00",
+        "freeCancellationHours": 24,
+        "refundable": true
+      }
+    }
+  ]
+}
